@@ -7,30 +7,26 @@ import numpy as np
 import json
 import re
 from collections import defaultdict
-from paddleocr import PaddleOCR
+from paddleocr import TextRecognition
 import traceback
 import logging
 from params import (
-    USE_GPU_OCR, GPU_MEMORY_OCR, 
+    USE_GPU_OCR,
+    OCR_MODEL_NAME,
     OCR_MODEL_DIR
 )
 
 class SubtitleExtractor:
     def __init__(self):
         logging.disable(logging.WARNING)
-        self.ocr = PaddleOCR(
-            use_angle_cls=False,
-            lang="ch",
-            rec_model_dir=OCR_MODEL_DIR,
-            rec_image_shape=[3, 1200, 90],
-            show_log=False,
-            use_gpu=USE_GPU_OCR,
-            gpu_mem=GPU_MEMORY_OCR if USE_GPU_OCR else None,
-            enable_mkldnn=True,
-            det=False, 
-            cls=False
-        )
-        
+        kwargs = {
+            "model_name": OCR_MODEL_NAME,
+            "device": "gpu:0" if USE_GPU_OCR else "cpu",
+        }
+        if OCR_MODEL_DIR and os.path.exists(OCR_MODEL_DIR):
+            kwargs["model_dir"] = OCR_MODEL_DIR
+        self.ocr = TextRecognition(**kwargs)
+
         self.subtitle_area = (235, 900, 235 + 1200, 900 + 90)
         self.pattern = r'([^_]+)_(\d+m\d+s)_sim_(\d+\.\d+)'
         self.subtitles_dict = defaultdict(list)
@@ -53,35 +49,37 @@ class SubtitleExtractor:
 
     def process_image(self, img_path):
         try:
-            img = Image.open(img_path)
-            
+            img = Image.open(img_path).convert("RGB")
+
             if img.size != (1920, 1080):
-                raise ValueError("Incorrect image size")
-            
-            # 裁剪字幕区域
-            subtitle_img = img.crop(self.subtitle_area)
-            
-            # 将PIL Image转换为numpy数组
-            img_array = np.array(subtitle_img)
-            
-            # 只进行文字识别
-            result = self.ocr.ocr(img_array, det=False, cls=False)
-            
+                w, h = img.size
+                sx, sy = w / 1920.0, h / 1080.0
+                crop_box = (
+                    int(round(self.subtitle_area[0] * sx)),
+                    int(round(self.subtitle_area[1] * sy)),
+                    int(round(self.subtitle_area[2] * sx)),
+                    int(round(self.subtitle_area[3] * sy)),
+                )
+            else:
+                crop_box = self.subtitle_area
+
+            # 裁剪字幕区域 (PaddleOCR 3.x 接受 BGR numpy 数组)
+            subtitle_img = img.crop(crop_box)
+            img_array = np.array(subtitle_img)[:, :, ::-1].copy()
+
+            # 只进行单行文字识别 (PP-OCRv5)
+            results = self.ocr.predict(input=img_array)
+
             # 释放内存
             img.close()
             subtitle_img.close()
             del img, subtitle_img, img_array
-            
-            if result:
-                text = result[0]
-                if isinstance(text, (list, tuple)):
-                    text = text[0]
-                if isinstance(text, (list, tuple)):
-                    text = text[0]
-                    
-                text = str(text).strip()
-                text = self.clean_text(text)
-                return text
+
+            if results:
+                first = results[0]
+                text = first["rec_text"] if isinstance(first, dict) else getattr(first, "rec_text", "")
+                text = self.clean_text(str(text).strip())
+                return text or None
             return None
             
         except Exception as e:

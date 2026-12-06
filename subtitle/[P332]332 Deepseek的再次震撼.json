@@ -1,0 +1,6907 @@
+[
+    {
+        "timestamp": "0m04s",
+        "similarity": 0.266,
+        "text": "完成了从CUDA到全栈异构的重构"
+    },
+    {
+        "timestamp": "0m06s",
+        "similarity": 0.14,
+        "text": "这个难度被业界形容为的"
+    },
+    {
+        "timestamp": "0m07s",
+        "similarity": 0.106,
+        "text": "这个难度被业界形容为"
+    },
+    {
+        "timestamp": "0m10s",
+        "similarity": 0.231,
+        "text": "“就像在万米高空换飞机的发动机一样"
+    },
+    {
+        "timestamp": "0m12s",
+        "similarity": 0.716,
+        "text": "中国的文化特点是"
+    },
+    {
+        "timestamp": "0m13s",
+        "similarity": 0.627,
+        "text": "你越打压"
+    },
+    {
+        "timestamp": "0m14s",
+        "similarity": 0.643,
+        "text": "我就越要超过你"
+    },
+    {
+        "timestamp": "0m15s",
+        "similarity": 0.071,
+        "text": "这个领域的工作者讲"
+    },
+    {
+        "timestamp": "0m16s",
+        "similarity": 0.457,
+        "text": "他们憋着一口气"
+    },
+    {
+        "timestamp": "0m18s",
+        "similarity": 0.665,
+        "text": "就是要向世界证明"
+    },
+    {
+        "timestamp": "0m19s",
+        "similarity": 0.689,
+        "text": "中国就是一流的"
+    },
+    {
+        "timestamp": "0m20s",
+        "similarity": 0.481,
+        "text": "竞争不过中国"
+    },
+    {
+        "timestamp": "0m21s",
+        "similarity": 0.717,
+        "text": "他们事实上比我们着急"
+    },
+    {
+        "timestamp": "0m23s",
+        "similarity": 0.087,
+        "text": "咱们中国的应用场景讲"
+    },
+    {
+        "timestamp": "0m24s",
+        "similarity": 0.067,
+        "text": "是实实在在地在改变老百姓的生活讲"
+    },
+    {
+        "timestamp": "0m25s",
+        "similarity": 0.643,
+        "text": "是实实在在地在改变老百姓的生活"
+    },
+    {
+        "timestamp": "0m33s",
+        "similarity": 0.465,
+        "text": "大家好欢迎来到《这就是中国"
+    },
+    {
+        "timestamp": "0m35s",
+        "similarity": 0.076,
+        "text": "让我们一起在这"
+    },
+    {
+        "timestamp": "0m36s",
+        "similarity": 0.096,
+        "text": "读懂中国也读懂世界"
+    },
+    {
+        "timestamp": "0m37s",
+        "similarity": 0.064,
+        "text": "[读懂中国也读懂世界"
+    },
+    {
+        "timestamp": "0m39s",
+        "similarity": 0.125,
+        "text": "前段时间DeepSeek V4发布"
+    },
+    {
+        "timestamp": "0m41s",
+        "similarity": 0.082,
+        "text": "那一天我记得"
+    },
+    {
+        "timestamp": "0m42s",
+        "similarity": 0.056,
+        "text": "都在进热烈地讨论"
+    },
+    {
+        "timestamp": "0m43s",
+        "similarity": 0.09,
+        "text": "都在进行热烈地讨论"
+    },
+    {
+        "timestamp": "0m44s",
+        "similarity": 0.146,
+        "text": "都在进热烈地讨论"
+    },
+    {
+        "timestamp": "0m45s",
+        "similarity": 0.048,
+        "text": "可能大家也很想知道一"
+    },
+    {
+        "timestamp": "0m46s",
+        "similarity": 0.116,
+        "text": "DeepSeekV4究竟什么"
+    },
+    {
+        "timestamp": "0m48s",
+        "similarity": 0.074,
+        "text": "它的出现"
+    },
+    {
+        "timestamp": "0m49s",
+        "similarity": 0.08,
+        "text": "又怎么来理解"
+    },
+    {
+        "timestamp": "0m50s",
+        "similarity": 0.078,
+        "text": "我们中国"
+    },
+    {
+        "timestamp": "0m51s",
+        "similarity": 0.071,
+        "text": "在人工智能领域的“突围”呢"
+    },
+    {
+        "timestamp": "0m54s",
+        "similarity": 0.078,
+        "text": "今天我们就一起来讨论一起来解读"
+    },
+    {
+        "timestamp": "0m56s",
+        "similarity": 0.106,
+        "text": "一位是复旦大学中国研究院的院长"
+    },
+    {
+        "timestamp": "0m58s",
+        "similarity": 0.06,
+        "text": "张维为教授欢迎"
+    },
+    {
+        "timestamp": "1m01s",
+        "similarity": 0.755,
+        "text": "今天来到节目的"
+    },
+    {
+        "timestamp": "1m03s",
+        "similarity": 0.062,
+        "text": "还有复旦大学中国研究院的特邀研究员"
+    },
+    {
+        "timestamp": "1m05s",
+        "similarity": 0.095,
+        "text": "同时也是通信领域的专家"
+    },
+    {
+        "timestamp": "1m07s",
+        "similarity": 0.123,
+        "text": "汪涛先生欢迎"
+    },
+    {
+        "timestamp": "1m09s",
+        "similarity": 0.191,
+        "text": "好我们接来"
+    },
+    {
+        "timestamp": "1m10s",
+        "similarity": 0.232,
+        "text": "请汪涛先生给出讲"
+    },
+    {
+        "timestamp": "1m11s",
+        "similarity": 0.236,
+        "text": "稍后我们进行现场的讨论有请"
+    },
+    {
+        "timestamp": "1m16s",
+        "similarity": 0.125,
+        "text": "424"
+    },
+    {
+        "timestamp": "1m17s",
+        "similarity": 0.165,
+        "text": "DeepSeek V4发布u"
+    },
+    {
+        "timestamp": "1m18s",
+        "similarity": 0.163,
+        "text": "DeepSeekV4发布u"
+    },
+    {
+        "timestamp": "1m19s",
+        "similarity": 0.131,
+        "text": "再次引发了全球震撼U"
+    },
+    {
+        "timestamp": "1m20s",
+        "similarity": 0.138,
+        "text": "再次引发了全球震撼"
+    },
+    {
+        "timestamp": "1m22s",
+        "similarity": 0.18,
+        "text": "为什么我们要用·"
+    },
+    {
+        "timestamp": "1m23s",
+        "similarity": 0.187,
+        "text": "“再次震撼”这个词呢"
+    },
+    {
+        "timestamp": "1m24s",
+        "similarity": 0.136,
+        "text": "因为一年前的2025年1月"
+    },
+    {
+        "timestamp": "1m25s",
+        "similarity": 0.159,
+        "text": "因为一年前的2025年1"
+    },
+    {
+        "timestamp": "1m27s",
+        "similarity": 0.169,
+        "text": "因为一年前的2025年1月"
+    },
+    {
+        "timestamp": "1m29s",
+        "similarity": 0.171,
+        "text": "DeepSeek-R1开"
+    },
+    {
+        "timestamp": "1m31s",
+        "similarity": 0.126,
+        "text": "引发了第一次的震撼"
+    },
+    {
+        "timestamp": "1m32s",
+        "similarity": 0.733,
+        "text": "这次V4版"
+    },
+    {
+        "timestamp": "1m33s",
+        "similarity": 0.728,
+        "text": "这次V4版本布"
+    },
+    {
+        "timestamp": "1m35s",
+        "similarity": 0.73,
+        "text": "可以说是再次“出圈”了"
+    },
+    {
+        "timestamp": "1m37s",
+        "similarity": 0.133,
+        "text": "很重要的原因是"
+    },
+    {
+        "timestamp": "1m40s",
+        "similarity": 0.137,
+        "text": "它对整个产业生态"
+    },
+    {
+        "timestamp": "1m42s",
+        "similarity": 0.13,
+        "text": "所产生的重大影响"
+    },
+    {
+        "timestamp": "1m43s",
+        "similarity": 0.17,
+        "text": "一年前Depek"
+    },
+    {
+        "timestamp": "1m44s",
+        "similarity": 0.196,
+        "text": "年前epk"
+    },
+    {
+        "timestamp": "1m45s",
+        "similarity": 0.224,
+        "text": "第一次“出圈”引发的震撼"
+    },
+    {
+        "timestamp": "1m47s",
+        "similarity": 0.225,
+        "text": "主要原因是两个一"
+    },
+    {
+        "timestamp": "1m49s",
+        "similarity": 0.112,
+        "text": "第一个是算法效率上"
+    },
+    {
+        "timestamp": "1m51s",
+        "similarity": 0.174,
+        "text": "带来的颠覆性的革命"
+    },
+    {
+        "timestamp": "1m52s",
+        "similarity": 0.146,
+        "text": "第二个是开源"
+    },
+    {
+        "timestamp": "1m53s",
+        "similarity": 0.147,
+        "text": "带来的基本商业模式（的改变）工"
+    },
+    {
+        "timestamp": "1m54s",
+        "similarity": 0.179,
+        "text": "带来的基本商业模式（的改变）重量"
+    },
+    {
+        "timestamp": "1m55s",
+        "similarity": 0.132,
+        "text": "带来的基本商业模式（的改变"
+    },
+    {
+        "timestamp": "1m56s",
+        "similarity": 0.415,
+        "text": "这两个其实它是连在一起的"
+    },
+    {
+        "timestamp": "2m00s",
+        "similarity": 0.149,
+        "text": "因为它并不是第一个开源的（大模型"
+    },
+    {
+        "timestamp": "2m01s",
+        "similarity": 0.176,
+        "text": "之前美国Meta的llama"
+    },
+    {
+        "timestamp": "2m02s",
+        "similarity": 0.175,
+        "text": "之前美国Meta的Llama"
+    },
+    {
+        "timestamp": "2m03s",
+        "similarity": 0.222,
+        "text": "之前美国Meta的llama"
+    },
+    {
+        "timestamp": "2m05s",
+        "similarity": 0.18,
+        "text": "Google的Gemma"
+    },
+    {
+        "timestamp": "2m06s",
+        "similarity": 0.155,
+        "text": "Databricks的DBRX等等"
+    },
+    {
+        "timestamp": "2m10s",
+        "similarity": 0.152,
+        "text": "它们都是开源的"
+    },
+    {
+        "timestamp": "2m11s",
+        "similarity": 0.136,
+        "text": "Deepk"
+    },
+    {
+        "timestamp": "2m12s",
+        "similarity": 0.14,
+        "text": "它是算法效率上"
+    },
+    {
+        "timestamp": "2m16s",
+        "similarity": 0.191,
+        "text": "获得数量级提升的通用大模型"
+    },
+    {
+        "timestamp": "2m17s",
+        "similarity": 0.189,
+        "text": "它还是开"
+    },
+    {
+        "timestamp": "2m18s",
+        "similarity": 0.162,
+        "text": "它还是开源"
+    },
+    {
+        "timestamp": "2m19s",
+        "similarity": 0.141,
+        "text": "[还是中国公司研发的"
+    },
+    {
+        "timestamp": "2m20s",
+        "similarity": 0.141,
+        "text": "又是在业界遍认为"
+    },
+    {
+        "timestamp": "2m21s",
+        "similarity": 0.166,
+        "text": "又是在业界认为"
+    },
+    {
+        "timestamp": "2m22s",
+        "similarity": 0.16,
+        "text": "[美国的人能"
+    },
+    {
+        "timestamp": "2m23s",
+        "similarity": 0.164,
+        "text": "[美国的人能]"
+    },
+    {
+        "timestamp": "2m25s",
+        "similarity": 0.239,
+        "text": "当时是认为已经领先全世界)"
+    },
+    {
+        "timestamp": "2m26s",
+        "similarity": 0.233,
+        "text": "（DeepSeek）在这个关键的时间点上开源"
+    },
+    {
+        "timestamp": "2m28s",
+        "similarity": 0.156,
+        "text": "所有这些要素合在一起"
+    },
+    {
+        "timestamp": "2m29s",
+        "similarity": 0.157,
+        "text": "所有这些要素合在一起一"
+    },
+    {
+        "timestamp": "2m31s",
+        "similarity": 0.161,
+        "text": "才引发了第一次震撼"
+    },
+    {
+        "timestamp": "2m33s",
+        "similarity": 0.106,
+        "text": "这次推出的v4版本0"
+    },
+    {
+        "timestamp": "2m34s",
+        "similarity": 0.182,
+        "text": "这次推出的v4版本"
+    },
+    {
+        "timestamp": "2m35s",
+        "similarity": 0.159,
+        "text": "在技术性能上"
+    },
+    {
+        "timestamp": "2m38s",
+        "similarity": 0.14,
+        "text": "当然也是有很多升的"
+    },
+    {
+        "timestamp": "2m39s",
+        "similarity": 0.115,
+        "text": "比如说1.6万亿参数时"
+    },
+    {
+        "timestamp": "2m40s",
+        "similarity": 0.147,
+        "text": "比如说1.6万亿参数"
+    },
+    {
+        "timestamp": "2m41s",
+        "similarity": 0.191,
+        "text": "百万级（词元）的上下文"
+    },
+    {
+        "timestamp": "2m44s",
+        "similarity": 0.178,
+        "text": "效率更进一步提升"
+    },
+    {
+        "timestamp": "2m45s",
+        "similarity": 0.161,
+        "text": "从而它的推本"
+    },
+    {
+        "timestamp": "2m46s",
+        "similarity": 0.173,
+        "text": "从而它的推成本性"
+    },
+    {
+        "timestamp": "2m49s",
+        "similarity": 0.447,
+        "text": "仅仅为GPT-5.5的七分之一"
+    },
+    {
+        "timestamp": "2m50s",
+        "similarity": 0.22,
+        "text": "但这些技术性能的提升"
+    },
+    {
+        "timestamp": "2m53s",
+        "similarity": 0.201,
+        "text": "都不是这次引发如此之大震撼的核心原因"
+    },
+    {
+        "timestamp": "2m56s",
+        "similarity": 0.188,
+        "text": "这次颠覆性的突破"
+    },
+    {
+        "timestamp": "2m58s",
+        "similarity": 0.092,
+        "text": "在于它引入了一个"
+    },
+    {
+        "timestamp": "3m01s",
+        "similarity": 0.171,
+        "text": "关键性的“虚拟硬件层"
+    },
+    {
+        "timestamp": "3m02s",
+        "similarity": 0.155,
+        "text": "那我们如何理解"
+    },
+    {
+        "timestamp": "3m04s",
+        "similarity": 0.108,
+        "text": "这个“虚拟硬件层”呢"
+    },
+    {
+        "timestamp": "3m06s",
+        "similarity": 0.17,
+        "text": "前面谈到的第一次震撼"
+    },
+    {
+        "timestamp": "3m10s",
+        "similarity": 0.161,
+        "text": "在效率上获得的极提升"
+    },
+    {
+        "timestamp": "3m11s",
+        "similarity": 0.132,
+        "text": "它对英伟达芯的冲击"
+    },
+    {
+        "timestamp": "3m14s",
+        "similarity": 0.719,
+        "text": "是减少了它的需求"
+    },
+    {
+        "timestamp": "3m17s",
+        "similarity": 0.719,
+        "text": "因为在这个硬件之上"
+    },
+    {
+        "timestamp": "3m18s",
+        "similarity": 0.73,
+        "text": "还有一个“护城河”是叫CUDA"
+    },
+    {
+        "timestamp": "3m21s",
+        "similarity": 0.212,
+        "text": "就是在硬件基础上的开发平台"
+    },
+    {
+        "timestamp": "3m24s",
+        "similarity": 0.107,
+        "text": "已经形成了事实上的"
+    },
+    {
+        "timestamp": "3m25s",
+        "similarity": 0.183,
+        "text": "主流软件开发平台"
+    },
+    {
+        "timestamp": "3m28s",
+        "similarity": 0.469,
+        "text": "在这个平台上开发的软件"
+    },
+    {
+        "timestamp": "3m30s",
+        "similarity": 0.446,
+        "text": "虽然理论上说"
+    },
+    {
+        "timestamp": "3m31s",
+        "similarity": 0.451,
+        "text": "它可以迁移到"
+    },
+    {
+        "timestamp": "3m32s",
+        "similarity": 0.481,
+        "text": "别的芯片硬件平台上"
+    },
+    {
+        "timestamp": "3m35s",
+        "similarity": 0.159,
+        "text": "但是它的成本会增加"
+    },
+    {
+        "timestamp": "3m37s",
+        "similarity": 0.164,
+        "text": "因为这个比较复杂"
+    },
+    {
+        "timestamp": "3m39s",
+        "similarity": 0.172,
+        "text": "耗用的时间很长"
+    },
+    {
+        "timestamp": "3m40s",
+        "similarity": 0.132,
+        "text": "所以CUDA"
+    },
+    {
+        "timestamp": "3m41s",
+        "similarity": 0.165,
+        "text": "相当于对英伟达芯"
+    },
+    {
+        "timestamp": "3m42s",
+        "similarity": 0.134,
+        "text": "相当于对英伟达芯片"
+    },
+    {
+        "timestamp": "3m43s",
+        "similarity": 0.111,
+        "text": "相当于对英伟达芯"
+    },
+    {
+        "timestamp": "3m44s",
+        "similarity": 0.097,
+        "text": "它是有一定锁定作"
+    },
+    {
+        "timestamp": "3m46s",
+        "similarity": 0.187,
+        "text": "即使在软件效率提升之后"
+    },
+    {
+        "timestamp": "3m50s",
+        "similarity": 0.136,
+        "text": "意味着你原来要5万美元芯片做的事情"
+    },
+    {
+        "timestamp": "3m53s",
+        "similarity": 0.202,
+        "text": "现在可能只要英伟达1万美元芯片就可以了"
+    },
+    {
+        "timestamp": "3m55s",
+        "similarity": 0.188,
+        "text": "但只要你还是在u平台上"
+    },
+    {
+        "timestamp": "3m56s",
+        "similarity": 0.188,
+        "text": "但只要你还是在CUDA平台上"
+    },
+    {
+        "timestamp": "3m57s",
+        "similarity": 0.231,
+        "text": "但只要你还是在U平台上"
+    },
+    {
+        "timestamp": "3m58s",
+        "similarity": 0.188,
+        "text": "开发了软件"
+    },
+    {
+        "timestamp": "4m01s",
+        "similarity": 0.159,
+        "text": "还是得用英伟达的芯片"
+    },
+    {
+        "timestamp": "4m05s",
+        "similarity": 0.748,
+        "text": "但是“虚拟硬件层”这个概念"
+    },
+    {
+        "timestamp": "4m06s",
+        "similarity": 0.742,
+        "text": "并不是Deepsek的首创"
+    },
+    {
+        "timestamp": "4m09s",
+        "similarity": 0.147,
+        "text": "DeepSek的是d"
+    },
+    {
+        "timestamp": "4m11s",
+        "similarity": 0.181,
+        "text": "第一个在人工智能平台上"
+    },
+    {
+        "timestamp": "4m13s",
+        "similarity": 0.145,
+        "text": "引入这样一个设计理念的"
+    },
+    {
+        "timestamp": "4m16s",
+        "similarity": 0.171,
+        "text": "有了“虚拟硬件层”以后"
+    },
+    {
+        "timestamp": "4m17s",
+        "similarity": 0.12,
+        "text": "开发"
+    },
+    {
+        "timestamp": "4m18s",
+        "similarity": 0.175,
+        "text": "软件开发"
+    },
+    {
+        "timestamp": "4m19s",
+        "similarity": 0.146,
+        "text": "就可以最大限度地"
+    },
+    {
+        "timestamp": "4m20s",
+        "similarity": 0.11,
+        "text": "脱离对底层芯片的依赖少"
+    },
+    {
+        "timestamp": "4m22s",
+        "similarity": 0.114,
+        "text": "脱离对底层芯片的依赖"
+    },
+    {
+        "timestamp": "4m25s",
+        "similarity": 0.22,
+        "text": "相当于在不同的算芯片上"
+    },
+    {
+        "timestamp": "4m27s",
+        "similarity": 0.182,
+        "text": "加了一个通用的软件平台"
+    },
+    {
+        "timestamp": "4m28s",
+        "similarity": 0.111,
+        "text": "这样一个平台"
+    },
+    {
+        "timestamp": "4m30s",
+        "similarity": 0.125,
+        "text": "我们过去就把它称为是操作系统"
+    },
+    {
+        "timestamp": "4m32s",
+        "similarity": 0.202,
+        "text": "有了这个人工智能的操作系统之后"
+    },
+    {
+        "timestamp": "4m36s",
+        "similarity": 0.75,
+        "text": "以后人们在开发人工智能软件的时候"
+    },
+    {
+        "timestamp": "4m38s",
+        "similarity": 0.241,
+        "text": "就可以很容易"
+    },
+    {
+        "timestamp": "4m39s",
+        "similarity": 0.245,
+        "text": "跑在不同厂家的芯片上"
+    },
+    {
+        "timestamp": "4m43s",
+        "similarity": 0.156,
+        "text": "你的人工智能模"
+    },
+    {
+        "timestamp": "4m44s",
+        "similarity": 0.148,
+        "text": "当然可以继续用英伟达的芯片"
+    },
+    {
+        "timestamp": "4m47s",
+        "similarity": 0.174,
+        "text": "但也可以很容易采其他家"
+    },
+    {
+        "timestamp": "4m51s",
+        "similarity": 0.161,
+        "text": "如华为昇腾寒武纪海光阿"
+    },
+    {
+        "timestamp": "4m52s",
+        "similarity": 0.204,
+        "text": "比如华为昇腾寒武纪海光阿里"
+    },
+    {
+        "timestamp": "4m56s",
+        "similarity": 0.208,
+        "text": "摩尔线程沐曦股份壁仞科技天数智芯"
+    },
+    {
+        "timestamp": "4m57s",
+        "similarity": 0.178,
+        "text": "燧原科技 昆仑芯清微智能等等"
+    },
+    {
+        "timestamp": "5m00s",
+        "similarity": 0.145,
+        "text": "一大批中国算力芯片"
+    },
+    {
+        "timestamp": "5m03s",
+        "similarity": 0.187,
+        "text": "所以这些不同厂家的芯片"
+    },
+    {
+        "timestamp": "5m07s",
+        "similarity": 0.181,
+        "text": "都变成无差异的标准算力单元"
+    },
+    {
+        "timestamp": "5m11s",
+        "similarity": 0.166,
+        "text": "模型无需修改核代码"
+    },
+    {
+        "timestamp": "5m12s",
+        "similarity": 0.136,
+        "text": "就可以在任意芯片上高效运行"
+    },
+    {
+        "timestamp": "5m13s",
+        "similarity": 0.17,
+        "text": "就可以在任意芯上效运"
+    },
+    {
+        "timestamp": "5m16s",
+        "similarity": 0.327,
+        "text": "对客户来说"
+    },
+    {
+        "timestamp": "5m17s",
+        "similarity": 0.328,
+        "text": "它就实现了算力的自由"
+    },
+    {
+        "timestamp": "5m20s",
+        "similarity": 0.224,
+        "text": "也就是英伟达原来的"
+    },
+    {
+        "timestamp": "5m21s",
+        "similarity": 0.183,
+        "text": "CUDA这个“护城河"
+    },
+    {
+        "timestamp": "5m23s",
+        "similarity": 0.207,
+        "text": "很大程度上消失了"
+    },
+    {
+        "timestamp": "5m25s",
+        "similarity": 0.117,
+        "text": "为了实现这一目标"
+    },
+    {
+        "timestamp": "5m26s",
+        "similarity": 0.17,
+        "text": "为了实现这标"
+    },
+    {
+        "timestamp": "5m27s",
+        "similarity": 0.144,
+        "text": "完成了从CUDA到全栈异构的重构"
+    },
+    {
+        "timestamp": "5m28s",
+        "similarity": 0.178,
+        "text": "完成了从CUDa到全栈异构的重构"
+    },
+    {
+        "timestamp": "5m31s",
+        "similarity": 0.15,
+        "text": "完成了从CUDA到全栈异构的重构"
+    },
+    {
+        "timestamp": "5m32s",
+        "similarity": 0.719,
+        "text": "完成了从CuDa到全栈异构的重构"
+    },
+    {
+        "timestamp": "5m33s",
+        "similarity": 0.74,
+        "text": "这个难度被业界形容为"
+    },
+    {
+        "timestamp": "5m37s",
+        "similarity": 0.727,
+        "text": "“就像在万米高空换飞机的发动机一样"
+    },
+    {
+        "timestamp": "5m39s",
+        "similarity": 0.156,
+        "text": "底层代码的全栈重写"
+    },
+    {
+        "timestamp": "5m42s",
+        "similarity": 0.24,
+        "text": "它是重写了200多个核心的计算单元"
+    },
+    {
+        "timestamp": "5m46s",
+        "similarity": 0.157,
+        "text": "摆脱了对CUDA算的依赖"
+    },
+    {
+        "timestamp": "5m48s",
+        "similarity": 0.182,
+        "text": "核心代码同时可以兼容CUDACANN"
+    },
+    {
+        "timestamp": "5m51s",
+        "similarity": 0.25,
+        "text": "这个CANn是华为的开发平台"
+    },
+    {
+        "timestamp": "5m52s",
+        "similarity": 0.232,
+        "text": "这个CANN是华为的开发平台"
+    },
+    {
+        "timestamp": "5m55s",
+        "similarity": 0.236,
+        "text": "还有ROCm这个是AMD（超威半导体）的"
+    },
+    {
+        "timestamp": "5m58s",
+        "similarity": 0.237,
+        "text": "人工智能开发平台"
+    },
+    {
+        "timestamp": "5m59s",
+        "similarity": 0.206,
+        "text": "除了这个以外"
+    },
+    {
+        "timestamp": "6m00s",
+        "similarity": 0.177,
+        "text": "多芯片的原生适配一"
+    },
+    {
+        "timestamp": "6m01s",
+        "similarity": 0.218,
+        "text": "多芯片的原生适配"
+    },
+    {
+        "timestamp": "6m02s",
+        "similarity": 0.175,
+        "text": "就是v4发布当天"
+    },
+    {
+        "timestamp": "6m05s",
+        "similarity": 0.183,
+        "text": "华为昇腾寒武纪海光等"
+    },
+    {
+        "timestamp": "6m07s",
+        "similarity": 0.207,
+        "text": "8家国产AI芯片厂商"
+    },
+    {
+        "timestamp": "6m12s",
+        "similarity": 0.179,
+        "text": "同步宣布完成全链路适配"
+    },
+    {
+        "timestamp": "6m13s",
+        "similarity": 0.185,
+        "text": "华为昇腾950芯"
+    },
+    {
+        "timestamp": "6m14s",
+        "similarity": 0.234,
+        "text": "实现20毫秒超低延迟推理"
+    },
+    {
+        "timestamp": "6m17s",
+        "similarity": 0.148,
+        "text": "单卡吞吐量达4700tpS"
+    },
+    {
+        "timestamp": "6m22s",
+        "similarity": 0.207,
+        "text": "还有一些细粒度上的并行兼容"
+    },
+    {
+        "timestamp": "6m24s",
+        "similarity": 0.137,
+        "text": "首次在正式的技术文档中"
+    },
+    {
+        "timestamp": "6m25s",
+        "similarity": 0.152,
+        "text": "首次在正式的档中"
+    },
+    {
+        "timestamp": "6m26s",
+        "similarity": 0.161,
+        "text": "将华为与英达并列"
+    },
+    {
+        "timestamp": "6m28s",
+        "similarity": 0.154,
+        "text": "验证细粒度专业并方案"
+    },
+    {
+        "timestamp": "6m31s",
+        "similarity": 0.172,
+        "text": "验证细粒度专业并行方案"
+    },
+    {
+        "timestamp": "6m32s",
+        "similarity": 0.167,
+        "text": "实现不同芯集群之间的"
+    },
+    {
+        "timestamp": "6m34s",
+        "similarity": 0.131,
+        "text": "[无缝协同调度"
+    },
+    {
+        "timestamp": "6m35s",
+        "similarity": 0.119,
+        "text": "缝协同调度"
+    },
+    {
+        "timestamp": "6m36s",
+        "similarity": 0.255,
+        "text": "无缝协同调度"
+    },
+    {
+        "timestamp": "6m37s",
+        "similarity": 0.218,
+        "text": "V4版本的跨芯片平台"
+    },
+    {
+        "timestamp": "6m39s",
+        "similarity": 0.737,
+        "text": "应用程序接口aPi接口的"
+    },
+    {
+        "timestamp": "6m40s",
+        "similarity": 0.745,
+        "text": "应用程序接口api接口的"
+    },
+    {
+        "timestamp": "6m41s",
+        "similarity": 0.741,
+        "text": "标准化开放性等等"
+    },
+    {
+        "timestamp": "6m44s",
+        "similarity": 0.183,
+        "text": "可以使软件开发人员"
+    },
+    {
+        "timestamp": "6m47s",
+        "similarity": 0.179,
+        "text": "基本上不再太多地关心底层的硬件"
+    },
+    {
+        "timestamp": "6m49s",
+        "similarity": 0.196,
+        "text": "充分地兼容现有的软硬件资源"
+    },
+    {
+        "timestamp": "6m52s",
+        "similarity": 0.199,
+        "text": "这可以使开发和部署人工智能的软件"
+    },
+    {
+        "timestamp": "6m55s",
+        "similarity": 0.196,
+        "text": "成本获得显著降低"
+    },
+    {
+        "timestamp": "6m58s",
+        "similarity": 0.737,
+        "text": "开发周期也可以极大地缩短"
+    },
+    {
+        "timestamp": "7m00s",
+        "similarity": 0.728,
+        "text": "有人认为"
+    },
+    {
+        "timestamp": "7m04s",
+        "similarity": 0.747,
+        "text": "它的成本降低的幅度相比以前"
+    },
+    {
+        "timestamp": "7m05s",
+        "similarity": 0.74,
+        "text": "有70%的降迎"
+    },
+    {
+        "timestamp": "7m06s",
+        "similarity": 0.726,
+        "text": "开发周期缩短的比例"
+    },
+    {
+        "timestamp": "7m08s",
+        "similarity": 0.09,
+        "text": "b在0%"
+    },
+    {
+        "timestamp": "7m10s",
+        "similarity": 0.126,
+        "text": "当然这个不同的软件"
+    },
+    {
+        "timestamp": "7m11s",
+        "similarity": 0.115,
+        "text": "可能有差异业"
+    },
+    {
+        "timestamp": "7m12s",
+        "similarity": 0.159,
+        "text": "可能有差异"
+    },
+    {
+        "timestamp": "7m13s",
+        "similarity": 0.263,
+        "text": "但这可以作为一个重要的参考"
+    },
+    {
+        "timestamp": "7m15s",
+        "similarity": 0.166,
+        "text": "这样一来0勿"
+    },
+    {
+        "timestamp": "7m17s",
+        "similarity": 0.181,
+        "text": "将会形成一个非常重要的趋势"
+    },
+    {
+        "timestamp": "7m19s",
+        "similarity": 0.167,
+        "text": "就是中国企业"
+    },
+    {
+        "timestamp": "7m20s",
+        "similarity": 0.178,
+        "text": "就是中国企业A"
+    },
+    {
+        "timestamp": "7m21s",
+        "similarity": 0.224,
+        "text": "会越来越占据"
+    },
+    {
+        "timestamp": "7m23s",
+        "similarity": 0.221,
+        "text": "企业的标准和引领方向的地位"
+    },
+    {
+        "timestamp": "7m25s",
+        "similarity": 0.218,
+        "text": "而这个生态的地位"
+    },
+    {
+        "timestamp": "7m28s",
+        "similarity": 0.14,
+        "text": "过去一直是由美国公司"
+    },
+    {
+        "timestamp": "7m30s",
+        "similarity": 0.169,
+        "text": "或者其他欧洲公司来主导"
+    },
+    {
+        "timestamp": "7m34s",
+        "similarity": 0.215,
+        "text": "技术和产业上的影响"
+    },
+    {
+        "timestamp": "7m35s",
+        "similarity": 0.141,
+        "text": "其实只是一个方面"
+    },
+    {
+        "timestamp": "7m36s",
+        "similarity": 0.198,
+        "text": "DeepSeek的两次震撼"
+    },
+    {
+        "timestamp": "7m38s",
+        "similarity": 0.207,
+        "text": "Deepsek的两次震撼"
+    },
+    {
+        "timestamp": "7m40s",
+        "similarity": 0.391,
+        "text": "还有一个时间点把握上"
+    },
+    {
+        "timestamp": "7m41s",
+        "similarity": 0.397,
+        "text": "带来的社会心理方面的震撼"
+    },
+    {
+        "timestamp": "7m42s",
+        "similarity": 0.528,
+        "text": "带来的社会心理面的震撼"
+    },
+    {
+        "timestamp": "7m43s",
+        "similarity": 0.395,
+        "text": "带来的社会心理方面的震撼"
+    },
+    {
+        "timestamp": "7m45s",
+        "similarity": 0.16,
+        "text": "2025年初是什么时间点呢"
+    },
+    {
+        "timestamp": "7m48s",
+        "similarity": 0.157,
+        "text": "特朗普第二次当选美国总统"
+    },
+    {
+        "timestamp": "7m49s",
+        "similarity": 0.148,
+        "text": "是1月20日正上"
+    },
+    {
+        "timestamp": "7m51s",
+        "similarity": 0.137,
+        "text": "他一上任当天全扩大了"
+    },
+    {
+        "timestamp": "7m54s",
+        "similarity": 0.168,
+        "text": "他一上任当天全扩了"
+    },
+    {
+        "timestamp": "7m56s",
+        "similarity": 0.165,
+        "text": "对中国贸易和芯片业的遏制"
+    },
+    {
+        "timestamp": "7m57s",
+        "similarity": 0.137,
+        "text": "对中国贸易和芯业的遏制"
+    },
+    {
+        "timestamp": "7m58s",
+        "similarity": 0.216,
+        "text": "Deepsek"
+    },
+    {
+        "timestamp": "7m59s",
+        "similarity": 0.213,
+        "text": "就在1月20日当天"
+    },
+    {
+        "timestamp": "8m00s",
+        "similarity": 0.224,
+        "text": "就在1月20日当"
+    },
+    {
+        "timestamp": "8m01s",
+        "similarity": 0.217,
+        "text": "宣布开"
+    },
+    {
+        "timestamp": "8m03s",
+        "similarity": 0.256,
+        "text": "并且迅速冲上下载量的榜首"
+    },
+    {
+        "timestamp": "8m05s",
+        "similarity": 0.212,
+        "text": "并且迅速冲上下载的榜首"
+    },
+    {
+        "timestamp": "8m06s",
+        "similarity": 0.164,
+        "text": "这极大地稀释了"
+    },
+    {
+        "timestamp": "8m09s",
+        "similarity": 0.194,
+        "text": "特朗普贸易战和科技战带来的影响"
+    },
+    {
+        "timestamp": "8m10s",
+        "similarity": 0.152,
+        "text": "今年3月美国通过了"
+    },
+    {
+        "timestamp": "8m13s",
+        "similarity": 0.13,
+        "text": "《芯安全法案"
+    },
+    {
+        "timestamp": "8m14s",
+        "similarity": 0.128,
+        "text": "4月22又通过了"
+    },
+    {
+        "timestamp": "8m16s",
+        "similarity": 0.148,
+        "text": "《硬件技术控制多边协调法案》("
+    },
+    {
+        "timestamp": "8m19s",
+        "similarity": 0.182,
+        "text": "《硬件技术控制多边协调法案"
+    },
+    {
+        "timestamp": "8m21s",
+        "similarity": 0.691,
+        "text": "也称MATCH法案"
+    },
+    {
+        "timestamp": "8m23s",
+        "similarity": 0.717,
+        "text": "这全面升级了"
+    },
+    {
+        "timestamp": "8m24s",
+        "similarity": 0.714,
+        "text": "对中国芯片的遏制"
+    },
+    {
+        "timestamp": "8m25s",
+        "similarity": 0.693,
+        "text": "对中国芯片"
+    },
+    {
+        "timestamp": "8m26s",
+        "similarity": 0.705,
+        "text": "Daeeob"
+    },
+    {
+        "timestamp": "8m27s",
+        "similarity": 0.696,
+        "text": "就是在4月2日"
+    },
+    {
+        "timestamp": "8m29s",
+        "similarity": 0.693,
+        "text": "MaTCH法案通过后的2天发布"
+    },
+    {
+        "timestamp": "8m30s",
+        "similarity": 0.672,
+        "text": "MATCH法案通过后的2天发布"
+    },
+    {
+        "timestamp": "8m31s",
+        "similarity": 0.152,
+        "text": "可以说在时间点上"
+    },
+    {
+        "timestamp": "8m32s",
+        "similarity": 0.153,
+        "text": "又是反手"
+    },
+    {
+        "timestamp": "8m33s",
+        "similarity": 0.154,
+        "text": "给美国新遏制措施重拳回击"
+    },
+    {
+        "timestamp": "8m37s",
+        "similarity": 0.165,
+        "text": "这在社会心理效果上"
+    },
+    {
+        "timestamp": "8m39s",
+        "similarity": 0.123,
+        "text": "是有相当大戏剧性的"
+    },
+    {
+        "timestamp": "8m42s",
+        "similarity": 0.143,
+        "text": "这是它再次“出圈”的一个重要原因"
+    },
+    {
+        "timestamp": "8m44s",
+        "similarity": 0.155,
+        "text": "这也会给美国的精英层"
+    },
+    {
+        "timestamp": "8m47s",
+        "similarity": 0.214,
+        "text": "带来心理上的巨大震撼"
+    },
+    {
+        "timestamp": "8m49s",
+        "similarity": 0.192,
+        "text": "他们老是以为"
+    },
+    {
+        "timestamp": "8m50s",
+        "similarity": 0.163,
+        "text": "还可以遏制中国公"
+    },
+    {
+        "timestamp": "8m52s",
+        "similarity": 0.228,
+        "text": "但中国总是能够在"
+    },
+    {
+        "timestamp": "8m55s",
+        "similarity": 0.256,
+        "text": "出乎他们意料的方向上"
+    },
+    {
+        "timestamp": "8m57s",
+        "similarity": 0.737,
+        "text": "迅速给予致命的还击"
+    },
+    {
+        "timestamp": "8m58s",
+        "similarity": 0.739,
+        "text": "这就叫“你打你的我打我的"
+    },
+    {
+        "timestamp": "9m02s",
+        "similarity": 0.207,
+        "text": "我们总是能够让他们的遏制措施"
+    },
+    {
+        "timestamp": "9m04s",
+        "similarity": 0.168,
+        "text": "迅速地成为全世界的笑料"
+    },
+    {
+        "timestamp": "9m06s",
+        "similarity": 0.19,
+        "text": "这就是中国谢谢大家"
+    },
+    {
+        "timestamp": "9m13s",
+        "similarity": 0.116,
+        "text": "这就"
+    },
+    {
+        "timestamp": "9m14s",
+        "similarity": 0.05,
+        "text": "成大事必有缘幅"
+    },
+    {
+        "timestamp": "9m15s",
+        "similarity": 0.06,
+        "text": "成大事必有缘"
+    },
+    {
+        "timestamp": "9m16s",
+        "similarity": 0.061,
+        "text": "本节目是由新代高端白酒"
+    },
+    {
+        "timestamp": "9m17s",
+        "similarity": 0.101,
+        "text": "国缘特约播出的"
+    },
+    {
+        "timestamp": "9m19s",
+        "similarity": 0.645,
+        "text": "刚才汪涛先给出了演讲"
+    },
+    {
+        "timestamp": "9m20s",
+        "similarity": 0.655,
+        "text": "我还记得第次"
+    },
+    {
+        "timestamp": "9m21s",
+        "similarity": 0.665,
+        "text": "我还记得第一次"
+    },
+    {
+        "timestamp": "9m23s",
+        "similarity": 0.671,
+        "text": "汪涛先生来上节目的时候"
+    },
+    {
+        "timestamp": "9m24s",
+        "similarity": 0.559,
+        "text": "当时说到中国的芯片业"
+    },
+    {
+        "timestamp": "9m26s",
+        "similarity": 0.491,
+        "text": "当时就说一定会“突围"
+    },
+    {
+        "timestamp": "9m27s",
+        "similarity": 0.581,
+        "text": "而且“轻舟已过方重山"
+    },
+    {
+        "timestamp": "9m28s",
+        "similarity": 0.605,
+        "text": "而且“轻舟已过方重山”么"
+    },
+    {
+        "timestamp": "9m29s",
+        "similarity": 0.079,
+        "text": "我想问一个问题这就是"
+    },
+    {
+        "timestamp": "9m30s",
+        "similarity": 0.122,
+        "text": "说到DeepSeek4"
+    },
+    {
+        "timestamp": "9m31s",
+        "similarity": 0.102,
+        "text": "因为以往说到英伟达讲"
+    },
+    {
+        "timestamp": "9m32s",
+        "similarity": 0.07,
+        "text": "因为以往说到英伟达询"
+    },
+    {
+        "timestamp": "9m33s",
+        "similarity": 0.106,
+        "text": "第一它芯片很厉害"
+    },
+    {
+        "timestamp": "9m34s",
+        "similarity": 0.076,
+        "text": "第一它芯片很厉害讲"
+    },
+    {
+        "timestamp": "9m35s",
+        "similarity": 0.662,
+        "text": "第二在芯片背后"
+    },
+    {
+        "timestamp": "9m36s",
+        "similarity": 0.664,
+        "text": "它还有CUDA系统在托着门程"
+    },
+    {
+        "timestamp": "9m37s",
+        "similarity": 0.671,
+        "text": "它还有CUDA系统在托着"
+    },
+    {
+        "timestamp": "9m39s",
+        "similarity": 0.564,
+        "text": "所以像DeepSeekV4"
+    },
+    {
+        "timestamp": "9m40s",
+        "similarity": 0.498,
+        "text": "它的这次“突围"
+    },
+    {
+        "timestamp": "9m41s",
+        "similarity": 0.678,
+        "text": "是不是意味着英伟达的“护城河"
+    },
+    {
+        "timestamp": "9m45s",
+        "similarity": 0.353,
+        "text": "某种程度已经被我们越过去了"
+    },
+    {
+        "timestamp": "9m47s",
+        "similarity": 0.634,
+        "text": "因为CUDA的生态"
+    },
+    {
+        "timestamp": "9m48s",
+        "similarity": 0.674,
+        "text": "因为CUDA的态"
+    },
+    {
+        "timestamp": "9m49s",
+        "similarity": 0.582,
+        "text": "一般的人可能不是太关注"
+    },
+    {
+        "timestamp": "9m51s",
+        "similarity": 0.667,
+        "text": "一般的人可能不是太关注是"
+    },
+    {
+        "timestamp": "9m53s",
+        "similarity": 0.683,
+        "text": "专业人员是很清楚的"
+    },
+    {
+        "timestamp": "9m57s",
+        "similarity": 0.234,
+        "text": "它是对整个使用者的使用习惯"
+    },
+    {
+        "timestamp": "9m58s",
+        "similarity": 0.22,
+        "text": "它的很多的软件"
+    },
+    {
+        "timestamp": "9m59s",
+        "similarity": 0.076,
+        "text": "它的很多的件"
+    },
+    {
+        "timestamp": "10m00s",
+        "similarity": 0.088,
+        "text": "开发完了后这就是国"
+    },
+    {
+        "timestamp": "10m01s",
+        "similarity": 0.128,
+        "text": "它就成了一个资产这就是中国"
+    },
+    {
+        "timestamp": "10m03s",
+        "similarity": 0.123,
+        "text": "沉淀的资产这就是中国"
+    },
+    {
+        "timestamp": "10m05s",
+        "similarity": 0.062,
+        "text": "即使中国的芯片做出来讲"
+    },
+    {
+        "timestamp": "10m07s",
+        "similarity": 0.086,
+        "text": "你要想迁移更换讲"
+    },
+    {
+        "timestamp": "10m08s",
+        "similarity": 0.258,
+        "text": "这都是一个很大的负担"
+    },
+    {
+        "timestamp": "10m10s",
+        "similarity": 0.256,
+        "text": "因为你有的软件"
+    },
+    {
+        "timestamp": "10m12s",
+        "similarity": 0.45,
+        "text": "你都得重新去开发"
+    },
+    {
+        "timestamp": "10m15s",
+        "similarity": 0.228,
+        "text": "现在中国的很多的算力芯片的企业"
+    },
+    {
+        "timestamp": "10m17s",
+        "similarity": 0.196,
+        "text": "就是我们前面提到的"
+    },
+    {
+        "timestamp": "10m18s",
+        "similarity": 0.19,
+        "text": "应该说它们都还是非常努力的"
+    },
+    {
+        "timestamp": "10m19s",
+        "similarity": 0.217,
+        "text": "应该说它们都还是非常努力的一"
+    },
+    {
+        "timestamp": "10m20s",
+        "similarity": 0.632,
+        "text": "应该说它们都还是常努的"
+    },
+    {
+        "timestamp": "10m23s",
+        "similarity": 0.67,
+        "text": "几乎所有的芯片的厂家"
+    },
+    {
+        "timestamp": "10m25s",
+        "similarity": 0.689,
+        "text": "都开发有自己的"
+    },
+    {
+        "timestamp": "10m27s",
+        "similarity": 0.674,
+        "text": "类似CUDA这样的一个软件开发平台"
+    },
+    {
+        "timestamp": "10m28s",
+        "similarity": 0.676,
+        "text": "类似CUDA这样的个软件开发平台"
+    },
+    {
+        "timestamp": "10m29s",
+        "similarity": 0.078,
+        "text": "平台各个一样这就中国"
+    },
+    {
+        "timestamp": "10m30s",
+        "similarity": 0.104,
+        "text": "平台各个不一样这就是中"
+    },
+    {
+        "timestamp": "10m31s",
+        "similarity": 0.114,
+        "text": "这就使得迁移的过程中"
+    },
+    {
+        "timestamp": "10m34s",
+        "similarity": 0.138,
+        "text": "它就会存在这样的一个障碍"
+    },
+    {
+        "timestamp": "10m35s",
+        "similarity": 0.191,
+        "text": "需要很的软开发的工作"
+    },
+    {
+        "timestamp": "10m36s",
+        "similarity": 0.173,
+        "text": "需要很多的软件开发的工作二厂"
+    },
+    {
+        "timestamp": "10m37s",
+        "similarity": 0.199,
+        "text": "需要很多的软件开发的工作"
+    },
+    {
+        "timestamp": "10m38s",
+        "similarity": 0.226,
+        "text": "需要很多的软件开发的工作三"
+    },
+    {
+        "timestamp": "10m39s",
+        "similarity": 0.224,
+        "text": "这就是成本和它的难度"
+    },
+    {
+        "timestamp": "10m41s",
+        "similarity": 0.672,
+        "text": "但是有了这样的一个“虚拟硬件层"
+    },
+    {
+        "timestamp": "10m45s",
+        "similarity": 0.641,
+        "text": "以后它再进迁移"
+    },
+    {
+        "timestamp": "10m48s",
+        "similarity": 0.698,
+        "text": "这就变得比以前要容易很多了"
+    },
+    {
+        "timestamp": "10m49s",
+        "similarity": 0.694,
+        "text": "这就变得以前要容易很多了"
+    },
+    {
+        "timestamp": "10m50s",
+        "similarity": 0.059,
+        "text": "就不会受困于CUDA系统"
+    },
+    {
+        "timestamp": "10m52s",
+        "similarity": 0.103,
+        "text": "对是这样的讲"
+    },
+    {
+        "timestamp": "10m55s",
+        "similarity": 0.767,
+        "text": "汪涛老师刚才演讲的概念很好"
+    },
+    {
+        "timestamp": "10m58s",
+        "similarity": 0.204,
+        "text": "它叫作是“万米高空中的调换发动机"
+    },
+    {
+        "timestamp": "11m00s",
+        "similarity": 0.678,
+        "text": "“硬软件双层护城河”易"
+    },
+    {
+        "timestamp": "11m02s",
+        "similarity": 0.599,
+        "text": "“硬软件双层护城河”是"
+    },
+    {
+        "timestamp": "11m03s",
+        "similarity": 0.66,
+        "text": "硬件是芯片英伟达的芯片显"
+    },
+    {
+        "timestamp": "11m04s",
+        "similarity": 0.638,
+        "text": "硬件是芯片英伟达的芯片"
+    },
+    {
+        "timestamp": "11m06s",
+        "similarity": 0.173,
+        "text": "然后软件是整个的cuDa的生态"
+    },
+    {
+        "timestamp": "11m07s",
+        "similarity": 0.403,
+        "text": "然后软件是整个的CUDa的态"
+    },
+    {
+        "timestamp": "11m08s",
+        "similarity": 0.463,
+        "text": "然后软件是整个的CUDa的生态"
+    },
+    {
+        "timestamp": "11m10s",
+        "similarity": 0.363,
+        "text": "这样一来"
+    },
+    {
+        "timestamp": "11m12s",
+        "similarity": 0.544,
+        "text": "现在换到华为的昇腾芯片"
+    },
+    {
+        "timestamp": "11m14s",
+        "similarity": 0.742,
+        "text": "换到华为的CANN系统软件"
+    },
+    {
+        "timestamp": "11m17s",
+        "similarity": 0.734,
+        "text": "就是生态系统"
+    },
+    {
+        "timestamp": "11m19s",
+        "similarity": 0.262,
+        "text": "然后你哪怕是在使用openal"
+    },
+    {
+        "timestamp": "11m20s",
+        "similarity": 0.297,
+        "text": "然后你哪怕是在使用Openal"
+    },
+    {
+        "timestamp": "11m21s",
+        "similarity": 0.628,
+        "text": "换到使用DeepSeek"
+    },
+    {
+        "timestamp": "11m22s",
+        "similarity": 0.551,
+        "text": "整个丝滑地切换过来"
+    },
+    {
+        "timestamp": "11m23s",
+        "similarity": 0.649,
+        "text": "整个丝滑地切换过来复"
+    },
+    {
+        "timestamp": "11m24s",
+        "similarity": 0.499,
+        "text": "整个丝滑地切换过来上"
+    },
+    {
+        "timestamp": "11m25s",
+        "similarity": 0.575,
+        "text": "整个丝滑地切换过来"
+    },
+    {
+        "timestamp": "11m27s",
+        "similarity": 0.59,
+        "text": "可以说这个是了不起的"
+    },
+    {
+        "timestamp": "11m28s",
+        "similarity": 0.092,
+        "text": "从效果上看试"
+    },
+    {
+        "timestamp": "11m29s",
+        "similarity": 0.083,
+        "text": "好像是一个丝滑的过程讲"
+    },
+    {
+        "timestamp": "11m30s",
+        "similarity": 0.067,
+        "text": "但我们知道讲"
+    },
+    {
+        "timestamp": "11m31s",
+        "similarity": 0.074,
+        "text": "这一路走来艰辛万分讲"
+    },
+    {
+        "timestamp": "11m32s",
+        "similarity": 0.068,
+        "text": "您刚才也说DeepSeek"
+    },
+    {
+        "timestamp": "11m34s",
+        "similarity": 0.653,
+        "text": "您刚才也说Deepseek"
+    },
+    {
+        "timestamp": "11m36s",
+        "similarity": 0.672,
+        "text": "并不是第一家提出要做“虚拟硬件层"
+    },
+    {
+        "timestamp": "11m37s",
+        "similarity": 0.672,
+        "text": "这么一个企业"
+    },
+    {
+        "timestamp": "11m39s",
+        "similarity": 0.324,
+        "text": "但它是第一个在人工智能领域"
+    },
+    {
+        "timestamp": "11m40s",
+        "similarity": 0.271,
+        "text": "但它是第一个在人智能领域"
+    },
+    {
+        "timestamp": "11m41s",
+        "similarity": 0.269,
+        "text": "实现这个想法的企业"
+    },
+    {
+        "timestamp": "11m42s",
+        "similarity": 0.252,
+        "text": "它难度在哪"
+    },
+    {
+        "timestamp": "11m43s",
+        "similarity": 0.664,
+        "text": "虚拟硬件层型"
+    },
+    {
+        "timestamp": "11m44s",
+        "similarity": 0.638,
+        "text": "就是让开发者"
+    },
+    {
+        "timestamp": "11m45s",
+        "similarity": 0.624,
+        "text": "就是让开发者迎"
+    },
+    {
+        "timestamp": "11m46s",
+        "similarity": 0.573,
+        "text": "能够屏蔽掉底层硬件的一些细节"
+    },
+    {
+        "timestamp": "11m48s",
+        "similarity": 0.6,
+        "text": "能够屏蔽掉底层硬件的些细节"
+    },
+    {
+        "timestamp": "11m49s",
+        "similarity": 0.585,
+        "text": "能够屏蔽掉底层硬件的一些细节"
+    },
+    {
+        "timestamp": "11m50s",
+        "similarity": 0.146,
+        "text": "那么这个做到这就是中国"
+    },
+    {
+        "timestamp": "11m51s",
+        "similarity": 0.125,
+        "text": "那么这个做到这就是国"
+    },
+    {
+        "timestamp": "11m52s",
+        "similarity": 0.131,
+        "text": "是意味着说这是国"
+    },
+    {
+        "timestamp": "11m53s",
+        "similarity": 0.148,
+        "text": "开发人员可以不用管了"
+    },
+    {
+        "timestamp": "11m55s",
+        "similarity": 0.219,
+        "text": "但是它做“虚拟硬件层"
+    },
+    {
+        "timestamp": "11m57s",
+        "similarity": 0.219,
+        "text": "它是要一个个都考虑到的"
+    },
+    {
+        "timestamp": "12m00s",
+        "similarity": 0.497,
+        "text": "相当于说可以理解为"
+    },
+    {
+        "timestamp": "12m02s",
+        "similarity": 0.531,
+        "text": "我们原来使用操作系统"
+    },
+    {
+        "timestamp": "12m05s",
+        "similarity": 0.548,
+        "text": "你要安装不同硬件的时候"
+    },
+    {
+        "timestamp": "12m06s",
+        "similarity": 0.514,
+        "text": "它要有一个驱动程序"
+    },
+    {
+        "timestamp": "12m08s",
+        "similarity": 0.704,
+        "text": "这个驱动程序就在于"
+    },
+    {
+        "timestamp": "12m10s",
+        "similarity": 0.671,
+        "text": "它是提供了你的开发平台"
+    },
+    {
+        "timestamp": "12m13s",
+        "similarity": 0.653,
+        "text": "和它底层硬件之间的复"
+    },
+    {
+        "timestamp": "12m14s",
+        "similarity": 0.09,
+        "text": "和它底层硬件之间的讲"
+    },
+    {
+        "timestamp": "12m16s",
+        "similarity": 0.067,
+        "text": "各种不同的接口讲"
+    },
+    {
+        "timestamp": "12m18s",
+        "similarity": 0.158,
+        "text": "每面临一个不同的硬件"
+    },
+    {
+        "timestamp": "12m21s",
+        "similarity": 0.141,
+        "text": "它就要去解决这就是中国"
+    },
+    {
+        "timestamp": "12m22s",
+        "similarity": 0.132,
+        "text": "相当于说这就是中国"
+    },
+    {
+        "timestamp": "12m24s",
+        "similarity": 0.69,
+        "text": "DeepSeek这样的功能"
+    },
+    {
+        "timestamp": "12m25s",
+        "similarity": 0.685,
+        "text": "它把这一些"
+    },
+    {
+        "timestamp": "12m26s",
+        "similarity": 0.651,
+        "text": "它把这一些吧"
+    },
+    {
+        "timestamp": "12m27s",
+        "similarity": 0.661,
+        "text": "跟所有各个不同硬件家吧"
+    },
+    {
+        "timestamp": "12m28s",
+        "similarity": 0.624,
+        "text": "跟所有各个不同硬件家"
+    },
+    {
+        "timestamp": "12m29s",
+        "similarity": 0.617,
+        "text": "跟所有各个不同硬件厂家"
+    },
+    {
+        "timestamp": "12m31s",
+        "similarity": 0.652,
+        "text": "接口细节的技术接口工作"
+    },
+    {
+        "timestamp": "12m33s",
+        "similarity": 0.172,
+        "text": "自己揽下来了"
+    },
+    {
+        "timestamp": "12m34s",
+        "similarity": 0.162,
+        "text": "它把这个工作给做了"
+    },
+    {
+        "timestamp": "12m36s",
+        "similarity": 0.163,
+        "text": "那么提供了一个标准的接口"
+    },
+    {
+        "timestamp": "12m37s",
+        "similarity": 0.635,
+        "text": "将来你调用这个接口就行了"
+    },
+    {
+        "timestamp": "12m40s",
+        "similarity": 0.648,
+        "text": "就不用管它了"
+    },
+    {
+        "timestamp": "12m41s",
+        "similarity": 0.099,
+        "text": "所有的用户"
+    },
+    {
+        "timestamp": "12m42s",
+        "similarity": 0.132,
+        "text": "就是回归到用户的这个角度说"
+    },
+    {
+        "timestamp": "12m43s",
+        "similarity": 0.077,
+        "text": "我只要去用它就可以讲"
+    },
+    {
+        "timestamp": "12m45s",
+        "similarity": 0.058,
+        "text": "管自己的需求讲"
+    },
+    {
+        "timestamp": "12m46s",
+        "similarity": 0.665,
+        "text": "管自己的应用就可以了"
+    },
+    {
+        "timestamp": "12m49s",
+        "similarity": 0.633,
+        "text": "汪老师已经尽可能地用通俗的语言"
+    },
+    {
+        "timestamp": "12m50s",
+        "similarity": 0.656,
+        "text": "把这样一个专业的问题"
+    },
+    {
+        "timestamp": "12m51s",
+        "similarity": 0.658,
+        "text": "跟大家来解释清楚"
+    },
+    {
+        "timestamp": "12m53s",
+        "similarity": 0.724,
+        "text": "大部分都是外行"
+    },
+    {
+        "timestamp": "12m54s",
+        "similarity": 0.679,
+        "text": "我也是外行"
+    },
+    {
+        "timestamp": "12m55s",
+        "similarity": 0.745,
+        "text": "AI竞赛"
+    },
+    {
+        "timestamp": "12m57s",
+        "similarity": 0.721,
+        "text": "到底中国赢还是美国赢"
+    },
+    {
+        "timestamp": "12m58s",
+        "similarity": 0.747,
+        "text": "我说至少我接触中国ai界的朋友"
+    },
+    {
+        "timestamp": "13m02s",
+        "similarity": 0.582,
+        "text": "他们不紧张了"
+    },
+    {
+        "timestamp": "13m04s",
+        "similarity": 0.307,
+        "text": "这是我的感觉"
+    },
+    {
+        "timestamp": "13m05s",
+        "similarity": 0.61,
+        "text": "有压力但不那么紧张"
+    },
+    {
+        "timestamp": "13m07s",
+        "similarity": 0.67,
+        "text": "你前面也提到"
+    },
+    {
+        "timestamp": "13m10s",
+        "similarity": 0.701,
+        "text": "我们这个线打通了"
+    },
+    {
+        "timestamp": "13m11s",
+        "similarity": 0.057,
+        "text": "在2021年2022年的时候试"
+    },
+    {
+        "timestamp": "13m14s",
+        "similarity": 0.093,
+        "text": "在展望芯片业未来的时候讲"
+    },
+    {
+        "timestamp": "13m16s",
+        "similarity": 0.768,
+        "text": "大家都说应该在2025年左右"
+    },
+    {
+        "timestamp": "13m17s",
+        "similarity": 0.763,
+        "text": "我们会看到很明显的飞跃"
+    },
+    {
+        "timestamp": "13m19s",
+        "similarity": 0.636,
+        "text": "事实上现在我发现"
+    },
+    {
+        "timestamp": "13m20s",
+        "similarity": 0.645,
+        "text": "专业人士当时的预判"
+    },
+    {
+        "timestamp": "13m21s",
+        "similarity": 0.632,
+        "text": "专业人当时的预判"
+    },
+    {
+        "timestamp": "13m22s",
+        "similarity": 0.611,
+        "text": "还是很站得住脚的"
+    },
+    {
+        "timestamp": "13m24s",
+        "similarity": 0.147,
+        "text": "今天所遇到的这样的一个难度"
+    },
+    {
+        "timestamp": "13m27s",
+        "similarity": 0.119,
+        "text": "就是你刚才提到的这就是中"
+    },
+    {
+        "timestamp": "13m28s",
+        "similarity": 0.157,
+        "text": "就是你刚才提到的这就是国"
+    },
+    {
+        "timestamp": "13m29s",
+        "similarity": 0.252,
+        "text": "它应该是中国整个产业"
+    },
+    {
+        "timestamp": "13m33s",
+        "similarity": 0.225,
+        "text": "要完成的一个思维方式上的跳跃"
+    },
+    {
+        "timestamp": "13m36s",
+        "similarity": 0.435,
+        "text": "原来我们是做产品"
+    },
+    {
+        "timestamp": "13m37s",
+        "similarity": 0.289,
+        "text": "哪怕你是做技术"
+    },
+    {
+        "timestamp": "13m38s",
+        "similarity": 0.438,
+        "text": "也是在做"
+    },
+    {
+        "timestamp": "13m40s",
+        "similarity": 0.159,
+        "text": "产品你的性价比"
+    },
+    {
+        "timestamp": "13m42s",
+        "similarity": 0.168,
+        "text": "做得更好就可以了"
+    },
+    {
+        "timestamp": "13m43s",
+        "similarity": 0.703,
+        "text": "但是这一次"
+    },
+    {
+        "timestamp": "13m45s",
+        "similarity": 0.741,
+        "text": "提出了这样的一个“虚拟硬件层"
+    },
+    {
+        "timestamp": "13m47s",
+        "similarity": 0.667,
+        "text": "它不单纯是一个技术"
+    },
+    {
+        "timestamp": "13m48s",
+        "similarity": 0.694,
+        "text": "而是说是一个生态的变化"
+    },
+    {
+        "timestamp": "13m51s",
+        "similarity": 0.199,
+        "text": "做生态和你做产品"
+    },
+    {
+        "timestamp": "13m53s",
+        "similarity": 0.188,
+        "text": "这是完全不同的思路老"
+    },
+    {
+        "timestamp": "13m54s",
+        "similarity": 0.192,
+        "text": "这是完全不同的思路"
+    },
+    {
+        "timestamp": "13m56s",
+        "similarity": 0.217,
+        "text": "因为你要做一个生态"
+    },
+    {
+        "timestamp": "13m57s",
+        "similarity": 0.224,
+        "text": "你是需要让别的厂家"
+    },
+    {
+        "timestamp": "14m02s",
+        "similarity": 0.141,
+        "text": "很有可能那是有很敏感的竞争关系的厂家"
+    },
+    {
+        "timestamp": "14m05s",
+        "similarity": 0.162,
+        "text": "都愿意在你生态上面"
+    },
+    {
+        "timestamp": "14m06s",
+        "similarity": 0.121,
+        "text": "开发自己的应用这就是中国"
+    },
+    {
+        "timestamp": "14m08s",
+        "similarity": 0.1,
+        "text": "这个是需要解决"
+    },
+    {
+        "timestamp": "14m09s",
+        "similarity": 0.101,
+        "text": "跟以前的简单的性价比说"
+    },
+    {
+        "timestamp": "14m10s",
+        "similarity": 0.095,
+        "text": "跟以前的简单的性价比讲"
+    },
+    {
+        "timestamp": "14m11s",
+        "similarity": 0.115,
+        "text": "完全不一样的"
+    },
+    {
+        "timestamp": "14m12s",
+        "similarity": 0.502,
+        "text": "一定程度上量"
+    },
+    {
+        "timestamp": "14m13s",
+        "similarity": 0.554,
+        "text": "你是要做“政府"
+    },
+    {
+        "timestamp": "14m14s",
+        "similarity": 0.572,
+        "text": "做领导者了"
+    },
+    {
+        "timestamp": "14m16s",
+        "similarity": 0.616,
+        "text": "所以做产品和做生态"
+    },
+    {
+        "timestamp": "14m19s",
+        "similarity": 0.66,
+        "text": "如果要用一个最简单的词区别的话"
+    },
+    {
+        "timestamp": "14m21s",
+        "similarity": 0.648,
+        "text": "就是一个是做通的厂家"
+    },
+    {
+        "timestamp": "14m22s",
+        "similarity": 0.627,
+        "text": "就是一个是做普通的厂家"
+    },
+    {
+        "timestamp": "14m27s",
+        "similarity": 0.609,
+        "text": "和一个是做行业领导者的这个区别"
+    },
+    {
+        "timestamp": "14m28s",
+        "similarity": 0.66,
+        "text": "那么未来像这样的科技企业"
+    },
+    {
+        "timestamp": "14m30s",
+        "similarity": 0.512,
+        "text": "在它的生态上"
+    },
+    {
+        "timestamp": "14m31s",
+        "similarity": 0.502,
+        "text": "大家能忙些什么"
+    },
+    {
+        "timestamp": "14m33s",
+        "similarity": 0.659,
+        "text": "能完成些什么#"
+    },
+    {
+        "timestamp": "14m34s",
+        "similarity": 0.051,
+        "text": "它提供了一个生态这就是中国"
+    },
+    {
+        "timestamp": "14m35s",
+        "similarity": 0.084,
+        "text": "就是提供了一个标准的7"
+    },
+    {
+        "timestamp": "14m36s",
+        "similarity": 0.082,
+        "text": "就是提供了一个标准的"
+    },
+    {
+        "timestamp": "14m37s",
+        "similarity": 0.116,
+        "text": "这样一个平以后这就是中国"
+    },
+    {
+        "timestamp": "14m38s",
+        "similarity": 0.192,
+        "text": "底层的硬件就提供了包"
+    },
+    {
+        "timestamp": "14m40s",
+        "similarity": 0.196,
+        "text": "底层的硬件就提供了"
+    },
+    {
+        "timestamp": "14m42s",
+        "similarity": 0.203,
+        "text": "各个不同的算力芯片的厂家"
+    },
+    {
+        "timestamp": "14m44s",
+        "similarity": 0.67,
+        "text": "它就有一个很好的市场"
+    },
+    {
+        "timestamp": "14m45s",
+        "similarity": 0.672,
+        "text": "算力芯片都可以来"
+    },
+    {
+        "timestamp": "14m46s",
+        "similarity": 0.657,
+        "text": "不光是这些"
+    },
+    {
+        "timestamp": "14m47s",
+        "similarity": 0.636,
+        "text": "英伟达之类的"
+    },
+    {
+        "timestamp": "14m48s",
+        "similarity": 0.652,
+        "text": "其他都可以来望门程"
+    },
+    {
+        "timestamp": "14m49s",
+        "similarity": 0.142,
+        "text": "在它的上层各种应用"
+    },
+    {
+        "timestamp": "14m51s",
+        "similarity": 0.114,
+        "text": "也可以是一个比较方便地"
+    },
+    {
+        "timestamp": "14m52s",
+        "similarity": 0.107,
+        "text": "也可以是一个比较方便地,正"
+    },
+    {
+        "timestamp": "14m53s",
+        "similarity": 0.167,
+        "text": "也可以是一个比较方便地"
+    },
+    {
+        "timestamp": "14m54s",
+        "similarity": 0.628,
+        "text": "相当于它在做行业标准"
+    },
+    {
+        "timestamp": "14m55s",
+        "similarity": 0.646,
+        "text": "它提供了这样一个平台以后"
+    },
+    {
+        "timestamp": "14m57s",
+        "similarity": 0.64,
+        "text": "给大家都带来了方便"
+    },
+    {
+        "timestamp": "14m59s",
+        "similarity": 0.589,
+        "text": "除了方便之外"
+    },
+    {
+        "timestamp": "15m00s",
+        "similarity": 0.646,
+        "text": "是不是成本也会降低"
+    },
+    {
+        "timestamp": "15m02s",
+        "similarity": 0.633,
+        "text": "成本相对都会低复"
+    },
+    {
+        "timestamp": "15m03s",
+        "similarity": 0.655,
+        "text": "成本和它的开发周期"
+    },
+    {
+        "timestamp": "15m04s",
+        "similarity": 0.217,
+        "text": "成本和它的开发周期—面"
+    },
+    {
+        "timestamp": "15m05s",
+        "similarity": 0.224,
+        "text": "都会缩短"
+    },
+    {
+        "timestamp": "15m06s",
+        "similarity": 0.075,
+        "text": "成本因为对不同的硬件和软件讲"
+    },
+    {
+        "timestamp": "15m10s",
+        "similarity": 0.113,
+        "text": "肯定是会有差异的这就是国"
+    },
+    {
+        "timestamp": "15m11s",
+        "similarity": 0.155,
+        "text": "肯定是会有差异的这就是"
+    },
+    {
+        "timestamp": "15m12s",
+        "similarity": 0.126,
+        "text": "那么有一些在前面演讲里面提到"
+    },
+    {
+        "timestamp": "15m13s",
+        "similarity": 0.686,
+        "text": "那么有一些在前演讲里提到"
+    },
+    {
+        "timestamp": "15m14s",
+        "similarity": 0.689,
+        "text": "那么有一些在前面演讲里面提到"
+    },
+    {
+        "timestamp": "15m15s",
+        "similarity": 0.693,
+        "text": "就是说它的成本可能"
+    },
+    {
+        "timestamp": "15m17s",
+        "similarity": 0.693,
+        "text": "降低的幅度是在70%左右"
+    },
+    {
+        "timestamp": "15m19s",
+        "similarity": 0.047,
+        "text": "时间是缩短会到60%左讲"
+    },
+    {
+        "timestamp": "15m20s",
+        "similarity": 0.027,
+        "text": "时间是缩短会到60%左右讲"
+    },
+    {
+        "timestamp": "15m21s",
+        "similarity": 0.066,
+        "text": "时间是缩短会到60%左讲"
+    },
+    {
+        "timestamp": "15m22s",
+        "similarity": 0.025,
+        "text": "这就讲"
+    },
+    {
+        "timestamp": "15m23s",
+        "similarity": 0.132,
+        "text": "对至少在这个系统里头"
+    },
+    {
+        "timestamp": "15m24s",
+        "similarity": 0.344,
+        "text": "对至少在这个系统头"
+    },
+    {
+        "timestamp": "15m25s",
+        "similarity": 0.141,
+        "text": "未来在DeepSeek构建的系统里头"
+    },
+    {
+        "timestamp": "15m26s",
+        "similarity": 0.362,
+        "text": "未来在DeepSeek构建的系统头"
+    },
+    {
+        "timestamp": "15m27s",
+        "similarity": 0.508,
+        "text": "未来在DeepSeek构建的系统里头"
+    },
+    {
+        "timestamp": "15m28s",
+        "similarity": 0.506,
+        "text": "要生产产品的这些生产者品"
+    },
+    {
+        "timestamp": "15m29s",
+        "similarity": 0.625,
+        "text": "要生产产品的这些生产者"
+    },
+    {
+        "timestamp": "15m31s",
+        "similarity": 0.703,
+        "text": "它面临的时间成本"
+    },
+    {
+        "timestamp": "15m32s",
+        "similarity": 0.694,
+        "text": "和其它的算力成本"
+    },
+    {
+        "timestamp": "15m33s",
+        "similarity": 0.642,
+        "text": "都会大大地降低"
+    },
+    {
+        "timestamp": "15m34s",
+        "similarity": 0.645,
+        "text": "都会大大地降低点"
+    },
+    {
+        "timestamp": "15m36s",
+        "similarity": 0.573,
+        "text": "而且它的选择会很多元"
+    },
+    {
+        "timestamp": "15m38s",
+        "similarity": 0.081,
+        "text": "不会只有贵且最贵的选择讲"
+    },
+    {
+        "timestamp": "15m39s",
+        "similarity": 0.04,
+        "text": "b就中讲"
+    },
+    {
+        "timestamp": "15m40s",
+        "similarity": 0.706,
+        "text": "你现在看"
+    },
+    {
+        "timestamp": "15m41s",
+        "similarity": 0.641,
+        "text": "能够找到的是理"
+    },
+    {
+        "timestamp": "15m43s",
+        "similarity": 0.683,
+        "text": "公开的数据概80%"
+    },
+    {
+        "timestamp": "15m45s",
+        "similarity": 0.406,
+        "text": "初创的ai企业"
+    },
+    {
+        "timestamp": "15m46s",
+        "similarity": 0.595,
+        "text": "都是DeepSeek开源"
+    },
+    {
+        "timestamp": "15m47s",
+        "similarity": 0.606,
+        "text": "都是DeepSeek开"
+    },
+    {
+        "timestamp": "15m48s",
+        "similarity": 0.559,
+        "text": "用中国的开的"
+    },
+    {
+        "timestamp": "15m50s",
+        "similarity": 0.614,
+        "text": "所以这个生态（发展）起来"
+    },
+    {
+        "timestamp": "15m52s",
+        "similarity": 0.205,
+        "text": "是它们非常害怕的"
+    },
+    {
+        "timestamp": "15m54s",
+        "similarity": 0.263,
+        "text": "这也是黄仁勋为什么这么紧张"
+    },
+    {
+        "timestamp": "15m55s",
+        "similarity": 0.08,
+        "text": "这样下去这就是中国"
+    },
+    {
+        "timestamp": "15m56s",
+        "similarity": 0.079,
+        "text": "它芯片很多会卖不掉了"
+    },
+    {
+        "timestamp": "15m57s",
+        "similarity": 0.115,
+        "text": "我们一直在说这就是国"
+    },
+    {
+        "timestamp": "15m58s",
+        "similarity": 0.086,
+        "text": "我们一直在说讲"
+    },
+    {
+        "timestamp": "15m59s",
+        "similarity": 0.041,
+        "text": "一个关键词叫生态讲"
+    },
+    {
+        "timestamp": "16m00s",
+        "similarity": 0.07,
+        "text": "因为我们刚才说DeepSeek"
+    },
+    {
+        "timestamp": "16m01s",
+        "similarity": 0.102,
+        "text": "这个企业它要构建的是一种新的生态讲"
+    },
+    {
+        "timestamp": "16m03s",
+        "similarity": 0.684,
+        "text": "这个企业它要构建的是一种新的生态"
+    },
+    {
+        "timestamp": "16m04s",
+        "similarity": 0.677,
+        "text": "但我们再把视野放得更宽点"
+    },
+    {
+        "timestamp": "16m07s",
+        "similarity": 0.222,
+        "text": "这个是众多中国的"
+    },
+    {
+        "timestamp": "16m09s",
+        "similarity": 0.174,
+        "text": "要“突围”的科技企业其中的一家"
+    },
+    {
+        "timestamp": "16m10s",
+        "similarity": 0.64,
+        "text": "您刚才在演讲当中"
+    },
+    {
+        "timestamp": "16m12s",
+        "similarity": 0.701,
+        "text": "历数了许许多多的芯片企业"
+    },
+    {
+        "timestamp": "16m13s",
+        "similarity": 0.081,
+        "text": "我听的时候其实非常激动厅讲"
+    },
+    {
+        "timestamp": "16m14s",
+        "similarity": 0.084,
+        "text": "因为这些企业的名字"
+    },
+    {
+        "timestamp": "16m16s",
+        "similarity": 0.079,
+        "text": "都是这一两年两三年的时间讲"
+    },
+    {
+        "timestamp": "16m20s",
+        "similarity": 0.471,
+        "text": "刚刚被大家所熟知"
+    },
+    {
+        "timestamp": "16m21s",
+        "similarity": 0.517,
+        "text": "恰恰也证明了"
+    },
+    {
+        "timestamp": "16m22s",
+        "similarity": 0.538,
+        "text": "中国的整个芯片业相关行业"
+    },
+    {
+        "timestamp": "16m23s",
+        "similarity": 0.668,
+        "text": "中国的整个芯业相关业"
+    },
+    {
+        "timestamp": "16m26s",
+        "similarity": 0.708,
+        "text": "这些年是多么努力"
+    },
+    {
+        "timestamp": "16m27s",
+        "similarity": 0.658,
+        "text": "群雄并起迎"
+    },
+    {
+        "timestamp": "16m28s",
+        "similarity": 0.66,
+        "text": "对群体突破四团"
+    },
+    {
+        "timestamp": "16m29s",
+        "similarity": 0.642,
+        "text": "对群体突破"
+    },
+    {
+        "timestamp": "16m30s",
+        "similarity": 0.334,
+        "text": "这个领域的作者"
+    },
+    {
+        "timestamp": "16m31s",
+        "similarity": 0.458,
+        "text": "他们多么努力"
+    },
+    {
+        "timestamp": "16m33s",
+        "similarity": 0.541,
+        "text": "憋着一口气"
+    },
+    {
+        "timestamp": "16m34s",
+        "similarity": 0.072,
+        "text": "就是要向世界证明讲"
+    },
+    {
+        "timestamp": "16m35s",
+        "similarity": 0.076,
+        "text": "中国就是一流的"
+    },
+    {
+        "timestamp": "16m36s",
+        "similarity": 0.058,
+        "text": "在这个领域里头"
+    },
+    {
+        "timestamp": "16m37s",
+        "similarity": 0.138,
+        "text": "我想问一讲"
+    },
+    {
+        "timestamp": "16m39s",
+        "similarity": 0.102,
+        "text": "我们在更大的范围看讲"
+    },
+    {
+        "timestamp": "16m40s",
+        "similarity": 0.664,
+        "text": "能做到这种“突围”当"
+    },
+    {
+        "timestamp": "16m43s",
+        "similarity": 0.69,
+        "text": "是中国的整个人工智能"
+    },
+    {
+        "timestamp": "16m44s",
+        "similarity": 0.655,
+        "text": "AI领域的生态"
+    },
+    {
+        "timestamp": "16m46s",
+        "similarity": 0.289,
+        "text": "发生了什么样的变化"
+    },
+    {
+        "timestamp": "16m48s",
+        "similarity": 0.671,
+        "text": "有了什么样的成果"
+    },
+    {
+        "timestamp": "16m49s",
+        "similarity": 0.065,
+        "text": "我们其实是这就是中国"
+    },
+    {
+        "timestamp": "16m52s",
+        "similarity": 0.115,
+        "text": "在全球的人工智能的应用上面"
+    },
+    {
+        "timestamp": "16m53s",
+        "similarity": 0.205,
+        "text": "中国应该是全球领先的"
+    },
+    {
+        "timestamp": "16m57s",
+        "similarity": 0.678,
+        "text": "有的人可能认为之"
+    },
+    {
+        "timestamp": "16m58s",
+        "similarity": 0.657,
+        "text": "中美之间应该是图"
+    },
+    {
+        "timestamp": "16m59s",
+        "similarity": 0.668,
+        "text": "中美之间应该是"
+    },
+    {
+        "timestamp": "17m00s",
+        "similarity": 0.698,
+        "text": "我们是紧紧跟随心"
+    },
+    {
+        "timestamp": "17m02s",
+        "similarity": 0.688,
+        "text": "我们是紧紧跟随"
+    },
+    {
+        "timestamp": "17m06s",
+        "similarity": 0.122,
+        "text": "后来认为中美之间是并驾齐驱"
+    },
+    {
+        "timestamp": "17m08s",
+        "similarity": 0.085,
+        "text": "中国已经开始有一些领先讲"
+    },
+    {
+        "timestamp": "17m10s",
+        "similarity": 0.389,
+        "text": "原来很多人谈到的"
+    },
+    {
+        "timestamp": "17m13s",
+        "similarity": 0.442,
+        "text": "仅仅是说大模型这个技术"
+    },
+    {
+        "timestamp": "17m14s",
+        "similarity": 0.207,
+        "text": "用大模型很多可能是做"
+    },
+    {
+        "timestamp": "17m15s",
+        "similarity": 0.2,
+        "text": "用大模型很多可能做"
+    },
+    {
+        "timestamp": "17m18s",
+        "similarity": 0.717,
+        "text": "写一些文档做PPT"
+    },
+    {
+        "timestamp": "17m20s",
+        "similarity": 0.729,
+        "text": "生成一些图片这一类"
+    },
+    {
+        "timestamp": "17m21s",
+        "similarity": 0.622,
+        "text": "但真正的人工智能的应用"
+    },
+    {
+        "timestamp": "17m23s",
+        "similarity": 0.643,
+        "text": "它是要应用到千行百业的"
+    },
+    {
+        "timestamp": "17m27s",
+        "similarity": 0.093,
+        "text": "所以中国在这样一个具体的应用上面"
+    },
+    {
+        "timestamp": "17m28s",
+        "similarity": 0.142,
+        "text": "它有一个最为丰富的环境"
+    },
+    {
+        "timestamp": "17m30s",
+        "similarity": 0.103,
+        "text": "它有一个最为丰富的环境一"
+    },
+    {
+        "timestamp": "17m31s",
+        "similarity": 0.207,
+        "text": "也就为中国的这样一个一"
+    },
+    {
+        "timestamp": "17m32s",
+        "similarity": 0.192,
+        "text": "也就为中国的这样一个"
+    },
+    {
+        "timestamp": "17m34s",
+        "similarity": 0.724,
+        "text": "生态上游的芯片厂家的群雄并起"
+    },
+    {
+        "timestamp": "17m35s",
+        "similarity": 0.681,
+        "text": "生态上游的芯片家的群雄并起"
+    },
+    {
+        "timestamp": "17m36s",
+        "similarity": 0.678,
+        "text": "生态上游的芯片厂家的群雄并起"
+    },
+    {
+        "timestamp": "17m37s",
+        "similarity": 0.712,
+        "text": "提供了这样的一个条件_"
+    },
+    {
+        "timestamp": "17m40s",
+        "similarity": 0.082,
+        "text": "对也就是说讲"
+    },
+    {
+        "timestamp": "17m41s",
+        "similarity": 0.04,
+        "text": "当我们在分析中美两国讲"
+    },
+    {
+        "timestamp": "17m42s",
+        "similarity": 0.072,
+        "text": "在人工智能领域竞争的时候讲"
+    },
+    {
+        "timestamp": "17m44s",
+        "similarity": 0.067,
+        "text": "其实更加客观的说法讲"
+    },
+    {
+        "timestamp": "17m45s",
+        "similarity": 0.099,
+        "text": "其实更加客观的说法证"
+    },
+    {
+        "timestamp": "17m47s",
+        "similarity": 0.161,
+        "text": "应该说是各有优势"
+    },
+    {
+        "timestamp": "17m48s",
+        "similarity": 0.134,
+        "text": "在过去就是各有优势"
+    },
+    {
+        "timestamp": "17m49s",
+        "similarity": 0.356,
+        "text": "我们一直说中国的应用场景"
+    },
+    {
+        "timestamp": "17m51s",
+        "similarity": 0.025,
+        "text": "应用端之丰富"
+    },
+    {
+        "timestamp": "17m53s",
+        "similarity": 0.169,
+        "text": "会更快地促使我们的"
+    },
+    {
+        "timestamp": "17m56s",
+        "similarity": 0.638,
+        "text": "基础研发端的发展"
+    },
+    {
+        "timestamp": "17m57s",
+        "similarity": 0.673,
+        "text": "事实证明现在情况就是这样"
+    },
+    {
+        "timestamp": "17m59s",
+        "similarity": 0.758,
+        "text": "我补充两点"
+    },
+    {
+        "timestamp": "18m00s",
+        "similarity": 0.742,
+        "text": "我补充两点一"
+    },
+    {
+        "timestamp": "18m02s",
+        "similarity": 0.758,
+        "text": "一个就是前两天我们接待洪秀柱"
+    },
+    {
+        "timestamp": "18m05s",
+        "similarity": 0.723,
+        "text": "前国民党主席率领的一个团"
+    },
+    {
+        "timestamp": "18m07s",
+        "similarity": 0.553,
+        "text": "我们交流的时候"
+    },
+    {
+        "timestamp": "18m08s",
+        "similarity": 0.555,
+        "text": "谈到中美科技战"
+    },
+    {
+        "timestamp": "18m10s",
+        "similarity": 0.603,
+        "text": "我就说了"
+    },
+    {
+        "timestamp": "18m11s",
+        "similarity": 0.661,
+        "text": "我们早就说过"
+    },
+    {
+        "timestamp": "18m12s",
+        "similarity": 0.136,
+        "text": "在这个节目里也说"
+    },
+    {
+        "timestamp": "18m14s",
+        "similarity": 0.232,
+        "text": "我们要给特朗先生"
+    },
+    {
+        "timestamp": "18m16s",
+        "similarity": 0.666,
+        "text": "颁发特殊贡献奖"
+    },
+    {
+        "timestamp": "18m18s",
+        "similarity": 0.674,
+        "text": "他是从芯片"
+    },
+    {
+        "timestamp": "18m19s",
+        "similarity": 0.62,
+        "text": "封锁芯片开始"
+    },
+    {
+        "timestamp": "18m21s",
+        "similarity": 0.634,
+        "text": "结果是到去年为"
+    },
+    {
+        "timestamp": "18m22s",
+        "similarity": 0.595,
+        "text": "结果是到去年为止"
+    },
+    {
+        "timestamp": "18m23s",
+        "similarity": 0.612,
+        "text": "中国所有出口产品当中_"
+    },
+    {
+        "timestamp": "18m24s",
+        "similarity": 0.679,
+        "text": "中国所有出口产品当中"
+    },
+    {
+        "timestamp": "18m25s",
+        "similarity": 0.591,
+        "text": "芯片是第一位"
+    },
+    {
+        "timestamp": "18m26s",
+        "similarity": 0.089,
+        "text": "虽然绝大部分是讲"
+    },
+    {
+        "timestamp": "18m27s",
+        "similarity": 0.117,
+        "text": "虽然绝部分是"
+    },
+    {
+        "timestamp": "18m29s",
+        "similarity": 0.111,
+        "text": "中低阶的芯片讲"
+    },
+    {
+        "timestamp": "18m30s",
+        "similarity": 0.678,
+        "text": "但是高阶的一"
+    },
+    {
+        "timestamp": "18m31s",
+        "similarity": 0.708,
+        "text": "但是高阶的一一"
+    },
+    {
+        "timestamp": "18m33s",
+        "similarity": 0.686,
+        "text": "我们7纳米线也能生产了"
+    },
+    {
+        "timestamp": "18m34s",
+        "similarity": 0.73,
+        "text": "很快也能出口一"
+    },
+    {
+        "timestamp": "18m35s",
+        "similarity": 0.73,
+        "text": "非常厉害"
+    },
+    {
+        "timestamp": "18m37s",
+        "similarity": 0.4,
+        "text": "第二个是什么呢"
+    },
+    {
+        "timestamp": "18m38s",
+        "similarity": 0.624,
+        "text": "宏观来看科技的竞争"
+    },
+    {
+        "timestamp": "18m40s",
+        "similarity": 0.735,
+        "text": "我经常引用就是"
+    },
+    {
+        "timestamp": "18m42s",
+        "similarity": 0.699,
+        "text": "澳大利亚战略政策研究所的报告"
+    },
+    {
+        "timestamp": "18m46s",
+        "similarity": 0.137,
+        "text": "它202的告这是国"
+    },
+    {
+        "timestamp": "18m47s",
+        "similarity": 0.134,
+        "text": "就是两年前这就是中国"
+    },
+    {
+        "timestamp": "18m48s",
+        "similarity": 0.122,
+        "text": "就是两年前这就是国"
+    },
+    {
+        "timestamp": "18m50s",
+        "similarity": 0.649,
+        "text": "它说现在它分析了"
+    },
+    {
+        "timestamp": "18m54s",
+        "similarity": 0.632,
+        "text": "全球64项最重要的关键技术"
+    },
+    {
+        "timestamp": "18m56s",
+        "similarity": 0.209,
+        "text": "中国在57项中超过了美国"
+    },
+    {
+        "timestamp": "18m59s",
+        "similarity": 0.12,
+        "text": "也是世界领先"
+    },
+    {
+        "timestamp": "19m00s",
+        "similarity": 0.117,
+        "text": "就"
+    },
+    {
+        "timestamp": "19m01s",
+        "similarity": 0.107,
+        "text": "所以这个大的环境讲"
+    },
+    {
+        "timestamp": "19m02s",
+        "similarity": 0.655,
+        "text": "不一样了"
+    },
+    {
+        "timestamp": "19m03s",
+        "similarity": 0.62,
+        "text": "除了应用场景的优势之外"
+    },
+    {
+        "timestamp": "19m04s",
+        "similarity": 0.617,
+        "text": "其实我们"
+    },
+    {
+        "timestamp": "19m05s",
+        "similarity": 0.637,
+        "text": "如说科创领域的作者"
+    },
+    {
+        "timestamp": "19m07s",
+        "similarity": 0.11,
+        "text": "比如说科创领域的工作者"
+    },
+    {
+        "timestamp": "19m09s",
+        "similarity": 0.676,
+        "text": "包括相关的人员"
+    },
+    {
+        "timestamp": "19m11s",
+        "similarity": 0.667,
+        "text": "我们人才优势"
+    },
+    {
+        "timestamp": "19m12s",
+        "similarity": 0.68,
+        "text": "是不是也是生态当中很重要的一块"
+    },
+    {
+        "timestamp": "19m14s",
+        "similarity": 0.194,
+        "text": "中国在人才上面"
+    },
+    {
+        "timestamp": "19m17s",
+        "similarity": 0.214,
+        "text": "人工智能领域的增长"
+    },
+    {
+        "timestamp": "19m18s",
+        "similarity": 0.201,
+        "text": "是非常快的"
+    },
+    {
+        "timestamp": "19m19s",
+        "similarity": 0.189,
+        "text": "[有很的些初创企业"
+    },
+    {
+        "timestamp": "19m20s",
+        "similarity": 0.122,
+        "text": "有很的些初创企业"
+    },
+    {
+        "timestamp": "19m22s",
+        "similarity": 0.0,
+        "text": "其实是从原来包括英伟达了"
+    },
+    {
+        "timestamp": "19m23s",
+        "similarity": 0.13,
+        "text": "AMD(超威半导体这些公司转过来"
+    },
+    {
+        "timestamp": "19m26s",
+        "similarity": 0.694,
+        "text": "因为知道中国的创业环境"
+    },
+    {
+        "timestamp": "19m30s",
+        "similarity": 0.687,
+        "text": "是更加适合最新技术的生长"
+    },
+    {
+        "timestamp": "19m32s",
+        "similarity": 0.101,
+        "text": "是更加适合最新技术的生长讲"
+    },
+    {
+        "timestamp": "19m33s",
+        "similarity": 0.195,
+        "text": "所以给了这样的企业"
+    },
+    {
+        "timestamp": "19m36s",
+        "similarity": 0.193,
+        "text": "一个非常好的生长的土壤"
+    },
+    {
+        "timestamp": "19m38s",
+        "similarity": 0.675,
+        "text": "这个也是我们非常快"
+    },
+    {
+        "timestamp": "19m39s",
+        "similarity": 0.691,
+        "text": "突破的这个原因所在"
+    },
+    {
+        "timestamp": "19m42s",
+        "similarity": 0.089,
+        "text": "从美国的角度来说讲"
+    },
+    {
+        "timestamp": "19m44s",
+        "similarity": 0.059,
+        "text": "它是不是接下来讲"
+    },
+    {
+        "timestamp": "19m45s",
+        "similarity": 0.101,
+        "text": "还是希望"
+    },
+    {
+        "timestamp": "19m48s",
+        "similarity": 0.628,
+        "text": "在某些领域还想遏制中国"
+    },
+    {
+        "timestamp": "19m51s",
+        "similarity": 0.122,
+        "text": "可能这个已经越来越难了"
+    },
+    {
+        "timestamp": "19m54s",
+        "similarity": 0.106,
+        "text": "因为局势已经非常清楚"
+    },
+    {
+        "timestamp": "19m55s",
+        "similarity": 0.699,
+        "text": "美国可能在之前"
+    },
+    {
+        "timestamp": "19m56s",
+        "similarity": 0.71,
+        "text": "它开始进行科技战的时候"
+    },
+    {
+        "timestamp": "19m59s",
+        "similarity": 0.681,
+        "text": "局势就已经很清楚"
+    },
+    {
+        "timestamp": "20m00s",
+        "similarity": 0.674,
+        "text": "只有芯片领域"
+    },
+    {
+        "timestamp": "20m02s",
+        "similarity": 0.696,
+        "text": "它还有临时的优势"
+    },
+    {
+        "timestamp": "20m03s",
+        "similarity": 0.668,
+        "text": "其实人工智能的芯片"
+    },
+    {
+        "timestamp": "20m05s",
+        "similarity": 0.668,
+        "text": "也是属于在芯片这个领域有支撑"
+    },
+    {
+        "timestamp": "20m09s",
+        "similarity": 0.088,
+        "text": "它才有这样的一个优势"
+    },
+    {
+        "timestamp": "20m11s",
+        "similarity": 0.123,
+        "text": "但是现在的话这就是中国"
+    },
+    {
+        "timestamp": "20m14s",
+        "similarity": 0.137,
+        "text": "随着中国在芯片领域不断地突破"
+    },
+    {
+        "timestamp": "20m16s",
+        "similarity": 0.514,
+        "text": "尤其是在生产设备（上的突破"
+    },
+    {
+        "timestamp": "20m17s",
+        "similarity": 0.421,
+        "text": "尤其最近的1月份"
+    },
+    {
+        "timestamp": "20m18s",
+        "similarity": 0.632,
+        "text": "事实上我们的浸润式光刻机)"
+    },
+    {
+        "timestamp": "20m19s",
+        "similarity": 0.181,
+        "text": "事实上我们的浸润式光刻机"
+    },
+    {
+        "timestamp": "20m21s",
+        "similarity": 0.197,
+        "text": "已经正式交货"
+    },
+    {
+        "timestamp": "20m22s",
+        "similarity": 0.69,
+        "text": "在未来"
+    },
+    {
+        "timestamp": "20m24s",
+        "similarity": 0.683,
+        "text": "我相信在全产业链领域"
+    },
+    {
+        "timestamp": "20m25s",
+        "similarity": 0.685,
+        "text": "我们又会获得全突破的"
+    },
+    {
+        "timestamp": "20m26s",
+        "similarity": 0.712,
+        "text": "我们又会获得全面突破的"
+    },
+    {
+        "timestamp": "20m27s",
+        "similarity": 0.712,
+        "text": "我们又会获得全突破的"
+    },
+    {
+        "timestamp": "20m28s",
+        "similarity": 0.713,
+        "text": "时间点也不会太远了"
+    },
+    {
+        "timestamp": "20m30s",
+        "similarity": 0.083,
+        "text": "时间点也不会太远了讲"
+    },
+    {
+        "timestamp": "20m31s",
+        "similarity": 0.108,
+        "text": "当这个到来的时候讲"
+    },
+    {
+        "timestamp": "20m34s",
+        "similarity": 0.123,
+        "text": "美国事实上就没有任何抓手了讲"
+    },
+    {
+        "timestamp": "20m35s",
+        "similarity": 0.742,
+        "text": "（中国）超大的人口规模"
+    },
+    {
+        "timestamp": "20m37s",
+        "similarity": 0.679,
+        "text": "关键我们的人口"
+    },
+    {
+        "timestamp": "20m38s",
+        "similarity": 0.598,
+        "text": "受过全世界最好的一流的教育"
+    },
+    {
+        "timestamp": "20m41s",
+        "similarity": 0.668,
+        "text": "特别是理科的教育"
+    },
+    {
+        "timestamp": "20m42s",
+        "similarity": 0.61,
+        "text": "特别是理工科的教育"
+    },
+    {
+        "timestamp": "20m43s",
+        "similarity": 0.644,
+        "text": "我们每年培养的程师科学作者"
+    },
+    {
+        "timestamp": "20m47s",
+        "similarity": 0.645,
+        "text": "超过西方国家的总和"
+    },
+    {
+        "timestamp": "20m48s",
+        "similarity": 0.526,
+        "text": "现在有个数据很重要"
+    },
+    {
+        "timestamp": "20m50s",
+        "similarity": 0.174,
+        "text": "就是每天一个国家"
+    },
+    {
+        "timestamp": "20m52s",
+        "similarity": 0.112,
+        "text": "平均每天在做R&D研发的科技工作者"
+    },
+    {
+        "timestamp": "20m53s",
+        "similarity": 0.124,
+        "text": "平均每天在做R&D研发的科技作者"
+    },
+    {
+        "timestamp": "20m54s",
+        "similarity": 0.136,
+        "text": "平均每天在做R&D研发的科技工作者讲"
+    },
+    {
+        "timestamp": "20m57s",
+        "similarity": 0.119,
+        "text": "就讲"
+    },
+    {
+        "timestamp": "20m58s",
+        "similarity": 0.11,
+        "text": "中国在2025年是750万"
+    },
+    {
+        "timestamp": "21m00s",
+        "similarity": 0.612,
+        "text": "是美国的4倍"
+    },
+    {
+        "timestamp": "21m01s",
+        "similarity": 0.622,
+        "text": "基数放在这"
+    },
+    {
+        "timestamp": "21m04s",
+        "similarity": 0.632,
+        "text": "而且AI（领域）更是这样"
+    },
+    {
+        "timestamp": "21m05s",
+        "similarity": 0.602,
+        "text": "不是有个说法吗"
+    },
+    {
+        "timestamp": "21m06s",
+        "similarity": 0.608,
+        "text": "就是中国和美国两个国家的"
+    },
+    {
+        "timestamp": "21m09s",
+        "similarity": 0.634,
+        "text": "华人中国在竞"
+    },
+    {
+        "timestamp": "21m11s",
+        "similarity": 0.169,
+        "text": "华人中国人在竞"
+    },
+    {
+        "timestamp": "21m13s",
+        "similarity": 0.291,
+        "text": "那边华人占到一半"
+    },
+    {
+        "timestamp": "21m14s",
+        "similarity": 0.165,
+        "text": "在美国也是的"
+    },
+    {
+        "timestamp": "21m16s",
+        "similarity": 0.732,
+        "text": "另外中国的文化特点是"
+    },
+    {
+        "timestamp": "21m19s",
+        "similarity": 0.731,
+        "text": "你越打压我就越要超过你"
+    },
+    {
+        "timestamp": "21m20s",
+        "similarity": 0.645,
+        "text": "你看我当时记得孟晚舟_（事件）的时候"
+    },
+    {
+        "timestamp": "21m21s",
+        "similarity": 0.599,
+        "text": "你看我当时记得孟晚舟（事件）的时候"
+    },
+    {
+        "timestamp": "21m23s",
+        "similarity": 0.633,
+        "text": "连任总任正非都说道"
+    },
+    {
+        "timestamp": "21m24s",
+        "similarity": 0.563,
+        "text": "我们觉得生态挺好"
+    },
+    {
+        "timestamp": "21m25s",
+        "similarity": 0.177,
+        "text": "我们觉得态挺好"
+    },
+    {
+        "timestamp": "21m26s",
+        "similarity": 0.624,
+        "text": "我们这个也可以买那个也可以买"
+    },
+    {
+        "timestamp": "21m28s",
+        "similarity": 0.229,
+        "text": "都没有关系"
+    },
+    {
+        "timestamp": "21m29s",
+        "similarity": 0.594,
+        "text": "大家很好地相处"
+    },
+    {
+        "timestamp": "21m30s",
+        "similarity": 0.123,
+        "text": "但你逼着我没有办法"
+    },
+    {
+        "timestamp": "21m31s",
+        "similarity": 0.593,
+        "text": "我自己不生产"
+    },
+    {
+        "timestamp": "21m34s",
+        "similarity": 0.73,
+        "text": "不掌握自主的开发能力的话"
+    },
+    {
+        "timestamp": "21m35s",
+        "similarity": 0.716,
+        "text": "那不行"
+    },
+    {
+        "timestamp": "21m36s",
+        "similarity": 0.722,
+        "text": "你卡一下我就全完了"
+    },
+    {
+        "timestamp": "21m37s",
+        "similarity": 0.687,
+        "text": "文化因素非常重要这股劲儿"
+    },
+    {
+        "timestamp": "21m38s",
+        "similarity": 0.158,
+        "text": "文化因素非常重要这股劲儿讲"
+    },
+    {
+        "timestamp": "21m40s",
+        "similarity": 0.052,
+        "text": "对就是那股劲儿讲"
+    },
+    {
+        "timestamp": "21m41s",
+        "similarity": 0.077,
+        "text": "对就是那一股劲儿讲"
+    },
+    {
+        "timestamp": "21m42s",
+        "similarity": 0.641,
+        "text": "虚拟硬件层区"
+    },
+    {
+        "timestamp": "21m43s",
+        "similarity": 0.625,
+        "text": "虚拟硬件层"
+    },
+    {
+        "timestamp": "21m44s",
+        "similarity": 0.604,
+        "text": "可能其他企业也想过"
+    },
+    {
+        "timestamp": "21m46s",
+        "similarity": 0.641,
+        "text": "但是DeepSeek是率先做出来"
+    },
+    {
+        "timestamp": "21m47s",
+        "similarity": 0.646,
+        "text": "能做到这一点的条件是什么"
+    },
+    {
+        "timestamp": "21m52s",
+        "similarity": 0.654,
+        "text": "这是不是也是跟我们ai领域的"
+    },
+    {
+        "timestamp": "21m54s",
+        "similarity": 0.63,
+        "text": "整个生态发展到了这个当口"
+    },
+    {
+        "timestamp": "21m55s",
+        "similarity": 0.047,
+        "text": "具备了成熟的条件讲"
+    },
+    {
+        "timestamp": "21m56s",
+        "similarity": 0.098,
+        "text": "它就呼之欲出了是这样吗讲"
+    },
+    {
+        "timestamp": "21m57s",
+        "similarity": 0.085,
+        "text": "它就呼之欲出了是这样吗"
+    },
+    {
+        "timestamp": "21m58s",
+        "similarity": 0.236,
+        "text": "就早几年是不是也实现不了"
+    },
+    {
+        "timestamp": "22m01s",
+        "similarity": 0.116,
+        "text": "对你说得这个很对"
+    },
+    {
+        "timestamp": "22m02s",
+        "similarity": 0.133,
+        "text": "因为在这个IT行业有说法"
+    },
+    {
+        "timestamp": "22m05s",
+        "similarity": 0.152,
+        "text": "它就说无论是操作系统"
+    },
+    {
+        "timestamp": "22m06s",
+        "similarity": 0.119,
+        "text": "还是它的很的这就是中国"
+    },
+    {
+        "timestamp": "22m08s",
+        "similarity": 0.684,
+        "text": "还是它的很多的"
+    },
+    {
+        "timestamp": "22m09s",
+        "similarity": 0.651,
+        "text": "一些信息技术的标准理"
+    },
+    {
+        "timestamp": "22m12s",
+        "similarity": 0.685,
+        "text": "都有一个合适的时间点的问题"
+    },
+    {
+        "timestamp": "22m13s",
+        "similarity": 0.631,
+        "text": "太早了也不行"
+    },
+    {
+        "timestamp": "22m14s",
+        "similarity": 0.637,
+        "text": "太晚也不行"
+    },
+    {
+        "timestamp": "22m15s",
+        "similarity": 0.646,
+        "text": "因为太早的话"
+    },
+    {
+        "timestamp": "22m17s",
+        "similarity": 0.118,
+        "text": "它最初就是英伟达一家公司"
+    },
+    {
+        "timestamp": "22m19s",
+        "similarity": 0.073,
+        "text": "它不需要操作系统"
+    },
+    {
+        "timestamp": "22m20s",
+        "similarity": 0.14,
+        "text": "它不需要操作系统这就是中国"
+    },
+    {
+        "timestamp": "22m21s",
+        "similarity": 0.083,
+        "text": "它的CUDA就相当于讲"
+    },
+    {
+        "timestamp": "22m23s",
+        "similarity": 0.077,
+        "text": "承担了操作系统平台的功能讲"
+    },
+    {
+        "timestamp": "22m25s",
+        "similarity": 0.192,
+        "text": "那么就在于说"
+    },
+    {
+        "timestamp": "22m28s",
+        "similarity": 0.421,
+        "text": "很多的厂家的出现"
+    },
+    {
+        "timestamp": "22m30s",
+        "similarity": 0.205,
+        "text": "越来越多的不同技术的出现"
+    },
+    {
+        "timestamp": "22m32s",
+        "similarity": 0.657,
+        "text": "到了这样的一个阶段"
+    },
+    {
+        "timestamp": "22m33s",
+        "similarity": 0.696,
+        "text": "到了这样的个阶段"
+    },
+    {
+        "timestamp": "22m34s",
+        "similarity": 0.69,
+        "text": "但是也不能太晚了"
+    },
+    {
+        "timestamp": "22m35s",
+        "similarity": 0.687,
+        "text": "太晚整个业界太混乱了"
+    },
+    {
+        "timestamp": "22m39s",
+        "similarity": 0.113,
+        "text": "让整个业界付出的成本太高"
+    },
+    {
+        "timestamp": "22m40s",
+        "similarity": 0.102,
+        "text": "让整个业界付出的成本大高"
+    },
+    {
+        "timestamp": "22m41s",
+        "similarity": 0.117,
+        "text": "所以在一个合适的时间点"
+    },
+    {
+        "timestamp": "22m43s",
+        "similarity": 0.166,
+        "text": "推出标准"
+    },
+    {
+        "timestamp": "22m44s",
+        "similarity": 0.188,
+        "text": "和这样的一个平台"
+    },
+    {
+        "timestamp": "22m46s",
+        "similarity": 0.184,
+        "text": "它是有一个时间点把握的一"
+    },
+    {
+        "timestamp": "22m47s",
+        "similarity": 0.197,
+        "text": "它是有一个时间点把握的"
+    },
+    {
+        "timestamp": "22m48s",
+        "similarity": 0.671,
+        "text": "目前也确实是"
+    },
+    {
+        "timestamp": "22m50s",
+        "similarity": 0.7,
+        "text": "一个比较合适的一个时机"
+    },
+    {
+        "timestamp": "22m52s",
+        "similarity": 0.7,
+        "text": "和这样的一个时间点"
+    },
+    {
+        "timestamp": "22m54s",
+        "similarity": 0.06,
+        "text": "您刚说的这个时间点讲"
+    },
+    {
+        "timestamp": "22m56s",
+        "similarity": 0.056,
+        "text": "仿佛好像有只看不见的手讲"
+    },
+    {
+        "timestamp": "22m57s",
+        "similarity": 0.083,
+        "text": "是一种主观的把握说"
+    },
+    {
+        "timestamp": "22m58s",
+        "similarity": 0.174,
+        "text": "但我想这里头"
+    },
+    {
+        "timestamp": "22m59s",
+        "similarity": 0.168,
+        "text": "是不是有一些客观条件"
+    },
+    {
+        "timestamp": "23m01s",
+        "similarity": 0.622,
+        "text": "是不是到了这个当口"
+    },
+    {
+        "timestamp": "23m03s",
+        "similarity": 0.536,
+        "text": "确实客观条件成熟了"
+    },
+    {
+        "timestamp": "23m04s",
+        "similarity": 0.62,
+        "text": "以往是不是"
+    },
+    {
+        "timestamp": "23m05s",
+        "similarity": 0.655,
+        "text": "要么理念没到"
+    },
+    {
+        "timestamp": "23m06s",
+        "similarity": 0.637,
+        "text": "要么技术没到市"
+    },
+    {
+        "timestamp": "23m08s",
+        "similarity": 0.704,
+        "text": "要么生态准备没到"
+    },
+    {
+        "timestamp": "23m09s",
+        "similarity": 0.209,
+        "text": "这个是在整个IT行业"
+    },
+    {
+        "timestamp": "23m11s",
+        "similarity": 0.19,
+        "text": "甚至在别的很多的一些行业"
+    },
+    {
+        "timestamp": "23m14s",
+        "similarity": 0.202,
+        "text": "它其实是有共性的规律的"
+    },
+    {
+        "timestamp": "23m16s",
+        "similarity": 0.148,
+        "text": "因为你太早去定一些标准"
+    },
+    {
+        "timestamp": "23m17s",
+        "similarity": 0.092,
+        "text": "有可能说最后验证这个技术不合适"
+    },
+    {
+        "timestamp": "23m18s",
+        "similarity": 0.097,
+        "text": "有可能说最后验证这个技不合适"
+    },
+    {
+        "timestamp": "23m19s",
+        "similarity": 0.099,
+        "text": "有可能说最后验证这个技不适"
+    },
+    {
+        "timestamp": "23m20s",
+        "similarity": 0.117,
+        "text": "那么你定的标准也不适"
+    },
+    {
+        "timestamp": "23m21s",
+        "similarity": 0.13,
+        "text": "那么你定的标准也不答适"
+    },
+    {
+        "timestamp": "23m22s",
+        "similarity": 0.616,
+        "text": "它在整个业界"
+    },
+    {
+        "timestamp": "23m23s",
+        "similarity": 0.667,
+        "text": "基本上对各方面的技术"
+    },
+    {
+        "timestamp": "23m25s",
+        "similarity": 0.633,
+        "text": "大致已经看得较清楚了"
+    },
+    {
+        "timestamp": "23m26s",
+        "similarity": 0.635,
+        "text": "致已经看得较清楚了"
+    },
+    {
+        "timestamp": "23m28s",
+        "similarity": 0.621,
+        "text": "技术的框架和它的方向"
+    },
+    {
+        "timestamp": "23m30s",
+        "similarity": 0.635,
+        "text": "也都已经看得比较明白了"
+    },
+    {
+        "timestamp": "23m32s",
+        "similarity": 0.184,
+        "text": "这个时候"
+    },
+    {
+        "timestamp": "23m35s",
+        "similarity": 0.197,
+        "text": "确实就是形成这样的一个标准平台的"
+    },
+    {
+        "timestamp": "23m38s",
+        "similarity": 0.691,
+        "text": "最恰当的时间点"
+    },
+    {
+        "timestamp": "23m40s",
+        "similarity": 0.677,
+        "text": "只是说这个是"
+    },
+    {
+        "timestamp": "23m41s",
+        "similarity": 0.593,
+        "text": "由谁来做这个工作的问题"
+    },
+    {
+        "timestamp": "23m43s",
+        "similarity": 0.112,
+        "text": "而且我们的理念到了讲"
+    },
+    {
+        "timestamp": "23m44s",
+        "similarity": 0.071,
+        "text": "包括这种算力的运用上的水平也到了讲"
+    },
+    {
+        "timestamp": "23m49s",
+        "similarity": 0.124,
+        "text": "包括您刚刚说的这是"
+    },
+    {
+        "timestamp": "23m50s",
+        "similarity": 0.12,
+        "text": "在“虚拟硬件层”的"
+    },
+    {
+        "timestamp": "23m52s",
+        "similarity": 0.654,
+        "text": "我们不知道化"
+    },
+    {
+        "timestamp": "23m53s",
+        "similarity": 0.225,
+        "text": "从技术的角度来说伙"
+    },
+    {
+        "timestamp": "23m54s",
+        "similarity": 0.149,
+        "text": "应该是怎么说"
+    },
+    {
+        "timestamp": "23m56s",
+        "similarity": 0.545,
+        "text": "设计的能力也到了"
+    },
+    {
+        "timestamp": "23m57s",
+        "similarity": 0.705,
+        "text": "所有的东西都到了"
+    },
+    {
+        "timestamp": "23m59s",
+        "similarity": 0.654,
+        "text": "它就是一个水到渠成的结果"
+    },
+    {
+        "timestamp": "24m01s",
+        "similarity": 0.655,
+        "text": "对但是在水到渠成的背后"
+    },
+    {
+        "timestamp": "24m03s",
+        "similarity": 0.07,
+        "text": "从美国对中国发动科技战遏制开始讯"
+    },
+    {
+        "timestamp": "24m04s",
+        "similarity": 0.045,
+        "text": "从美国对中国发动科技战遏制开始询"
+    },
+    {
+        "timestamp": "24m05s",
+        "similarity": 0.065,
+        "text": "从美国对中国发动科技战遏制开始"
+    },
+    {
+        "timestamp": "24m06s",
+        "similarity": 0.092,
+        "text": "从美国对中国发动科技战遏制开始语"
+    },
+    {
+        "timestamp": "24m07s",
+        "similarity": 0.067,
+        "text": "所有的从业人员讲"
+    },
+    {
+        "timestamp": "24m09s",
+        "similarity": 0.228,
+        "text": "孜孜不倦地努力走到今天"
+    },
+    {
+        "timestamp": "24m11s",
+        "similarity": 0.203,
+        "text": "我们看到这样一个成果"
+    },
+    {
+        "timestamp": "24m13s",
+        "similarity": 0.31,
+        "text": "再畅想一下未来吧"
+    },
+    {
+        "timestamp": "24m15s",
+        "similarity": 0.25,
+        "text": "未来还会怎样"
+    },
+    {
+        "timestamp": "24m17s",
+        "similarity": 0.092,
+        "text": "我们一直在推动讲"
+    },
+    {
+        "timestamp": "24m19s",
+        "similarity": 0.132,
+        "text": "我们从这样的一个这就是中国"
+    },
+    {
+        "timestamp": "24m21s",
+        "similarity": 0.231,
+        "text": "做产品做技术做标准"
+    },
+    {
+        "timestamp": "24m24s",
+        "similarity": 0.605,
+        "text": "到最后做整个生态这样的一个转型"
+    },
+    {
+        "timestamp": "24m27s",
+        "similarity": 0.687,
+        "text": "这个跳跃是很大的"
+    },
+    {
+        "timestamp": "24m28s",
+        "similarity": 0.657,
+        "text": "因为我们原来"
+    },
+    {
+        "timestamp": "24m30s",
+        "similarity": 0.137,
+        "text": "总认为我们是一个跟随者"
+    },
+    {
+        "timestamp": "24m32s",
+        "similarity": 0.151,
+        "text": "但是你要做一个引领者"
+    },
+    {
+        "timestamp": "24m33s",
+        "similarity": 0.199,
+        "text": "这个思路和过去"
+    },
+    {
+        "timestamp": "24m37s",
+        "similarity": 0.232,
+        "text": "是要发生非常大的一个转变"
+    },
+    {
+        "timestamp": "24m39s",
+        "similarity": 0.667,
+        "text": "这个转变就在于心态上理念上"
+    },
+    {
+        "timestamp": "24m42s",
+        "similarity": 0.108,
+        "text": "都要发生一个跳跃讲"
+    },
+    {
+        "timestamp": "24m43s",
+        "similarity": 0.121,
+        "text": "而且它的商业模式"
+    },
+    {
+        "timestamp": "24m44s",
+        "similarity": 0.11,
+        "text": "而且它的商业模式讲"
+    },
+    {
+        "timestamp": "24m46s",
+        "similarity": 0.112,
+        "text": "是和我们过去有一个巨大的变化"
+    },
+    {
+        "timestamp": "24m47s",
+        "similarity": 0.1,
+        "text": "是和我们过去有一个巨大的变化)"
+    },
+    {
+        "timestamp": "24m48s",
+        "similarity": 0.138,
+        "text": "是和我们过去有一个巨大的变化"
+    },
+    {
+        "timestamp": "24m49s",
+        "similarity": 0.171,
+        "text": "因为做标准是要投入的"
+    },
+    {
+        "timestamp": "24m51s",
+        "similarity": 0.23,
+        "text": "你怎么样去平衡投入"
+    },
+    {
+        "timestamp": "24m52s",
+        "similarity": 0.358,
+        "text": "你怎么样去平衡投入)"
+    },
+    {
+        "timestamp": "24m53s",
+        "similarity": 0.374,
+        "text": "它就必须从别的方面"
+    },
+    {
+        "timestamp": "24m55s",
+        "similarity": 0.39,
+        "text": "获得合理的收益"
+    },
+    {
+        "timestamp": "24m57s",
+        "similarity": 0.724,
+        "text": "所以这是一个非常难的过程"
+    },
+    {
+        "timestamp": "24m59s",
+        "similarity": 0.115,
+        "text": "中国企业是需要在这上面"
+    },
+    {
+        "timestamp": "25m02s",
+        "similarity": 0.607,
+        "text": "理念上发生变化"
+    },
+    {
+        "timestamp": "25m03s",
+        "similarity": 0.599,
+        "text": "同时要学会业"
+    },
+    {
+        "timestamp": "25m04s",
+        "similarity": 0.6,
+        "text": "同时要学会"
+    },
+    {
+        "timestamp": "25m05s",
+        "similarity": 0.269,
+        "text": "在这上面去做整个的生态"
+    },
+    {
+        "timestamp": "25m07s",
+        "similarity": 0.194,
+        "text": "这是一个很大的跳跃"
+    },
+    {
+        "timestamp": "25m09s",
+        "similarity": 0.118,
+        "text": "对您刚刚说到了一个概念讲"
+    },
+    {
+        "timestamp": "25m12s",
+        "similarity": 0.048,
+        "text": "其实光有理念还不行讲"
+    },
+    {
+        "timestamp": "25m13s",
+        "similarity": 0.065,
+        "text": "光有行动还不行讲"
+    },
+    {
+        "timestamp": "25m14s",
+        "similarity": 0.592,
+        "text": "在更长的时间里"
+    },
+    {
+        "timestamp": "25m16s",
+        "similarity": 0.648,
+        "text": "我们还要去学习"
+    },
+    {
+        "timestamp": "25m17s",
+        "similarity": 0.648,
+        "text": "怎么做好一个领导者"
+    },
+    {
+        "timestamp": "25m18s",
+        "similarity": 0.659,
+        "text": "这也是放在我们中国的"
+    },
+    {
+        "timestamp": "25m20s",
+        "similarity": 0.56,
+        "text": "这也是放在我们中国的一"
+    },
+    {
+        "timestamp": "25m22s",
+        "similarity": 0.604,
+        "text": "科技企业面前的重要的命题"
+    },
+    {
+        "timestamp": "25m23s",
+        "similarity": 0.096,
+        "text": "也是中国整个社会这是中国"
+    },
+    {
+        "timestamp": "25m24s",
+        "similarity": 0.14,
+        "text": "从政府到学术界到产业界（需要面对的命是"
+    },
+    {
+        "timestamp": "25m27s",
+        "similarity": 0.084,
+        "text": "因为它有很多标准"
+    },
+    {
+        "timestamp": "25m30s",
+        "similarity": 0.18,
+        "text": "并不仅仅是企业界来做"
+    },
+    {
+        "timestamp": "25m33s",
+        "similarity": 0.644,
+        "text": "也是需要政府和整个产业的支持"
+    },
+    {
+        "timestamp": "25m35s",
+        "similarity": 0.236,
+        "text": "这样一个方向的变化"
+    },
+    {
+        "timestamp": "25m36s",
+        "similarity": 0.25,
+        "text": "这样一个方向的变化_"
+    },
+    {
+        "timestamp": "25m38s",
+        "similarity": 0.106,
+        "text": "好我们也请现场的观众讲"
+    },
+    {
+        "timestamp": "25m39s",
+        "similarity": 0.108,
+        "text": "一起来加入讨论讲"
+    },
+    {
+        "timestamp": "25m41s",
+        "similarity": 0.624,
+        "text": "家可以举提问"
+    },
+    {
+        "timestamp": "25m42s",
+        "similarity": 0.216,
+        "text": "各位老师好主持人好"
+    },
+    {
+        "timestamp": "25m46s",
+        "similarity": 0.222,
+        "text": "我是浙江师范大学马克思主义学院的学生"
+    },
+    {
+        "timestamp": "25m47s",
+        "similarity": 0.208,
+        "text": "我想请教的问题是"
+    },
+    {
+        "timestamp": "25m48s",
+        "similarity": 0.199,
+        "text": "[我想请的问题"
+    },
+    {
+        "timestamp": "25m50s",
+        "similarity": 0.631,
+        "text": "近期我国叫停了manus的并购"
+    },
+    {
+        "timestamp": "25m52s",
+        "similarity": 0.655,
+        "text": "引发了很多社会热议"
+    },
+    {
+        "timestamp": "25m53s",
+        "similarity": 0.627,
+        "text": "对于这个事件"
+    },
+    {
+        "timestamp": "25m55s",
+        "similarity": 0.735,
+        "text": "能否说明美国对我国人工智能领域"
+    },
+    {
+        "timestamp": "25m57s",
+        "similarity": 0.7,
+        "text": "开始采取了更加隐蔽的一些打压手段"
+    },
+    {
+        "timestamp": "26m00s",
+        "similarity": 0.681,
+        "text": "面对这种情况"
+    },
+    {
+        "timestamp": "26m01s",
+        "similarity": 0.11,
+        "text": "面对这种情况这就是中国"
+    },
+    {
+        "timestamp": "26m02s",
+        "similarity": 0.103,
+        "text": "我们该如何去保护和留住"
+    },
+    {
+        "timestamp": "26m06s",
+        "similarity": 0.206,
+        "text": "我们国内的这些人才技术数据"
+    },
+    {
+        "timestamp": "26m07s",
+        "similarity": 0.207,
+        "text": "等等核心资产谢谢"
+    },
+    {
+        "timestamp": "26m08s",
+        "similarity": 0.108,
+        "text": "等等核心资产谢谢讲"
+    },
+    {
+        "timestamp": "26m09s",
+        "similarity": 0.087,
+        "text": "请坐一个非常好的问题语"
+    },
+    {
+        "timestamp": "26m10s",
+        "similarity": 0.098,
+        "text": "请坐一个非常好的问题讲"
+    },
+    {
+        "timestamp": "26m12s",
+        "similarity": 0.098,
+        "text": "因为这确实是大家很关注的一个案例讲"
+    },
+    {
+        "timestamp": "26m13s",
+        "similarity": 0.608,
+        "text": "我们看到了"
+    },
+    {
+        "timestamp": "26m14s",
+        "similarity": 0.52,
+        "text": "美国对中国科技企业的遏制打压"
+    },
+    {
+        "timestamp": "26m17s",
+        "similarity": 0.641,
+        "text": "但同时我们也看到它在“挖墙脚"
+    },
+    {
+        "timestamp": "26m19s",
+        "similarity": 0.647,
+        "text": "就类似于不同的做法"
+    },
+    {
+        "timestamp": "26m20s",
+        "similarity": 0.668,
+        "text": "我们怎么来评价"
+    },
+    {
+        "timestamp": "26m21s",
+        "similarity": 0.633,
+        "text": "我们怎么来评价懂"
+    },
+    {
+        "timestamp": "26m23s",
+        "similarity": 0.128,
+        "text": "应该说中国是世界上少有的"
+    },
+    {
+        "timestamp": "26m25s",
+        "similarity": 0.107,
+        "text": "非常开放非常自由这就是中"
+    },
+    {
+        "timestamp": "26m26s",
+        "similarity": 0.113,
+        "text": "非常开放非自"
+    },
+    {
+        "timestamp": "26m27s",
+        "similarity": 0.058,
+        "text": "非常开放非自由"
+    },
+    {
+        "timestamp": "26m28s",
+        "similarity": 0.714,
+        "text": "因为我们原来一"
+    },
+    {
+        "timestamp": "26m29s",
+        "similarity": 0.711,
+        "text": "文"
+    },
+    {
+        "timestamp": "26m31s",
+        "similarity": 0.678,
+        "text": "可能是产生很大的误解"
+    },
+    {
+        "timestamp": "26m34s",
+        "similarity": 0.686,
+        "text": "认为西方是自由的市场经济的"
+    },
+    {
+        "timestamp": "26m35s",
+        "similarity": 0.18,
+        "text": "我们会发现 國缘这"
+    },
+    {
+        "timestamp": "26m36s",
+        "similarity": 0.201,
+        "text": "欧美其实它对技术的控制品"
+    },
+    {
+        "timestamp": "26m37s",
+        "similarity": 0.678,
+        "text": "欧美其实它对技术的控制"
+    },
+    {
+        "timestamp": "26m39s",
+        "similarity": 0.653,
+        "text": "要远远比我们严密得多"
+    },
+    {
+        "timestamp": "26m40s",
+        "similarity": 0.638,
+        "text": "要远远比我们严密得多当"
+    },
+    {
+        "timestamp": "26m41s",
+        "similarity": 0.072,
+        "text": "整个的市场讲"
+    },
+    {
+        "timestamp": "26m44s",
+        "similarity": 0.083,
+        "text": "和整个的技术发展的过程中讲"
+    },
+    {
+        "timestamp": "26m45s",
+        "similarity": 0.481,
+        "text": "是需要保持"
+    },
+    {
+        "timestamp": "26m47s",
+        "similarity": 0.572,
+        "text": "一个基本的合理的开放"
+    },
+    {
+        "timestamp": "26m49s",
+        "similarity": 0.66,
+        "text": "那么在这个前提下"
+    },
+    {
+        "timestamp": "26m50s",
+        "similarity": 0.642,
+        "text": "对有一些我们的核心的技术"
+    },
+    {
+        "timestamp": "26m51s",
+        "similarity": 0.643,
+        "text": "对有一些我们的核的技术"
+    },
+    {
+        "timestamp": "26m53s",
+        "similarity": 0.677,
+        "text": "对有一些我们的核心的技术"
+    },
+    {
+        "timestamp": "26m54s",
+        "similarity": 0.71,
+        "text": "这个是需要有保护的"
+    },
+    {
+        "timestamp": "26m55s",
+        "similarity": 0.707,
+        "text": "否则的话"
+    },
+    {
+        "timestamp": "26m56s",
+        "similarity": 0.106,
+        "text": "这个会对我们根利益成损失"
+    },
+    {
+        "timestamp": "26m57s",
+        "similarity": 0.12,
+        "text": "这个会对我们根本利益造成损失"
+    },
+    {
+        "timestamp": "26m58s",
+        "similarity": 0.08,
+        "text": "这个会对我们根本利益造成损失讲"
+    },
+    {
+        "timestamp": "26m59s",
+        "similarity": 0.062,
+        "text": "尤其在目前讲"
+    },
+    {
+        "timestamp": "27m00s",
+        "similarity": 0.664,
+        "text": "我们的技术越来越领先的时候"
+    },
+    {
+        "timestamp": "27m02s",
+        "similarity": 0.658,
+        "text": "它就会采取各种不同的方式"
+    },
+    {
+        "timestamp": "27m07s",
+        "similarity": 0.633,
+        "text": "用非法的手段来“挖墙脚"
+    },
+    {
+        "timestamp": "27m08s",
+        "similarity": 0.076,
+        "text": "这个相当于说这就是"
+    },
+    {
+        "timestamp": "27m09s",
+        "similarity": 0.144,
+        "text": "我们未来这就是中国"
+    },
+    {
+        "timestamp": "27m12s",
+        "similarity": 0.169,
+        "text": "中国需要更多地考这方面的问题"
+    },
+    {
+        "timestamp": "27m15s",
+        "similarity": 0.113,
+        "text": "依法合规地来做这样的事情讲"
+    },
+    {
+        "timestamp": "27m16s",
+        "similarity": 0.675,
+        "text": "我们是给予我们的核的技术"
+    },
+    {
+        "timestamp": "27m19s",
+        "similarity": 0.673,
+        "text": "要以合法的保护"
+    },
+    {
+        "timestamp": "27m20s",
+        "similarity": 0.66,
+        "text": "要以合法的保护口"
+    },
+    {
+        "timestamp": "27m21s",
+        "similarity": 0.72,
+        "text": "不要去在意说"
+    },
+    {
+        "timestamp": "27m23s",
+        "similarity": 0.702,
+        "text": "很多的对我们的击"
+    },
+    {
+        "timestamp": "27m24s",
+        "similarity": 0.516,
+        "text": "很多的对我们的攻击"
+    },
+    {
+        "timestamp": "27m25s",
+        "similarity": 0.477,
+        "text": "说我们有怎么样的限"
+    },
+    {
+        "timestamp": "27m26s",
+        "similarity": 0.532,
+        "text": "说我们有怎么样的限制"
+    },
+    {
+        "timestamp": "27m27s",
+        "similarity": 0.135,
+        "text": "事实上它们的限制和这种非法的（行为"
+    },
+    {
+        "timestamp": "27m29s",
+        "similarity": 0.141,
+        "text": "比我们要严重得多得多"
+    },
+    {
+        "timestamp": "27m31s",
+        "similarity": 0.7,
+        "text": "其实我们需要去当"
+    },
+    {
+        "timestamp": "27m32s",
+        "similarity": 0.669,
+        "text": "其实我们需要去"
+    },
+    {
+        "timestamp": "27m33s",
+        "similarity": 0.706,
+        "text": "从保护我们自的度当"
+    },
+    {
+        "timestamp": "27m34s",
+        "similarity": 0.7,
+        "text": "从保护我们自的度"
+    },
+    {
+        "timestamp": "27m36s",
+        "similarity": 0.705,
+        "text": "来考虑问题和做事情"
+    },
+    {
+        "timestamp": "27m38s",
+        "similarity": 0.757,
+        "text": "我记得上次哪一位嘉宾来"
+    },
+    {
+        "timestamp": "27m39s",
+        "similarity": 0.739,
+        "text": "他说与人为善的人"
+    },
+    {
+        "timestamp": "27m42s",
+        "similarity": 0.662,
+        "text": "他就不知道"
+    },
+    {
+        "timestamp": "27m43s",
+        "similarity": 0.707,
+        "text": "这坏人会有多坏"
+    },
+    {
+        "timestamp": "27m45s",
+        "similarity": 0.229,
+        "text": "然后这个与人为恶文化"
+    },
+    {
+        "timestamp": "27m46s",
+        "similarity": 0.566,
+        "text": "然后这个与人为文化"
+    },
+    {
+        "timestamp": "27m47s",
+        "similarity": 0.606,
+        "text": "好人会有多好"
+    },
+    {
+        "timestamp": "27m50s",
+        "similarity": 0.607,
+        "text": "对我们一定要把这两个都搞清楚"
+    },
+    {
+        "timestamp": "27m51s",
+        "similarity": 0.088,
+        "text": "所以这次我觉得"
+    },
+    {
+        "timestamp": "27m52s",
+        "similarity": 0.135,
+        "text": "对manus处理非常好"
+    },
+    {
+        "timestamp": "27m53s",
+        "similarity": 0.358,
+        "text": "你作为一个在中国"
+    },
+    {
+        "timestamp": "27m54s",
+        "similarity": 0.268,
+        "text": "你作为一个"
+    },
+    {
+        "timestamp": "27m55s",
+        "similarity": 0.657,
+        "text": "用中国的数据养大的（企业"
+    },
+    {
+        "timestamp": "27m56s",
+        "similarity": 0.73,
+        "text": "用中国的数据大的（企业"
+    },
+    {
+        "timestamp": "27m57s",
+        "similarity": 0.743,
+        "text": "用中国的算力养大的"
+    },
+    {
+        "timestamp": "27m59s",
+        "similarity": 0.695,
+        "text": "然后最后"
+    },
+    {
+        "timestamp": "28m00s",
+        "similarity": 0.107,
+        "text": "突然间你到新加坡讲"
+    },
+    {
+        "timestamp": "28m01s",
+        "similarity": 0.124,
+        "text": "我是新加坡企业了讲"
+    },
+    {
+        "timestamp": "28m03s",
+        "similarity": 0.215,
+        "text": "对不起"
+    },
+    {
+        "timestamp": "28m04s",
+        "similarity": 0.59,
+        "text": "我们用我们的进出口贸易有关的"
+    },
+    {
+        "timestamp": "28m07s",
+        "similarity": 0.213,
+        "text": "技术管理方法"
+    },
+    {
+        "timestamp": "28m08s",
+        "similarity": 0.066,
+        "text": "技术管理方法这就是中国"
+    },
+    {
+        "timestamp": "28m09s",
+        "similarity": 0.055,
+        "text": "必须国家审就"
+    },
+    {
+        "timestamp": "28m10s",
+        "similarity": 0.1,
+        "text": "我们慢慢该建立规则的地方说"
+    },
+    {
+        "timestamp": "28m12s",
+        "similarity": 0.061,
+        "text": "我们慢慢该建立规则的地方讲"
+    },
+    {
+        "timestamp": "28m13s",
+        "similarity": 0.049,
+        "text": "就是要建立规则讲"
+    },
+    {
+        "timestamp": "28m14s",
+        "similarity": 0.64,
+        "text": "以后家都依照规则来办事"
+    },
+    {
+        "timestamp": "28m16s",
+        "similarity": 0.664,
+        "text": "这个当然也是从两方面考虑"
+    },
+    {
+        "timestamp": "28m17s",
+        "similarity": 0.664,
+        "text": "这个当然也是从两方考虑"
+    },
+    {
+        "timestamp": "28m18s",
+        "similarity": 0.675,
+        "text": "另一方面刻"
+    },
+    {
+        "timestamp": "28m19s",
+        "similarity": 0.655,
+        "text": "我们也尽可能在国内"
+    },
+    {
+        "timestamp": "28m21s",
+        "similarity": 0.638,
+        "text": "为这些创新企业"
+    },
+    {
+        "timestamp": "28m22s",
+        "similarity": 0.622,
+        "text": "提供更好的生长环境"
+    },
+    {
+        "timestamp": "28m25s",
+        "similarity": 0.244,
+        "text": "能够让它发展得更好"
+    },
+    {
+        "timestamp": "28m26s",
+        "similarity": 0.765,
+        "text": "永远是要两方面做工作的"
+    },
+    {
+        "timestamp": "28m28s",
+        "similarity": 0.283,
+        "text": "对不是单纯的“堵"
+    },
+    {
+        "timestamp": "28m31s",
+        "similarity": 0.188,
+        "text": "就能“堵”得住"
+    },
+    {
+        "timestamp": "28m32s",
+        "similarity": 0.093,
+        "text": "也要让它能够在中国"
+    },
+    {
+        "timestamp": "28m33s",
+        "similarity": 0.079,
+        "text": "也要让它能够在中国讲"
+    },
+    {
+        "timestamp": "28m35s",
+        "similarity": 0.067,
+        "text": "提供更好的生长的土壤讲"
+    },
+    {
+        "timestamp": "28m36s",
+        "similarity": 0.708,
+        "text": "这样的话就会减少"
+    },
+    {
+        "timestamp": "28m39s",
+        "similarity": 0.678,
+        "text": "这样的一些事情的发生"
+    },
+    {
+        "timestamp": "28m41s",
+        "similarity": 0.682,
+        "text": "这样的一些事情的发生当"
+    },
+    {
+        "timestamp": "28m44s",
+        "similarity": 0.191,
+        "text": "至少不会仅仅是因为一些经济利益"
+    },
+    {
+        "timestamp": "28m45s",
+        "similarity": 0.193,
+        "text": "或者是所谓的未来发展的预期"
+    },
+    {
+        "timestamp": "28m50s",
+        "similarity": 0.229,
+        "text": "而告别自己的故土"
+    },
+    {
+        "timestamp": "28m51s",
+        "similarity": 0.567,
+        "text": "您看在演讲当中"
+    },
+    {
+        "timestamp": "28m52s",
+        "similarity": 0.665,
+        "text": "提到的那么多的企业"
+    },
+    {
+        "timestamp": "28m53s",
+        "similarity": 0.666,
+        "text": "包括这些年来前"
+    },
+    {
+        "timestamp": "28m54s",
+        "similarity": 0.643,
+        "text": "我们看到的"
+    },
+    {
+        "timestamp": "28m55s",
+        "similarity": 0.613,
+        "text": "这么多“突围”的科技企业"
+    },
+    {
+        "timestamp": "28m57s",
+        "similarity": 0.246,
+        "text": "确实这背后"
+    },
+    {
+        "timestamp": "28m58s",
+        "similarity": 0.517,
+        "text": "它就是有一种社会责任"
+    },
+    {
+        "timestamp": "28m59s",
+        "similarity": 0.58,
+        "text": "在这里头"
+    },
+    {
+        "timestamp": "29m00s",
+        "similarity": 0.067,
+        "text": "好我们再看这边讲"
+    },
+    {
+        "timestamp": "29m01s",
+        "similarity": 0.102,
+        "text": "还有哪位朋友要讨论欢迎讲"
+    },
+    {
+        "timestamp": "29m02s",
+        "similarity": 0.22,
+        "text": "还有哪位朋友要讨论欢迎一讲"
+    },
+    {
+        "timestamp": "29m04s",
+        "similarity": 0.16,
+        "text": "各位老师好"
+    },
+    {
+        "timestamp": "29m05s",
+        "similarity": 0.143,
+        "text": "我是西北农林科技大学"
+    },
+    {
+        "timestamp": "29m08s",
+        "similarity": 0.132,
+        "text": "马克思主义学院的学生"
+    },
+    {
+        "timestamp": "29m09s",
+        "similarity": 0.599,
+        "text": "我的问题是"
+    },
+    {
+        "timestamp": "29m10s",
+        "similarity": 0.638,
+        "text": "随着近期ChatGPTImages2.0的发布"
+    },
+    {
+        "timestamp": "29m13s",
+        "similarity": 0.269,
+        "text": "网上很多人都惊于"
+    },
+    {
+        "timestamp": "29m15s",
+        "similarity": 0.262,
+        "text": "它生成的图片"
+    },
+    {
+        "timestamp": "29m17s",
+        "similarity": 0.282,
+        "text": "越发能够以假乱真"
+    },
+    {
+        "timestamp": "29m19s",
+        "similarity": 0.704,
+        "text": "并且把它和豆包等国产AI进行对比"
+    },
+    {
+        "timestamp": "29m22s",
+        "similarity": 0.718,
+        "text": "其中不少人认为"
+    },
+    {
+        "timestamp": "29m24s",
+        "similarity": 0.705,
+        "text": "这说明国外的aI技术已经领先"
+    },
+    {
+        "timestamp": "29m25s",
+        "similarity": 0.699,
+        "text": "这说明国外的AI技术已经领先"
+    },
+    {
+        "timestamp": "29m26s",
+        "similarity": 0.669,
+        "text": "还唱衰国产AI在产业等方面的应用"
+    },
+    {
+        "timestamp": "29m27s",
+        "similarity": 0.699,
+        "text": "还唱衰国产Al在产业等方面的应用"
+    },
+    {
+        "timestamp": "29m28s",
+        "similarity": 0.705,
+        "text": "还唱衰国产AI在产业等方面的应用"
+    },
+    {
+        "timestamp": "29m30s",
+        "similarity": 0.134,
+        "text": "请问各位老师如何看待这一现象谢谢"
+    },
+    {
+        "timestamp": "29m33s",
+        "similarity": 0.565,
+        "text": "请坐先请汪涛老师"
+    },
+    {
+        "timestamp": "29m35s",
+        "similarity": 0.251,
+        "text": "从技术的角度来分析一下"
+    },
+    {
+        "timestamp": "29m36s",
+        "similarity": 0.624,
+        "text": "从技术来说"
+    },
+    {
+        "timestamp": "29m39s",
+        "similarity": 0.647,
+        "text": "就是说美国确实它Openal也好"
+    },
+    {
+        "timestamp": "29m40s",
+        "similarity": 0.619,
+        "text": "就是说美国确实它OpenaI也好"
+    },
+    {
+        "timestamp": "29m41s",
+        "similarity": 0.602,
+        "text": "因为毕竟在模型这个领域"
+    },
+    {
+        "timestamp": "29m42s",
+        "similarity": 0.635,
+        "text": "因为毕竟在大模型这个领域"
+    },
+    {
+        "timestamp": "29m43s",
+        "similarity": 0.207,
+        "text": "我们要客观承认它是一个引领者"
+    },
+    {
+        "timestamp": "29m46s",
+        "similarity": 0.225,
+        "text": "它在技术上是有它的特点的"
+    },
+    {
+        "timestamp": "29m47s",
+        "similarity": 0.068,
+        "text": "关于提到的问题讲"
+    },
+    {
+        "timestamp": "29m48s",
+        "similarity": 0.076,
+        "text": "关于提到的问题说"
+    },
+    {
+        "timestamp": "29m49s",
+        "similarity": 0.049,
+        "text": "我们应该从营销学讲"
+    },
+    {
+        "timestamp": "29m50s",
+        "similarity": 0.082,
+        "text": "我们应该从营销学这就是中国"
+    },
+    {
+        "timestamp": "29m52s",
+        "similarity": 0.148,
+        "text": "或者是舆论战这个角度"
+    },
+    {
+        "timestamp": "29m53s",
+        "similarity": 0.629,
+        "text": "上有很多的（论"
+    },
+    {
+        "timestamp": "29m54s",
+        "similarity": 0.644,
+        "text": "上有很多的（言论"
+    },
+    {
+        "timestamp": "29m55s",
+        "similarity": 0.617,
+        "text": "它总是过多地"
+    },
+    {
+        "timestamp": "29m57s",
+        "similarity": 0.623,
+        "text": "从唱衰谁或者是唱多谁是吧"
+    },
+    {
+        "timestamp": "30m02s",
+        "similarity": 0.21,
+        "text": "这个其实就是一个"
+    },
+    {
+        "timestamp": "30m03s",
+        "similarity": 0.703,
+        "text": "要替谁做摇旗呐喊"
+    },
+    {
+        "timestamp": "30m06s",
+        "similarity": 0.045,
+        "text": "我问个问题讲"
+    },
+    {
+        "timestamp": "30m07s",
+        "similarity": 0.03,
+        "text": "像这样的一个功能讲"
+    },
+    {
+        "timestamp": "30m08s",
+        "similarity": 0.049,
+        "text": "它的实际应用讲"
+    },
+    {
+        "timestamp": "30m09s",
+        "similarity": 0.627,
+        "text": "可以应用在什么地方"
+    },
+    {
+        "timestamp": "30m12s",
+        "similarity": 0.639,
+        "text": "能对老百姓带来什么样的"
+    },
+    {
+        "timestamp": "30m14s",
+        "similarity": 0.636,
+        "text": "或者对社会带来什么样的好处"
+    },
+    {
+        "timestamp": "30m15s",
+        "similarity": 0.262,
+        "text": "因为美国它的产业链就是"
+    },
+    {
+        "timestamp": "30m18s",
+        "similarity": 0.214,
+        "text": "空心化已经非常厉害了"
+    },
+    {
+        "timestamp": "30m20s",
+        "similarity": 0.134,
+        "text": "所以它在实际的这是中国"
+    },
+    {
+        "timestamp": "30m21s",
+        "similarity": 0.094,
+        "text": "这就国"
+    },
+    {
+        "timestamp": "30m23s",
+        "similarity": 0.12,
+        "text": "这种生产和生活中的应用很少"
+    },
+    {
+        "timestamp": "30m24s",
+        "similarity": 0.038,
+        "text": "所以你会看到美国的大模型)"
+    },
+    {
+        "timestamp": "30m26s",
+        "similarity": 0.053,
+        "text": "大多数都是做档"
+    },
+    {
+        "timestamp": "30m28s",
+        "similarity": 0.613,
+        "text": "生成一个画"
+    },
+    {
+        "timestamp": "30m30s",
+        "similarity": 0.635,
+        "text": "然后生成些视频"
+    },
+    {
+        "timestamp": "30m34s",
+        "similarity": 0.21,
+        "text": "这些应用可能是它讲得最多的"
+    },
+    {
+        "timestamp": "30m35s",
+        "similarity": 0.134,
+        "text": "但事实上这就是中国"
+    },
+    {
+        "timestamp": "30m36s",
+        "similarity": 0.092,
+        "text": "我们中国的人工智能"
+    },
+    {
+        "timestamp": "30m37s",
+        "similarity": 0.129,
+        "text": "已经（应用到）千行方业"
+    },
+    {
+        "timestamp": "30m42s",
+        "similarity": 0.753,
+        "text": "前不久在福建那有养鸡养鱼"
+    },
+    {
+        "timestamp": "30m44s",
+        "similarity": 0.205,
+        "text": "我们已经用了很多"
+    },
+    {
+        "timestamp": "30m45s",
+        "similarity": 0.231,
+        "text": "非常垂直非常狭窄的领域"
+    },
+    {
+        "timestamp": "30m48s",
+        "similarity": 0.645,
+        "text": "可能一般老百姓关注不到"
+    },
+    {
+        "timestamp": "30m50s",
+        "similarity": 0.612,
+        "text": "那么ChatGPT"
+    },
+    {
+        "timestamp": "30m52s",
+        "similarity": 0.626,
+        "text": "这种生成图片生成视频"
+    },
+    {
+        "timestamp": "30m53s",
+        "similarity": 0.043,
+        "text": "它没有别的可宣传讲"
+    },
+    {
+        "timestamp": "30m54s",
+        "similarity": 0.071,
+        "text": "就讲"
+    },
+    {
+        "timestamp": "30m55s",
+        "similarity": 0.034,
+        "text": "它不会宣传到我生产大米中讲"
+    },
+    {
+        "timestamp": "30m56s",
+        "similarity": 0.105,
+        "text": "它不会宣传到我生产大米中"
+    },
+    {
+        "timestamp": "30m57s",
+        "similarity": 0.136,
+        "text": "怎么样用人工智能这就是中国"
+    },
+    {
+        "timestamp": "30m58s",
+        "similarity": 0.132,
+        "text": "怎么样用人工智能这就是"
+    },
+    {
+        "timestamp": "30m59s",
+        "similarity": 0.012,
+        "text": "因为它很多的这些产业众"
+    },
+    {
+        "timestamp": "31m00s",
+        "similarity": 0.621,
+        "text": "因为它很多的这些产业"
+    },
+    {
+        "timestamp": "31m01s",
+        "similarity": 0.633,
+        "text": "都已经没了"
+    },
+    {
+        "timestamp": "31m02s",
+        "similarity": 0.641,
+        "text": "都是靠中国来做的"
+    },
+    {
+        "timestamp": "31m04s",
+        "similarity": 0.207,
+        "text": "它的产品"
+    },
+    {
+        "timestamp": "31m05s",
+        "similarity": 0.231,
+        "text": "它有点像文化娱乐消费的一部分"
+    },
+    {
+        "timestamp": "31m07s",
+        "similarity": 0.236,
+        "text": "但咱们中国的应用场景"
+    },
+    {
+        "timestamp": "31m08s",
+        "similarity": 0.644,
+        "text": "是实实在在改变老百姓的生活业"
+    },
+    {
+        "timestamp": "31m10s",
+        "similarity": 0.238,
+        "text": "是实实在在改变老百姓的生活"
+    },
+    {
+        "timestamp": "31m11s",
+        "similarity": 0.629,
+        "text": "只不过因为"
+    },
+    {
+        "timestamp": "31m12s",
+        "similarity": 0.651,
+        "text": "您刚说它们非常垂类"
+    },
+    {
+        "timestamp": "31m13s",
+        "similarity": 0.645,
+        "text": "不接触的人"
+    },
+    {
+        "timestamp": "31m14s",
+        "similarity": 0.634,
+        "text": "不接触的人接触不到"
+    },
+    {
+        "timestamp": "31m15s",
+        "similarity": 0.648,
+        "text": "但当我们把消息信息"
+    },
+    {
+        "timestamp": "31m17s",
+        "similarity": 0.0,
+        "text": "汇总在一起的时候"
+    },
+    {
+        "timestamp": "31m18s",
+        "similarity": 0.076,
+        "text": "[你会发]"
+    },
+    {
+        "timestamp": "31m20s",
+        "similarity": 0.102,
+        "text": "它实实在在改变着我们"
+    },
+    {
+        "timestamp": "31m22s",
+        "similarity": 0.748,
+        "text": "我们要实事求是"
+    },
+    {
+        "timestamp": "31m23s",
+        "similarity": 0.753,
+        "text": "像中国芯片界好"
+    },
+    {
+        "timestamp": "31m25s",
+        "similarity": 0.751,
+        "text": "AI界也好"
+    },
+    {
+        "timestamp": "31m26s",
+        "similarity": 0.724,
+        "text": "现在总体是相当自信的"
+    },
+    {
+        "timestamp": "31m28s",
+        "similarity": 0.568,
+        "text": "它们一般的心态"
+    },
+    {
+        "timestamp": "31m31s",
+        "similarity": 0.741,
+        "text": "这是一个马拉松比赛对不对"
+    },
+    {
+        "timestamp": "31m32s",
+        "similarity": 0.72,
+        "text": "有时候你超前点"
+    },
+    {
+        "timestamp": "31m33s",
+        "similarity": 0.672,
+        "text": "有时候我超前点"
+    },
+    {
+        "timestamp": "31m34s",
+        "similarity": 0.127,
+        "text": "结局还没有出来"
+    },
+    {
+        "timestamp": "31m36s",
+        "similarity": 0.617,
+        "text": "我建议"
+    },
+    {
+        "timestamp": "31m37s",
+        "similarity": 0.57,
+        "text": "你跟踪关注美国的主流媒体"
+    },
+    {
+        "timestamp": "31m38s",
+        "similarity": 0.512,
+        "text": "[你跟踪关注美国的主流媒体"
+    },
+    {
+        "timestamp": "31m40s",
+        "similarity": 0.651,
+        "text": "包括《纽约时报》《金融时报"
+    },
+    {
+        "timestamp": "31m42s",
+        "similarity": 0.155,
+        "text": "[最近几乎个星期"
+    },
+    {
+        "timestamp": "31m43s",
+        "similarity": 0.366,
+        "text": "[都有一两篇重磅章"
+    },
+    {
+        "timestamp": "31m45s",
+        "similarity": 0.109,
+        "text": "就说美国科技不行"
+    },
+    {
+        "timestamp": "31m46s",
+        "similarity": 0.353,
+        "text": "竞争不过中国的"
+    },
+    {
+        "timestamp": "31m47s",
+        "similarity": 0.447,
+        "text": "它们事实上比我们着急担"
+    },
+    {
+        "timestamp": "31m48s",
+        "similarity": 0.685,
+        "text": "它们事实上比我们着急担心"
+    },
+    {
+        "timestamp": "31m49s",
+        "similarity": 0.691,
+        "text": "这是真的"
+    },
+    {
+        "timestamp": "31m50s",
+        "similarity": 0.087,
+        "text": "这就中讲"
+    },
+    {
+        "timestamp": "31m51s",
+        "similarity": 0.066,
+        "text": "好我们再请这边的朋友讯"
+    },
+    {
+        "timestamp": "31m52s",
+        "similarity": 0.124,
+        "text": "好我们再请这边的朋友讲"
+    },
+    {
+        "timestamp": "31m53s",
+        "similarity": 0.177,
+        "text": "两位老师好主持人好人"
+    },
+    {
+        "timestamp": "31m54s",
+        "similarity": 0.161,
+        "text": "两位老师好主持人好#"
+    },
+    {
+        "timestamp": "31m55s",
+        "similarity": 0.606,
+        "text": "我从事能源与AI交叉领域"
+    },
+    {
+        "timestamp": "31m57s",
+        "similarity": 0.616,
+        "text": "我从事能源与ai交叉领域"
+    },
+    {
+        "timestamp": "31m58s",
+        "similarity": 0.596,
+        "text": "最近注意到"
+    },
+    {
+        "timestamp": "32m01s",
+        "similarity": 0.611,
+        "text": "华为的CloudMatrix384（昇腾超节点）集"
+    },
+    {
+        "timestamp": "32m02s",
+        "similarity": 0.127,
+        "text": "它的算力跟显存规格"
+    },
+    {
+        "timestamp": "32m03s",
+        "similarity": 0.112,
+        "text": "它的算力跟显存规格则"
+    },
+    {
+        "timestamp": "32m04s",
+        "similarity": 0.095,
+        "text": "都明显高于英伟达GB200"
+    },
+    {
+        "timestamp": "32m08s",
+        "similarity": 0.693,
+        "text": "但是它的功耗却接近564千瓦"
+    },
+    {
+        "timestamp": "32m09s",
+        "similarity": 0.705,
+        "text": "是对方的4倍"
+    },
+    {
+        "timestamp": "32m11s",
+        "similarity": 0.677,
+        "text": "这背后体现的是"
+    },
+    {
+        "timestamp": "32m14s",
+        "similarity": 0.206,
+        "text": "我们用低成本的电力"
+    },
+    {
+        "timestamp": "32m15s",
+        "similarity": 0.203,
+        "text": "去换高性价比的算力"
+    },
+    {
+        "timestamp": "32m17s",
+        "similarity": 0.27,
+        "text": "a"
+    },
+    {
+        "timestamp": "32m18s",
+        "similarity": 0.263,
+        "text": "如何做到算调度新能源消纳"
+    },
+    {
+        "timestamp": "32m20s",
+        "similarity": 0.371,
+        "text": "如何做到算力调度新能源消纳"
+    },
+    {
+        "timestamp": "32m21s",
+        "similarity": 0.334,
+        "text": "如何做到算力e度新能源消纳]"
+    },
+    {
+        "timestamp": "32m22s",
+        "similarity": 0.349,
+        "text": "和“东数西算"
+    },
+    {
+        "timestamp": "32m23s",
+        "similarity": 0.173,
+        "text": "真正地协同打通起来谢谢"
+    },
+    {
+        "timestamp": "32m25s",
+        "similarity": 0.658,
+        "text": "可以从几个方面来讨论"
+    },
+    {
+        "timestamp": "32m29s",
+        "similarity": 0.668,
+        "text": "她第一个提到"
+    },
+    {
+        "timestamp": "32m30s",
+        "similarity": 0.24,
+        "text": "华为这样的一个算力集群一"
+    },
+    {
+        "timestamp": "32m31s",
+        "similarity": 0.021,
+        "text": "华为这样的一个算力集群"
+    },
+    {
+        "timestamp": "32m32s",
+        "similarity": 0.129,
+        "text": "它在算力上已经跟英伟达GB200"
+    },
+    {
+        "timestamp": "32m33s",
+        "similarity": 0.217,
+        "text": "它在算力上已经跟英伟达gb200"
+    },
+    {
+        "timestamp": "32m34s",
+        "similarity": 0.237,
+        "text": "它在算力上已经跟英伟达GB200"
+    },
+    {
+        "timestamp": "32m36s",
+        "similarity": 0.123,
+        "text": "它在算力上已经跟英伟达gb200"
+    },
+    {
+        "timestamp": "32m38s",
+        "similarity": 0.748,
+        "text": "最顶级的芯片"
+    },
+    {
+        "timestamp": "32m40s",
+        "similarity": 0.088,
+        "text": "我很早一直说说"
+    },
+    {
+        "timestamp": "32m41s",
+        "similarity": 0.093,
+        "text": "在手机芯片上讲"
+    },
+    {
+        "timestamp": "32m44s",
+        "similarity": 0.116,
+        "text": "可能确实“卡脖子"
+    },
+    {
+        "timestamp": "32m46s",
+        "similarity": 0.178,
+        "text": "真“卡”它会“卡”死的"
+    },
+    {
+        "timestamp": "32m47s",
+        "similarity": 0.192,
+        "text": "但是在算力芯片上"
+    },
+    {
+        "timestamp": "32m48s",
+        "similarity": 0.187,
+        "text": "是“卡”不死的上"
+    },
+    {
+        "timestamp": "32m49s",
+        "similarity": 0.196,
+        "text": "原因在哪里#"
+    },
+    {
+        "timestamp": "32m50s",
+        "similarity": 0.181,
+        "text": "原因在哪里"
+    },
+    {
+        "timestamp": "32m51s",
+        "similarity": 0.207,
+        "text": "因为手机芯片"
+    },
+    {
+        "timestamp": "32m52s",
+        "similarity": 0.629,
+        "text": "你必须只有这一颗芯片"
+    },
+    {
+        "timestamp": "32m54s",
+        "similarity": 0.612,
+        "text": "因为它不能弄太多"
+    },
+    {
+        "timestamp": "32m56s",
+        "similarity": 0.68,
+        "text": "你这个体积是高度受限的"
+    },
+    {
+        "timestamp": "32m58s",
+        "similarity": 0.11,
+        "text": "你的（芯片）性能差"
+    },
+    {
+        "timestamp": "32m59s",
+        "similarity": 0.063,
+        "text": "手机的性能这就是中国"
+    },
+    {
+        "timestamp": "33m00s",
+        "similarity": 0.111,
+        "text": "它确实就会弱这就是"
+    },
+    {
+        "timestamp": "33m01s",
+        "similarity": 0.766,
+        "text": "但是在算力上"
+    },
+    {
+        "timestamp": "33m02s",
+        "similarity": 0.764,
+        "text": "是不一样的"
+    },
+    {
+        "timestamp": "33m03s",
+        "similarity": 0.746,
+        "text": "因为算力的芯片有个特点"
+    },
+    {
+        "timestamp": "33m06s",
+        "similarity": 0.204,
+        "text": "这叫可堆叠"
+    },
+    {
+        "timestamp": "33m07s",
+        "similarity": 0.655,
+        "text": "堆叠意思就是说"
+    },
+    {
+        "timestamp": "33m09s",
+        "similarity": 0.682,
+        "text": "我一个人干不过你"
+    },
+    {
+        "timestamp": "33m10s",
+        "similarity": 0.616,
+        "text": "我两个人"
+    },
+    {
+        "timestamp": "33m11s",
+        "similarity": 0.0,
+        "text": "我就算性能你差10倍"
+    },
+    {
+        "timestamp": "33m12s",
+        "similarity": 0.0,
+        "text": "我就算性能比你差10倍"
+    },
+    {
+        "timestamp": "33m13s",
+        "similarity": 0.101,
+        "text": "我12颗芯片"
+    },
+    {
+        "timestamp": "33m14s",
+        "similarity": 0.0,
+        "text": "[我12颗芯片"
+    },
+    {
+        "timestamp": "33m15s",
+        "similarity": 0.1,
+        "text": "来跟你一颗芯片来比"
+    },
+    {
+        "timestamp": "33m16s",
+        "similarity": 0.095,
+        "text": "我总是可以的讲"
+    },
+    {
+        "timestamp": "33m19s",
+        "similarity": 0.099,
+        "text": "它算力是可以叠加起来的讲"
+    },
+    {
+        "timestamp": "33m20s",
+        "similarity": 0.664,
+        "text": "但是叠加了"
+    },
+    {
+        "timestamp": "33m21s",
+        "similarity": 0.672,
+        "text": "可能也会有缺点"
+    },
+    {
+        "timestamp": "33m23s",
+        "similarity": 0.68,
+        "text": "它肯定就是说"
+    },
+    {
+        "timestamp": "33m24s",
+        "similarity": 0.675,
+        "text": "是耗电比较"
+    },
+    {
+        "timestamp": "33m25s",
+        "similarity": 0.188,
+        "text": "如果它要“卡脖子"
+    },
+    {
+        "timestamp": "33m27s",
+        "similarity": 0.163,
+        "text": "最顶尖的芯片不卖给我们情况下"
+    },
+    {
+        "timestamp": "33m31s",
+        "similarity": 0.168,
+        "text": "我宁可电力消耗多一点"
+    },
+    {
+        "timestamp": "33m33s",
+        "similarity": 0.652,
+        "text": "但是我总是能用是吧"
+    },
+    {
+        "timestamp": "33m34s",
+        "similarity": 0.652,
+        "text": "我不会被你“卡脖子”“卡”死"
+    },
+    {
+        "timestamp": "33m36s",
+        "similarity": 0.663,
+        "text": "这是一个问题所在"
+    },
+    {
+        "timestamp": "33m41s",
+        "similarity": 0.673,
+        "text": "所以说中国是从各个不同的角度"
+    },
+    {
+        "timestamp": "33m42s",
+        "similarity": 0.689,
+        "text": "来应对美国的制裁"
+    },
+    {
+        "timestamp": "33m44s",
+        "similarity": 0.079,
+        "text": "最直接的角度这就是中国"
+    },
+    {
+        "timestamp": "33m46s",
+        "similarity": 0.167,
+        "text": "当然我就是硬着正面来抗击"
+    },
+    {
+        "timestamp": "33m49s",
+        "similarity": 0.152,
+        "text": "我不断地来提升我芯片的性能"
+    },
+    {
+        "timestamp": "33m50s",
+        "similarity": 0.082,
+        "text": "缩短和你芯片的距离可讲"
+    },
+    {
+        "timestamp": "33m51s",
+        "similarity": 0.085,
+        "text": "缩短和你芯片的距离讲"
+    },
+    {
+        "timestamp": "33m52s",
+        "similarity": 0.12,
+        "text": "第二个是我目前没有这个的话"
+    },
+    {
+        "timestamp": "33m56s",
+        "similarity": 0.227,
+        "text": "我就从侧来攻击"
+    },
+    {
+        "timestamp": "33m57s",
+        "similarity": 0.764,
+        "text": "多个芯片堆叠"
+    },
+    {
+        "timestamp": "33m59s",
+        "similarity": 0.689,
+        "text": "第三个我可以从算法"
+    },
+    {
+        "timestamp": "34m01s",
+        "similarity": 0.7,
+        "text": "从它的软件架构的这种角度"
+    },
+    {
+        "timestamp": "34m04s",
+        "similarity": 0.662,
+        "text": "也来抵抗"
+    },
+    {
+        "timestamp": "34m06s",
+        "similarity": 0.191,
+        "text": "这是可以从不同角度"
+    },
+    {
+        "timestamp": "34m07s",
+        "similarity": 0.191,
+        "text": "来进行应对的"
+    },
+    {
+        "timestamp": "34m09s",
+        "similarity": 0.131,
+        "text": "提到的第二个很大的问题y"
+    },
+    {
+        "timestamp": "34m10s",
+        "similarity": 0.128,
+        "text": "提到的第二个很大的问题"
+    },
+    {
+        "timestamp": "34m12s",
+        "similarity": 0.132,
+        "text": "对于新能源的这个方面"
+    },
+    {
+        "timestamp": "34m13s",
+        "similarity": 0.062,
+        "text": "事实上我们国家讲"
+    },
+    {
+        "timestamp": "34m15s",
+        "similarity": 0.088,
+        "text": "现在已经在这个上面做了很多工作讲"
+    },
+    {
+        "timestamp": "34m18s",
+        "similarity": 0.668,
+        "text": "这不仅仅是从人工智能"
+    },
+    {
+        "timestamp": "34m20s",
+        "similarity": 0.671,
+        "text": "也包括在过去"
+    },
+    {
+        "timestamp": "34m21s",
+        "similarity": 0.639,
+        "text": "这叫IDC互联网数据中心"
+    },
+    {
+        "timestamp": "34m23s",
+        "similarity": 0.192,
+        "text": "在过去不光是说“东数西算"
+    },
+    {
+        "timestamp": "34m25s",
+        "similarity": 0.186,
+        "text": "这个是在西部"
+    },
+    {
+        "timestamp": "34m28s",
+        "similarity": 0.119,
+        "text": "我们以前是把很多这些高耗能的"
+    },
+    {
+        "timestamp": "34m30s",
+        "similarity": 0.11,
+        "text": "这个数据中心和算力的中心"
+    },
+    {
+        "timestamp": "34m32s",
+        "similarity": 0.663,
+        "text": "迁移到像贵州"
+    },
+    {
+        "timestamp": "34m34s",
+        "similarity": 0.665,
+        "text": "这些水电比较丰富的地方"
+    },
+    {
+        "timestamp": "34m35s",
+        "similarity": 0.68,
+        "text": "现在在新疆的天山以北的很多地区"
+    },
+    {
+        "timestamp": "34m39s",
+        "similarity": 0.147,
+        "text": "也在大量地建数据中"
+    },
+    {
+        "timestamp": "34m41s",
+        "similarity": 0.097,
+        "text": "就是说新能]"
+    },
+    {
+        "timestamp": "34m42s",
+        "similarity": 0.669,
+        "text": "就是说新能源"
+    },
+    {
+        "timestamp": "34m44s",
+        "similarity": 0.674,
+        "text": "尽可能让它本地消纳"
+    },
+    {
+        "timestamp": "34m45s",
+        "similarity": 0.21,
+        "text": "避免大规模地输送"
+    },
+    {
+        "timestamp": "34m46s",
+        "similarity": 0.229,
+        "text": "也避免储存"
+    },
+    {
+        "timestamp": "34m48s",
+        "similarity": 0.208,
+        "text": "我就是让你发出来"
+    },
+    {
+        "timestamp": "34m49s",
+        "similarity": 0.226,
+        "text": "我就把它用掉"
+    },
+    {
+        "timestamp": "34m51s",
+        "similarity": 0.098,
+        "text": "这是一个解决的主要的方法讲"
+    },
+    {
+        "timestamp": "34m54s",
+        "similarity": 0.126,
+        "text": "因为新能源的太阳能和风能讲"
+    },
+    {
+        "timestamp": "34m56s",
+        "similarity": 0.671,
+        "text": "因为新能源的太阳能和风能"
+    },
+    {
+        "timestamp": "34m58s",
+        "similarity": 0.578,
+        "text": "因为它的不稳定的解决案"
+    },
+    {
+        "timestamp": "34m59s",
+        "similarity": 0.575,
+        "text": "因为它的不稳定的解决方案"
+    },
+    {
+        "timestamp": "35m01s",
+        "similarity": 0.079,
+        "text": "是有很多种技术这就是中国"
+    },
+    {
+        "timestamp": "35m02s",
+        "similarity": 0.128,
+        "text": "但是也不是说单一的我术"
+    },
+    {
+        "timestamp": "35m03s",
+        "similarity": 0.148,
+        "text": "但是也不是说单一的技术"
+    },
+    {
+        "timestamp": "35m04s",
+        "similarity": 0.065,
+        "text": "但是也不是说单一的我术"
+    },
+    {
+        "timestamp": "35m05s",
+        "similarity": 0.183,
+        "text": "就可以做到的"
+    },
+    {
+        "timestamp": "35m09s",
+        "similarity": 0.221,
+        "text": "这是要综合很多的方案来解决"
+    },
+    {
+        "timestamp": "35m10s",
+        "similarity": 0.165,
+        "text": "过去有抽水蓄能"
+    },
+    {
+        "timestamp": "35m12s",
+        "similarity": 0.754,
+        "text": "有化学各种电池技术的储能"
+    },
+    {
+        "timestamp": "35m16s",
+        "similarity": 0.743,
+        "text": "还有各个不同的这种储能技术"
+    },
+    {
+        "timestamp": "35m19s",
+        "similarity": 0.662,
+        "text": "新增的很多火电"
+    },
+    {
+        "timestamp": "35m20s",
+        "similarity": 0.689,
+        "text": "其实就是用于调峰的"
+    },
+    {
+        "timestamp": "35m21s",
+        "similarity": 0.085,
+        "text": "就中讲"
+    },
+    {
+        "timestamp": "35m23s",
+        "similarity": 0.102,
+        "text": "以后再发展核电来进行调峰讲"
+    },
+    {
+        "timestamp": "35m24s",
+        "similarity": 0.197,
+        "text": "这个无论学术界还是产业界"
+    },
+    {
+        "timestamp": "35m27s",
+        "similarity": 0.156,
+        "text": "目前普遍认为"
+    },
+    {
+        "timestamp": "35m28s",
+        "similarity": 0.196,
+        "text": "是要综合很多方"
+    },
+    {
+        "timestamp": "35m29s",
+        "similarity": 0.181,
+        "text": "是要综合很多方案"
+    },
+    {
+        "timestamp": "35m30s",
+        "similarity": 0.641,
+        "text": "一起来解决这个问题"
+    },
+    {
+        "timestamp": "35m31s",
+        "similarity": 0.657,
+        "text": "还有一些是把多余的电"
+    },
+    {
+        "timestamp": "35m34s",
+        "similarity": 0.201,
+        "text": "把它电解氢"
+    },
+    {
+        "timestamp": "35m35s",
+        "similarity": 0.334,
+        "text": "转成甲醇绿醇的"
+    },
+    {
+        "timestamp": "35m37s",
+        "similarity": 0.338,
+        "text": "这个方案特别多"
+    },
+    {
+        "timestamp": "35m39s",
+        "similarity": 0.134,
+        "text": "我们国家在这个领域"
+    },
+    {
+        "timestamp": "35m41s",
+        "similarity": 0.111,
+        "text": "可以说是各种各样的路径"
+    },
+    {
+        "timestamp": "35m42s",
+        "similarity": 0.139,
+        "text": "都有人在做这就是中国"
+    },
+    {
+        "timestamp": "35m43s",
+        "similarity": 0.559,
+        "text": "是这样的一个综合结果"
+    },
+    {
+        "timestamp": "35m44s",
+        "similarity": 0.658,
+        "text": "这也是咱们的一种特色"
+    },
+    {
+        "timestamp": "35m46s",
+        "similarity": 0.251,
+        "text": "各种途径都有人做"
+    },
+    {
+        "timestamp": "35m47s",
+        "similarity": 0.044,
+        "text": "这就讲"
+    },
+    {
+        "timestamp": "35m48s",
+        "similarity": 0.096,
+        "text": "刚才这位同学提的问题"
+    },
+    {
+        "timestamp": "35m49s",
+        "similarity": 0.044,
+        "text": "刚才这位同学提的问题讲"
+    },
+    {
+        "timestamp": "35m50s",
+        "similarity": 0.075,
+        "text": "她也提出一个命题讲"
+    },
+    {
+        "timestamp": "35m51s",
+        "similarity": 0.656,
+        "text": "我们一直有句俗话说"
+    },
+    {
+        "timestamp": "35m52s",
+        "similarity": 0.631,
+        "text": "算力的终点是能源是不是上"
+    },
+    {
+        "timestamp": "35m53s",
+        "similarity": 0.563,
+        "text": "算力的终点是能源是不是"
+    },
+    {
+        "timestamp": "35m55s",
+        "similarity": 0.156,
+        "text": "您刚说在正面迎敌"
+    },
+    {
+        "timestamp": "35m56s",
+        "similarity": 0.179,
+        "text": "我们暂时还没有完全领先的情况下"
+    },
+    {
+        "timestamp": "35m59s",
+        "similarity": 0.13,
+        "text": "我们其实在侧攻的时候"
+    },
+    {
+        "timestamp": "36m00s",
+        "similarity": 0.077,
+        "text": "我们其实在侧攻的时候讲"
+    },
+    {
+        "timestamp": "36m01s",
+        "similarity": 0.054,
+        "text": "就可以用上能源的优势讲"
+    },
+    {
+        "timestamp": "36m03s",
+        "similarity": 0.072,
+        "text": "今年特别巧讲"
+    },
+    {
+        "timestamp": "36m05s",
+        "similarity": 0.069,
+        "text": "我们做过很多能源的讨论的话题讲"
+    },
+    {
+        "timestamp": "36m06s",
+        "similarity": 0.669,
+        "text": "从油谈到风能更"
+    },
+    {
+        "timestamp": "36m07s",
+        "similarity": 0.635,
+        "text": "从油谈到风能出"
+    },
+    {
+        "timestamp": "36m08s",
+        "similarity": 0.632,
+        "text": "谈到光能等等盟"
+    },
+    {
+        "timestamp": "36m09s",
+        "similarity": 0.628,
+        "text": "包括还有核能馆"
+    },
+    {
+        "timestamp": "36m12s",
+        "similarity": 0.605,
+        "text": "就看到了中国在能源领域的"
+    },
+    {
+        "timestamp": "36m14s",
+        "similarity": 0.282,
+        "text": "非常多维度的立体化的布局"
+    },
+    {
+        "timestamp": "36m16s",
+        "similarity": 0.724,
+        "text": "确实也为我们某种程度"
+    },
+    {
+        "timestamp": "36m17s",
+        "similarity": 0.715,
+        "text": "文"
+    },
+    {
+        "timestamp": "36m18s",
+        "similarity": 0.729,
+        "text": "我们从侧翼来进行算力的“突围"
+    },
+    {
+        "timestamp": "36m20s",
+        "similarity": 0.709,
+        "text": "文"
+    },
+    {
+        "timestamp": "36m21s",
+        "similarity": 0.06,
+        "text": "提供了非常有利的条件讲"
+    },
+    {
+        "timestamp": "36m22s",
+        "similarity": 0.089,
+        "text": "如果我们没有雄厚的能源基础的话讲"
+    },
+    {
+        "timestamp": "36m26s",
+        "similarity": 0.114,
+        "text": "就算要堆叠算力这是中"
+    },
+    {
+        "timestamp": "36m27s",
+        "similarity": 0.075,
+        "text": "我们也是做不到的这是"
+    },
+    {
+        "timestamp": "36m28s",
+        "similarity": 0.637,
+        "text": "我们也是做不到的"
+    },
+    {
+        "timestamp": "36m29s",
+        "similarity": 0.678,
+        "text": "所以这个就回到我开始讲的"
+    },
+    {
+        "timestamp": "36m30s",
+        "similarity": 0.656,
+        "text": "所以这个就回到我一开始讲的"
+    },
+    {
+        "timestamp": "36m31s",
+        "similarity": 0.646,
+        "text": "中国的整个态"
+    },
+    {
+        "timestamp": "36m32s",
+        "similarity": 0.618,
+        "text": "我们说的芯领域AI领域"
+    },
+    {
+        "timestamp": "36m33s",
+        "similarity": 0.124,
+        "text": "我们说的芯片领域al领域"
+    },
+    {
+        "timestamp": "36m34s",
+        "similarity": 0.261,
+        "text": "发展的生态"
+    },
+    {
+        "timestamp": "36m35s",
+        "similarity": 0.181,
+        "text": "不光是它自己的领域里头的事"
+    },
+    {
+        "timestamp": "36m38s",
+        "similarity": 0.108,
+        "text": "其实也是全社会的经济发展讲"
+    },
+    {
+        "timestamp": "36m40s",
+        "similarity": 0.659,
+        "text": "全产业链的一个生态供给的事"
+    },
+    {
+        "timestamp": "36m42s",
+        "similarity": 0.657,
+        "text": "如果没有电力配国"
+    },
+    {
+        "timestamp": "36m43s",
+        "similarity": 0.671,
+        "text": "你算力怎么办"
+    },
+    {
+        "timestamp": "36m44s",
+        "similarity": 0.78,
+        "text": "黄仁勋谈中美AI竞争时候"
+    },
+    {
+        "timestamp": "36m47s",
+        "similarity": 0.72,
+        "text": "他最担心就是电力竞争"
+    },
+    {
+        "timestamp": "36m50s",
+        "similarity": 0.152,
+        "text": "因为到最后电力不够"
+    },
+    {
+        "timestamp": "36m51s",
+        "similarity": 0.21,
+        "text": "对没法竞争"
+    },
+    {
+        "timestamp": "36m54s",
+        "similarity": 0.108,
+        "text": "现在美国遇到的问题是变压器"
+    },
+    {
+        "timestamp": "36m56s",
+        "similarity": 0.639,
+        "text": "因为它美国的电"
+    },
+    {
+        "timestamp": "36m59s",
+        "similarity": 0.668,
+        "text": "存在的问题是很多（设备）老化"
+    },
+    {
+        "timestamp": "37m00s",
+        "similarity": 0.629,
+        "text": "所以有很多的算的集群"
+    },
+    {
+        "timestamp": "37m01s",
+        "similarity": 0.694,
+        "text": "所以有很多的算力的集群"
+    },
+    {
+        "timestamp": "37m02s",
+        "similarity": 0.698,
+        "text": "它是要自己建发电厂"
+    },
+    {
+        "timestamp": "37m05s",
+        "similarity": 0.175,
+        "text": "但是自建发电厂"
+    },
+    {
+        "timestamp": "37m07s",
+        "similarity": 0.209,
+        "text": "就会遇到各种发电设施问题"
+    },
+    {
+        "timestamp": "37m09s",
+        "similarity": 0.127,
+        "text": "前一段时间就是变压器产能不足"
+    },
+    {
+        "timestamp": "37m11s",
+        "similarity": 0.633,
+        "text": "中国的变压器产能爆单"
+    },
+    {
+        "timestamp": "37m12s",
+        "similarity": 0.654,
+        "text": "中国的变压器厂产能爆单"
+    },
+    {
+        "timestamp": "37m15s",
+        "similarity": 0.081,
+        "text": "可能要几年时间这就是中国"
+    },
+    {
+        "timestamp": "37m16s",
+        "similarity": 0.005,
+        "text": "才能完成供货这就中国"
+    },
+    {
+        "timestamp": "37m17s",
+        "similarity": 0.118,
+        "text": "才能完成供货这就是中国"
+    },
+    {
+        "timestamp": "37m18s",
+        "similarity": 0.196,
+        "text": "所以这个只有中国"
+    },
+    {
+        "timestamp": "37m21s",
+        "similarity": 0.683,
+        "text": "可以说是一个全产业链"
+    },
+    {
+        "timestamp": "37m22s",
+        "similarity": 0.662,
+        "text": "能够解决所有问题量"
+    },
+    {
+        "timestamp": "37m25s",
+        "similarity": 0.787,
+        "text": "c"
+    },
+    {
+        "timestamp": "37m32s",
+        "similarity": 0.555,
+        "text": "c"
+    },
+    {
+        "timestamp": "37m36s",
+        "similarity": 0.059,
+        "text": "co"
+    },
+    {
+        "timestamp": "37m44s",
+        "similarity": 0.074,
+        "text": "今天做这个话题讲"
+    },
+    {
+        "timestamp": "37m45s",
+        "similarity": 0.058,
+        "text": "其实我内心是比较感慨的讲"
+    },
+    {
+        "timestamp": "37m46s",
+        "similarity": 0.063,
+        "text": "这就中讲"
+    },
+    {
+        "timestamp": "37m47s",
+        "similarity": 0.508,
+        "text": "我们节目2019年开播"
+    },
+    {
+        "timestamp": "37m50s",
+        "similarity": 0.277,
+        "text": "正值孟晚舟女士被非法羁押"
+    },
+    {
+        "timestamp": "37m51s",
+        "similarity": 0.323,
+        "text": "一路走过来"
+    },
+    {
+        "timestamp": "37m54s",
+        "similarity": 0.675,
+        "text": "我们看到美国包括它的盟友"
+    },
+    {
+        "timestamp": "37m56s",
+        "similarity": 0.673,
+        "text": "可能对中国的科技企业"
+    },
+    {
+        "timestamp": "37m57s",
+        "similarity": 0.651,
+        "text": "进行遏制打压"
+    },
+    {
+        "timestamp": "37m58s",
+        "similarity": 0.072,
+        "text": "但我们的科技企业从业人员讲"
+    },
+    {
+        "timestamp": "38m00s",
+        "similarity": 0.079,
+        "text": "就是咬着牙一路走过来讲"
+    },
+    {
+        "timestamp": "38m03s",
+        "similarity": 0.714,
+        "text": "最近我们不断地听到有“突围”的消息"
+    },
+    {
+        "timestamp": "38m05s",
+        "similarity": 0.644,
+        "text": "有正面迎敌还胜利的消息传来"
+    },
+    {
+        "timestamp": "38m07s",
+        "similarity": 0.73,
+        "text": "所以我在想也是借这个节目"
+    },
+    {
+        "timestamp": "38m10s",
+        "similarity": 0.737,
+        "text": "向我们所有的科技企业"
+    },
+    {
+        "timestamp": "38m11s",
+        "similarity": 0.498,
+        "text": "这个领域的从业人员"
+    },
+    {
+        "timestamp": "38m12s",
+        "similarity": 0.43,
+        "text": "第一是要致敬"
+    },
+    {
+        "timestamp": "38m13s",
+        "similarity": 0.419,
+        "text": "第一是要致敬一"
+    },
+    {
+        "timestamp": "38m14s",
+        "similarity": 0.067,
+        "text": "第二我们后续要做的事情还有很多讲"
+    },
+    {
+        "timestamp": "38m17s",
+        "similarity": 0.059,
+        "text": "刚刚我们反复强调的一个词讲"
+    },
+    {
+        "timestamp": "38m18s",
+        "similarity": 0.064,
+        "text": "一个叫生态讲"
+    },
+    {
+        "timestamp": "38m19s",
+        "similarity": 0.102,
+        "text": "我们要把生态建得更好讲"
+    },
+    {
+        "timestamp": "38m22s",
+        "similarity": 0.654,
+        "text": "还有一个词叫学习"
+    },
+    {
+        "timestamp": "38m24s",
+        "similarity": 0.677,
+        "text": "因为我们还要学习做更多的事"
+    },
+    {
+        "timestamp": "38m25s",
+        "similarity": 0.137,
+        "text": "这将是放在我们中国所有的科创企业"
+    },
+    {
+        "timestamp": "38m26s",
+        "similarity": 0.115,
+        "text": "这将是放在我们中国所有的创企业"
+    },
+    {
+        "timestamp": "38m28s",
+        "similarity": 0.733,
+        "text": "科技企业人员面前的"
+    },
+    {
+        "timestamp": "38m29s",
+        "similarity": 0.748,
+        "text": "新的任务"
+    },
+    {
+        "timestamp": "38m30s",
+        "similarity": 0.642,
+        "text": "再次感谢两位嘉宾"
+    },
+    {
+        "timestamp": "38m32s",
+        "similarity": 0.649,
+        "text": "谢谢我们现场的观众朋友"
+    },
+    {
+        "timestamp": "38m33s",
+        "similarity": 0.622,
+        "text": "谢谢大家再见"
+    },
+    {
+        "timestamp": "38m35s",
+        "similarity": 0.579,
+        "text": "更多节目文章和视频内容"
+    },
+    {
+        "timestamp": "38m37s",
+        "similarity": 0.093,
+        "text": "请下载并登录看看新闻APP讲"
+    },
+    {
+        "timestamp": "38m40s",
+        "similarity": 0.263,
+        "text": "搜索《这就是中国"
+    },
+    {
+        "timestamp": "38m42s",
+        "similarity": 0.769,
+        "text": "或者关注看看新闻抖音号"
+    },
+    {
+        "timestamp": "38m44s",
+        "similarity": 0.615,
+        "text": "微信视频号和公众号"
+    },
+    {
+        "timestamp": "38m45s",
+        "similarity": 0.595,
+        "text": "让我们在这里读懂中国也读懂世界"
+    }
+]

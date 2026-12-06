@@ -1,3 +1,6 @@
+import ctypes
+import glob
+import site
 import cv2
 import numpy as np
 import os
@@ -7,10 +10,30 @@ from PIL import Image
 import traceback
 from params import FACE_IMAGES_FOLDER, FEATURES_FILE, USE_GPU_FACE
 
+
+def _preload_nvidia_libs():
+    for sp in site.getsitepackages():
+        nvidia_dir = os.path.join(sp, "nvidia")
+        if not os.path.isdir(nvidia_dir):
+            continue
+        for sub in ("cuda_runtime", "cuda_nvrtc", "cublas", "cufft", "curand", "cudnn"):
+            lib_dir = os.path.join(nvidia_dir, sub, "lib")
+            if not os.path.isdir(lib_dir):
+                continue
+            for so in sorted(glob.glob(os.path.join(lib_dir, "*.so.*"))):
+                try:
+                    ctypes.CDLL(so, mode=ctypes.RTLD_GLOBAL)
+                except OSError:
+                    pass
+
 class FeatureGenerator:
     def __init__(self):
         # 加载insightface模型，指定具体模型
-        self.model = FaceAnalysis(name='buffalo_l')
+        providers = ['CPUExecutionProvider']
+        if USE_GPU_FACE:
+            _preload_nvidia_libs()
+            providers.insert(0, 'CUDAExecutionProvider')
+        self.model = FaceAnalysis(name='buffalo_l', providers=providers)
         self.model.prepare(ctx_id=0 if USE_GPU_FACE else -1, det_size=(640, 640), det_thresh=0.5)
 
     def extract_face_encoding(self, image):

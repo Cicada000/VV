@@ -1,3 +1,6 @@
+import ctypes
+import glob
+import site
 import cv2
 import numpy as np
 import os
@@ -7,6 +10,23 @@ from insightface.app import FaceAnalysis
 from numpy.typing import NDArray
 from PIL import Image
 from params import USE_GPU_FACE
+
+
+def _preload_nvidia_libs() -> None:
+    """预加载虚拟环境中的 CUDA/cuDNN 动态库，确保 ONNXRuntime CUDAExecutionProvider 可用"""
+    for sp in site.getsitepackages():
+        nvidia_dir = os.path.join(sp, "nvidia")
+        if not os.path.isdir(nvidia_dir):
+            continue
+        for sub in ("cuda_runtime", "cuda_nvrtc", "cublas", "cufft", "curand", "cudnn"):
+            lib_dir = os.path.join(nvidia_dir, sub, "lib")
+            if not os.path.isdir(lib_dir):
+                continue
+            for so in sorted(glob.glob(os.path.join(lib_dir, "*.so.*"))):
+                try:
+                    ctypes.CDLL(so, mode=ctypes.RTLD_GLOBAL)
+                except OSError:
+                    pass
 
 
 def cosine_similarity(A: NDArray, B: NDArray) -> NDArray:
@@ -33,26 +53,17 @@ class FaceRecognizer:
     def __init__(self, features_file: str) -> None:
         providers = ['CPUExecutionProvider']
         if USE_GPU_FACE:
+            _preload_nvidia_libs()
             providers.insert(0, 'CUDAExecutionProvider')
-            
+
         self.app = FaceAnalysis(
             name='buffalo_l',
             providers=providers
         )
-        self.app.prepare(ctx_id=0, det_size=(640, 640))
-    
+        self.app.prepare(ctx_id=0 if USE_GPU_FACE else -1, det_size=(640, 640))
+
         self.stored_features = np.load(features_file)
         self.known_face_encodings = self.stored_features['encodings']
-        
-        if USE_GPU_FACE:
-            import torch
-            self.known_face_encodings = torch.tensor(
-                self.known_face_encodings, 
-                device='cuda'
-            ).float()
-            self.use_cuda = True
-        else:
-            self.use_cuda = False
 
 
     def load_features(self, features_file: str) -> None:
@@ -81,26 +92,11 @@ class FaceRecognizer:
         if not face_encodings or len(self.known_face_encodings) == 0:
             return None
 
-        if self.use_cuda:
-            import torch
-            face_encodings_tensor = torch.tensor(
-                np.vstack(face_encodings), 
-                device='cuda'
-            ).float()
-
-            similarities = torch.nn.functional.cosine_similarity(
-                self.known_face_encodings.unsqueeze(1),
-                face_encodings_tensor.unsqueeze(0),
-                dim=2
-            )
-            return float(similarities.max().cpu().item())
-        else:
-
-            similarities = cosine_similarity(
-                self.known_face_encodings,
-                np.vstack(face_encodings)
-            )
-            return float(np.max(similarities))
+        similarities = cosine_similarity(
+            self.known_face_encodings,
+            np.vstack(face_encodings)
+        )
+        return float(np.max(similarities))
 
     def process_video(self, video_path: str, fps: int = 1, save_frames_folder: str = "output_frames", start_time: Optional[int] = None) -> None:
         if not os.path.exists(video_path):

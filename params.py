@@ -6,9 +6,10 @@ SUBTITLE_OUTPUT = "subtitle"  # 字幕输出文件夹
 FACE_IMAGES_FOLDER = "target"  # VV人脸图片文件夹
 
 # GPU配置
-USE_GPU_FACE = False  # 是否在人脸识别中使用GPU
-USE_GPU_OCR = False   # 是否在OCR中使用GPU
+USE_GPU_FACE = True   # 是否在人脸识别中使用GPU
+USE_GPU_OCR = True    # 是否在OCR中使用GPU
 GPU_MEMORY_OCR = 500  # OCR的GPU内存限制(MB)
 
-# OCR模型配置
-OCR_MODEL_DIR = "ch_PP-OCRv4_rec_infer"  # OCR模型目录
+# OCR模型配置 (PaddleOCR 3.x)
+OCR_MODEL_NAME = "PP-OCRv5_server_rec"  # 可选: PP-OCRv5_server_rec / PP-OCRv5_mobile_rec
+OCR_MODEL_DIR = None  # 设为本地模型路径可覆盖自动下载

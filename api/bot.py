@@ -15,7 +15,7 @@ from typing import Optional, Tuple
 
 
 class PreviewExtractor:
-    def __init__(self, base_url: str = "https://vv.noxylva.org"):
+    def __init__(self, base_url: str = "https://vv-frames.cicada000.work"):
         self.base_url = base_url
         self.session = requests.Session()
         self.timeout = 5

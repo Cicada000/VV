@@ -448,9 +448,9 @@ const CONFIG = {
   ],
   apiBaseUrl: "https://vvapi.cicada000.work",
   semanticApiUrl: "https://vvapi.cicada000.work",
-  imageBaseUrl: "https://vv.noxylva.org",
+  imageBaseUrl: "https://vv-frames.cicada000.work",
   watermarkPath: "watermark.png",
-  indexPreloadCount: 26
+  indexPreloadCount: 33
 };
 class UIController {
   static updateSearchFormPosition(isSearching) {

@@ -1,4 +1,5 @@
 import os
+import shutil
 import struct
 from pathlib import Path
 import json
@@ -97,9 +98,9 @@ def combine_files(input_folders, output_file, index_file, grid_size=(60, 60)):
                     for idx, webp_file in enumerate(webp_files[:total_files])
                 ]
                 futures = []
-                for args in process_args:
+                for args, webp_file in zip(process_args, webp_files[:total_files]):
                     future = executor.submit(process_file, args)
-                    futures.append((future, webp_files[process_args.index(args)]))
+                    futures.append((future, webp_file))
                 for future, webp_file in tqdm(futures, desc=f"处理文件夹 {folder}"):
                     content, file_size, row, col = future.result()
 
@@ -115,31 +116,26 @@ def combine_files(input_folders, output_file, index_file, grid_size=(60, 60)):
     create_binary_index(mapping, index_file)
 
 
-def process_folder_groups():
-    frames_dir = "../frames"
+def process_folder_groups(frames_dir="../frames", output_dir="../webp", cleanup=True):
+    os.makedirs(output_dir, exist_ok=True)
     folders = sorted([int(f) for f in os.listdir(frames_dir)
                       if os.path.isdir(os.path.join(frames_dir, f)) and f.isdigit()])
 
-    current_group = []
-    current_group_start = 1
-
+    groups = {}
     for folder in folders:
-        if folder < current_group_start + 10 and folder >= current_group_start:
-            current_group.append(folder)
-        else:
-            if current_group:
-                group_index = (current_group_start - 1) // 10
-                output_file = f"combined_{group_index}.bin"
-                index_file = f"index_{group_index}.bin"
-                combine_files(current_group, output_file, index_file)
+        group_index = (folder - 1) // 10
+        groups.setdefault(group_index, []).append(folder)
 
-            current_group = [folder]
-            current_group_start = (folder - 1) // 10 * 10 + 1
-    if current_group:
-        group_index = (current_group_start - 1) // 10
-        output_file = f"{group_index}.webp"
-        index_file = f"{group_index}.index"
+    for group_index in sorted(groups):
+        current_group = groups[group_index]
+        output_file = os.path.join(output_dir, f"{group_index}.webp")
+        index_file = os.path.join(output_dir, f"{group_index}.index")
         combine_files(current_group, output_file, index_file)
+        if cleanup:
+            for folder in current_group:
+                folder_path = os.path.join(frames_dir, str(folder))
+                if os.path.isdir(folder_path):
+                    shutil.rmtree(folder_path)
 
 
 def extract_frame(combined_file, index_file, folder_id, frame_num):
@@ -156,16 +152,3 @@ def extract_frame(combined_file, index_file, folder_id, frame_num):
 
 if __name__ == "__main__":
     process_folder_groups()
-
-    folder_id = 273
-    frame_num = 10
-    group_index = (folder_id - 1) // 10
-
-    combined_file = f"{group_index}.webp"
-    index_file = f"{group_index}.index"
-    frame_data = extract_frame(combined_file, index_file, folder_id, frame_num)
-    if frame_data:
-        output_path = f"frame_{folder_id}_{frame_num}.webp"
-        with open(output_path, 'wb') as f:
-            f.write(frame_data)
-        print(f"{output_path}")

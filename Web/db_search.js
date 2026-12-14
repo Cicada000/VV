@@ -1,93 +1,77 @@
 'use strict'; class SubtitleDatabase {
-    constructor() { this.db = null; this.isLoading = false; this.isLoaded = false; this.loadPromise = null; this.progressCallback = null; this.version = "1.0.2" } async clearCache() { try { await dbStorage.removeItem("databases", "subtitleDB"); await dbStorage.removeItem("mappings", "mapping"); await dbStorage.setItem("databases", "version", this.version); this.db = null; this.isLoaded = false; this.isLoading = false; this.loadPromise = null; return true } catch (error) { throw error; } } getDebugInfo() {
+    constructor() { this.db = null; this.isLoading = false; this.isLoaded = false; this.loadPromise = null; this.progressCallback = null; this.version = null } async clearCache() { try { await dbStorage.removeItem("databases", "subtitleDB"); await dbStorage.removeItem("databases", "version"); await dbStorage.removeItem("mappings", "mapping"); this.db = null; this.isLoaded = false; this.isLoading = false; this.loadPromise = null; return true } catch (error) { throw error; } } getDebugInfo() {
         return {
             version: this.version, isLoaded: this.isLoaded, isLoading: this.isLoading,
-            recordCount: this.db ? this.db.length : 0, memoryUsage: this.db ? JSON.stringify(this.db).length : 0, cacheStatus: this.isLoaded ? "\u5df2\u52a0\u8f7d" : this.isLoading ? "\u52a0\u8f7d\u4e2d" : "\u672a\u52a0\u8f7d"
+            recordCount: this.db ? this.db.length : 0, memoryUsage: this.db ? JSON.stringify(this.db).length : 0, cacheStatus: this.isLoaded ? "已加载" : this.isLoading ? "加载中" : "未加载"
         }
-    } printDebugInfo() { const info = this.getDebugInfo() } async checkVersion() {
-        try {
-            const storedVersion = await dbStorage.getItem("databases", "version"); if (!storedVersion) { await dbStorage.setItem("databases", "version", this.version); return false } if (storedVersion !== this.version) {
-                await this.clearCache(); await dbStorage.setItem("databases",
-                    "version", this.version); return true
-            } return false
-        } catch (error) { return false }
-    } async load(progressCallback = null) {
+    } printDebugInfo() { const info = this.getDebugInfo() } async load(progressCallback = null) {
         if (this.isLoaded && this.db && this.db.length > 0) return true;
         if (this.isLoading) return this.loadPromise;
         this.isLoading = true;
         this.progressCallback = progressCallback;
-        await this.checkVersion();
-        
+        this.loadPromise = this.loadLatestDatabase();
+        return this.loadPromise;
+    } async loadLatestDatabase() {
         try {
             const cachedDB = await dbStorage.getItem("databases", "subtitleDB");
-            if (cachedDB) {
-                if (Array.isArray(cachedDB) && cachedDB.length > 0) {
-                    this.db = cachedDB;
-                    this.isLoaded = true;
-                    this.isLoading = false;
-                    return true;
-                }
+            const cachedVersion = await dbStorage.getItem("databases", "version");
+            const manifestUrl = `https://vvdb.cicada000.work/subtitle_db_manifest.json?check=${Date.now()}`;
+            const manifestResponse = await fetch(manifestUrl, {
+                cache: "no-store",
+                referrerPolicy: "no-referrer",
+                mode: "cors",
+                credentials: "omit"
+            });
+            if (!manifestResponse.ok) throw new Error(`Database manifest request failed: ${manifestResponse.status}`);
+
+            const manifest = await manifestResponse.json();
+            if (!manifest.version || !/^subtitle_db\.[a-f0-9]+\.gz$/.test(manifest.database)) {
+                throw new Error("Database manifest has an invalid format");
             }
-        } catch (e) { }
-        
-        this.loadPromise = new Promise(async (resolve, reject) => {
-            try {
-                const checkResponse = await fetch("https://vvdb.cicada000.work/subtitle_db", {
-                    method: "HEAD",
-                    referrerPolicy: 'no-referrer',
-                    mode: 'cors',
-                    credentials: 'omit'
-                });
-                
-                if (!checkResponse.ok) throw new Error(`Database file not found: ${checkResponse.status}`);
-                
-                const response = await fetch("https://vvdb.cicada000.work/subtitle_db", {
-                    referrerPolicy: 'no-referrer',
-                    mode: 'cors',
-                    credentials: 'omit'
-                });
-                
-                if (!response.ok) throw new Error(`Failed to load database: ${response.status}`);
-                
-                const contentLength = response.headers.get("Content-Length");
-                const reader = response.body.getReader();
-                let receivedLength = 0;
-                const chunks = [];
-                
-                while (true) {
-                    const { done, value } = await reader.read();
-                    if (done) break;
-                    chunks.push(value);
-                    receivedLength += value.length;
-                }
-                
-                const chunksAll = new Uint8Array(receivedLength);
-                let position = 0;
-                for (const chunk of chunks) {
-                    chunksAll.set(chunk, position);
-                    position += chunk.length
-                }
-                const ds =
-                    new DecompressionStream("gzip");
-                const decompressedStream = (new Response(chunksAll)).body.pipeThrough(ds);
-                const decompressedData = await (new Response(decompressedStream)).text();
-                const parsedData = JSON.parse(decompressedData);
-                if (!parsedData || !Array.isArray(parsedData) || parsedData.length === 0) throw new Error("Invalid or empty database format");
-                this.db = parsedData;
+
+            this.version = manifest.version;
+            if (cachedDB && Array.isArray(cachedDB) && cachedDB.length > 0 && cachedVersion === manifest.version) {
+                this.db = cachedDB;
                 this.isLoaded = true;
                 this.isLoading = false;
-                try { await dbStorage.setItem("databases", "subtitleDB", this.db) } catch (e) { }
-                if (window.subtitleDB !==
-                    this) window.subtitleDB = this;
-                resolve(true)
-            } catch (error) {
-                this.isLoading = false;
-                this.isLoaded = false;
-                this.db = null;
-                reject(error)
+                return true;
             }
-        });
-        return this.loadPromise
+
+            const databaseUrl = `https://vvdb.cicada000.work/${encodeURIComponent(manifest.database)}`;
+            const response = await fetch(databaseUrl, {
+                referrerPolicy: "no-referrer",
+                mode: "cors",
+                credentials: "omit"
+            });
+            if (!response.ok) throw new Error(`Database download failed: ${response.status}`);
+
+            const compressedData = await response.arrayBuffer();
+            const decompressedStream = new Response(compressedData).body.pipeThrough(new DecompressionStream("gzip"));
+            const parsedData = JSON.parse(await new Response(decompressedStream).text());
+            if (!Array.isArray(parsedData) || parsedData.length === 0) throw new Error("Database file is empty or invalid");
+
+            await dbStorage.setItem("databases", "subtitleDB", parsedData);
+            await dbStorage.setItem("databases", "version", manifest.version);
+            this.db = parsedData;
+            this.isLoaded = true;
+            this.isLoading = false;
+            return true;
+        } catch (error) {
+            const cachedDB = await dbStorage.getItem("databases", "subtitleDB");
+            const cachedVersion = await dbStorage.getItem("databases", "version");
+            if (cachedDB && Array.isArray(cachedDB) && cachedDB.length > 0) {
+                this.db = cachedDB;
+                this.version = cachedVersion;
+                this.isLoaded = true;
+                this.isLoading = false;
+                console.warn("Using the cached subtitle database because the latest database could not be checked or downloaded.", error);
+                return true;
+            }
+            this.isLoading = false;
+            this.isLoaded = false;
+            this.db = null;
+            throw error;
+        }
     } lcsRatio(str1, str2) { str1 = str1.toLowerCase(); str2 = str2.toLowerCase(); if (!str1 || !str2) return 0; const m = str1.length; const n = str2.length; const dp = Array(m + 1).fill().map(() => Array(n + 1).fill(0)); for (let i = 1; i <= m; i++)for (let j = 1; j <= n; j++)if (str1[i - 1] === str2[j - 1]) dp[i][j] = dp[i - 1][j - 1] + 1; else dp[i][j] = Math.max(dp[i - 1][j], dp[i][j - 1]); return dp[m][n] / m * 100 } multiWordLcsRatio(queryWords,
         text) {
             text = text.toLowerCase(); const totalQueryLength = queryWords.reduce((sum, word) => sum + word.length, 0); const usedChars = (new Array(text.length)).fill(false); let totalMatched = 0; for (const word of queryWords) {
@@ -215,11 +199,4 @@
         };
     }
 }
-window.dbDebug = { clearCache: async () => { try { await window.subtitleDB.clearCache() } catch (error) { } }, info: () => { window.subtitleDB.printDebugInfo() }, reload: async () => { try { await window.subtitleDB.load() } catch (error) { } }, help: () => { } }; window.subtitleDB = new SubtitleDatabase; fetch("https://vvdb.cicada000.work/subtitle_db", { 
-    method: "HEAD",
-    referrerPolicy: 'no-referrer',
-    mode: 'cors',
-    credentials: 'omit'
-}).then(response => {
-    if (response.ok) window.subtitleDB.load().catch(error => { })
-}).catch(error => { });
+window.dbDebug = { clearCache: async () => { try { await window.subtitleDB.clearCache() } catch (error) { } }, info: () => { window.subtitleDB.printDebugInfo() }, reload: async () => { try { await window.subtitleDB.load() } catch (error) { } }, help: () => { } }; window.subtitleDB = new SubtitleDatabase;

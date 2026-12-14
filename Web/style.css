@@ -263,6 +263,16 @@ input:focus {
 
 #results {
     margin-top: 1.5rem;
+    position: relative;
+}
+
+.scroll-trigger {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 1px;
+    height: 1px;
+    pointer-events: none;
 }
 
 .result-card {

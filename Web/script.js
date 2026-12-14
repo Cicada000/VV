@@ -902,7 +902,7 @@ function displayResults(data, append = false) {
     if (!trigger) {
       trigger = document.createElement("div");
       trigger.id = "scroll-trigger";
-      trigger.style.cssText = "height: 20px; margin: 20px 0;";
+      trigger.className = "scroll-trigger";
 
       if (window.currentObserver) {
         window.currentObserver.observe(trigger);
@@ -1139,7 +1139,7 @@ function initializeScrollListener() {
 
   const trigger = document.createElement("div");
   trigger.id = "scroll-trigger";
-  trigger.style.cssText = "height: 20px; margin: 20px 0;";
+  trigger.className = "scroll-trigger";
   document.getElementById("results").appendChild(trigger);
 
   observer.observe(trigger);
